@@ -9,7 +9,7 @@
       "km_end": "18.5",
       "km_start": "5",
       "last_changed_at": "2026-11-10T11:58:16+01:00",
-      "last_seen_at": "2026-12-01T13:15:22+01:00",
+      "last_seen_at": "2026-12-02T12:05:50+01:00",
       "localities": [
         "La Puebla de los Infantes",
         "Lora del Río"
@@ -41,7 +41,7 @@
       "km_end": "2.42",
       "km_start": "0",
       "last_changed_at": "2026-12-01T00:33:33+01:00",
-      "last_seen_at": "2026-12-01T13:15:22+01:00",
+      "last_seen_at": "2026-12-02T12:05:50+01:00",
       "localities": [
         "Aljaraque",
         "Huelva"
@@ -64,6 +64,38 @@
       ],
       "source_updated_at": "2026-11-30T11:33:34+01:00"
     },
+    "src-0abf298ae0c31da28d63": {
+      "alternative": "",
+      "cause_code": "roadMaintenance",
+      "detail_code": "roadworks",
+      "direction": "both",
+      "first_seen_at": "2026-12-02T12:05:50+01:00",
+      "km_end": "22.3",
+      "km_start": "0",
+      "last_changed_at": "2026-12-02T12:05:50+01:00",
+      "last_seen_at": "2026-12-02T12:05:50+01:00",
+      "localities": [
+        "Arahal",
+        "Carmona"
+      ],
+      "province": "Sevilla",
+      "published_at": "2026-12-01T18:00:12+01:00",
+      "reason": "Obras",
+      "record_ids": [
+        "30542167",
+        "30542168"
+      ],
+      "road": "SE-4108",
+      "singularity": "",
+      "situation_ids": [
+        "26092723"
+      ],
+      "source_ids": [
+        "26092723:30542167",
+        "26092723:30542168"
+      ],
+      "source_updated_at": "2026-12-01T18:00:46+01:00"
+    },
     "src-0d1273e5d353bf359a30": {
       "alternative": "",
       "cause_code": "roadMaintenance",
@@ -73,7 +105,7 @@
       "km_end": "5",
       "km_start": "0",
       "last_changed_at": "2026-11-24T10:26:47+01:00",
-      "last_seen_at": "2026-12-01T13:15:22+01:00",
+      "last_seen_at": "2026-12-02T12:05:50+01:00",
       "localities": [
         "Antequera"
       ],
@@ -104,7 +136,7 @@
       "km_end": "14.14",
       "km_start": "13.64",
       "last_changed_at": "2026-09-29T19:22:44+02:00",
-      "last_seen_at": "2026-12-01T13:15:22+01:00",
+      "last_seen_at": "2026-12-02T12:05:50+01:00",
       "localities": [
         "Marchena"
       ],
@@ -124,6 +156,35 @@
       ],
       "source_updated_at": "2026-09-29T19:16:11+02:00"
     },
+    "src-21e8c11adcca5a88a693": {
+      "alternative": "",
+      "cause_code": "roadMaintenance",
+      "detail_code": "roadworks",
+      "direction": "decreasing",
+      "first_seen_at": "2026-12-02T12:05:50+01:00",
+      "km_end": "376",
+      "km_start": "376",
+      "last_changed_at": "2026-12-02T12:05:50+01:00",
+      "last_seen_at": "2026-12-02T12:05:50+01:00",
+      "localities": [
+        "Tabernas"
+      ],
+      "province": "Almería",
+      "published_at": "2026-12-02T08:57:54+01:00",
+      "reason": "Obras",
+      "record_ids": [
+        "30456752"
+      ],
+      "road": "A-92",
+      "singularity": "entry",
+      "situation_ids": [
+        "26011122"
+      ],
+      "source_ids": [
+        "26011122:30456752"
+      ],
+      "source_updated_at": "2026-12-02T08:57:54+01:00"
+    },
     "src-25e821621d172cbef442": {
       "alternative": "",
       "cause_code": "roadMaintenance",
@@ -133,7 +194,7 @@
       "km_end": "18",
       "km_start": "9",
       "last_changed_at": "2026-09-28T08:04:05+02:00",
-      "last_seen_at": "2026-12-01T13:15:22+01:00",
+      "last_seen_at": "2026-12-02T12:05:50+01:00",
       "localities": [
         "Arcos de la Frontera",
         "Espera"
@@ -163,7 +224,7 @@
       "km_end": "1.7",
       "km_start": "1",
       "last_changed_at": "2026-11-03T10:52:43+01:00",
-      "last_seen_at": "2026-12-01T13:15:22+01:00",
+      "last_seen_at": "2026-12-02T12:05:50+01:00",
       "localities": [
         "Monachil"
       ],
@@ -194,7 +255,7 @@
       "km_end": "15.7",
       "km_start": "7.8",
       "last_changed_at": "2026-10-15T01:40:10+02:00",
-      "last_seen_at": "2026-12-01T13:15:22+01:00",
+      "last_seen_at": "2026-12-02T12:05:50+01:00",
       "localities": [
         "Cantillana",
         "Villanueva del Río y Minas"
@@ -217,37 +278,6 @@
       ],
       "source_updated_at": "2026-10-06T08:24:12+02:00"
     },
-    "src-294083abeb94c67b11b8": {
-      "alternative": "",
-      "cause_code": "roadMaintenance",
-      "detail_code": "roadworks",
-      "direction": "both",
-      "first_seen_at": "2026-12-01T13:15:22+01:00",
-      "km_end": "15.6",
-      "km_start": "15.4",
-      "last_changed_at": "2026-12-01T13:15:22+01:00",
-      "last_seen_at": "2026-12-01T13:15:22+01:00",
-      "localities": [
-        "Huelva"
-      ],
-      "province": "Huelva",
-      "published_at": "2026-12-01T08:41:49+01:00",
-      "reason": "Obras",
-      "record_ids": [
-        "30415331",
-        "30415332"
-      ],
-      "road": "H-30",
-      "singularity": "",
-      "situation_ids": [
-        "25974785"
-      ],
-      "source_ids": [
-        "25974785:30415331",
-        "25974785:30415332"
-      ],
-      "source_updated_at": "2026-12-01T08:41:52+01:00"
-    },
     "src-2c03919fe5beeb0c9151": {
       "alternative": "",
       "cause_code": "roadMaintenance",
@@ -257,7 +287,7 @@
       "km_end": "8",
       "km_start": "7",
       "last_changed_at": "2026-10-29T18:26:29+01:00",
-      "last_seen_at": "2026-12-01T13:15:22+01:00",
+      "last_seen_at": "2026-12-02T12:05:50+01:00",
       "localities": [
         "Zalamea la Real"
       ],
@@ -279,36 +309,6 @@
       ],
       "source_updated_at": "2026-10-29T13:06:50+01:00"
     },
-    "src-3127c7a28efe2a4a7623": {
-      "alternative": "",
-      "cause_code": "roadMaintenance",
-      "detail_code": "roadworks",
-      "direction": "increasing",
-      "first_seen_at": "2026-12-01T13:15:22+01:00",
-      "km_end": "804.8",
-      "km_start": "804.5",
-      "last_changed_at": "2026-12-01T13:15:22+01:00",
-      "last_seen_at": "2026-12-01T13:15:22+01:00",
-      "localities": [
-        "Salteras",
-        "Santiponce"
-      ],
-      "province": "Sevilla",
-      "published_at": "2026-12-01T08:43:22+01:00",
-      "reason": "Obras",
-      "record_ids": [
-        "30565383"
-      ],
-      "road": "A-66",
-      "singularity": "exit",
-      "situation_ids": [
-        "26114855"
-      ],
-      "source_ids": [
-        "26114855:30565383"
-      ],
-      "source_updated_at": "2026-12-01T08:43:22+01:00"
-    },
     "src-31cf866711b3de82037c": {
       "alternative": "",
       "cause_code": "environmentalObstruction",
@@ -318,7 +318,7 @@
       "km_end": "31",
       "km_start": "25",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-01T13:15:22+01:00",
+      "last_seen_at": "2026-12-02T12:05:50+01:00",
       "localities": [
         "Medina Sidonia"
       ],
@@ -347,7 +347,7 @@
       "km_end": "0.6",
       "km_start": "0",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-01T13:15:22+01:00",
+      "last_seen_at": "2026-12-02T12:05:50+01:00",
       "localities": [
         "Almedinilla"
       ],
@@ -376,7 +376,7 @@
       "km_end": "12.1",
       "km_start": "0",
       "last_changed_at": "2026-09-15T09:01:07+02:00",
-      "last_seen_at": "2026-12-01T13:15:22+01:00",
+      "last_seen_at": "2026-12-02T12:05:50+01:00",
       "localities": [
         "Écija"
       ],
@@ -407,7 +407,7 @@
       "km_end": "30",
       "km_start": "27",
       "last_changed_at": "2026-10-26T12:24:15+01:00",
-      "last_seen_at": "2026-12-01T13:15:22+01:00",
+      "last_seen_at": "2026-12-02T12:05:50+01:00",
       "localities": [
         "Arroyomolinos de León"
       ],
@@ -438,7 +438,7 @@
       "km_end": "2.16",
       "km_start": "0",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-01T13:15:22+01:00",
+      "last_seen_at": "2026-12-02T12:05:50+01:00",
       "localities": [
         "Sevilla"
       ],
@@ -467,7 +467,7 @@
       "km_end": "0.5",
       "km_start": "0",
       "last_changed_at": "2026-10-30T16:03:49+01:00",
-      "last_seen_at": "2026-12-01T13:15:22+01:00",
+      "last_seen_at": "2026-12-02T12:05:50+01:00",
       "localities": [
         "San Roque"
       ],
@@ -498,7 +498,7 @@
       "km_end": "11",
       "km_start": "2",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-01T13:15:22+01:00",
+      "last_seen_at": "2026-12-02T12:05:50+01:00",
       "localities": [
         "Carmona"
       ],
@@ -518,6 +518,38 @@
       ],
       "source_updated_at": "2026-03-05T10:32:00+01:00"
     },
+    "src-56a39316f6a20e14218f": {
+      "alternative": "",
+      "cause_code": "roadMaintenance",
+      "detail_code": "roadworks",
+      "direction": "both",
+      "first_seen_at": "2026-12-02T12:05:50+01:00",
+      "km_end": "17",
+      "km_start": "13",
+      "last_changed_at": "2026-12-02T12:05:50+01:00",
+      "last_seen_at": "2026-12-02T12:05:50+01:00",
+      "localities": [
+        "El Gastor",
+        "Grazalema"
+      ],
+      "province": "Cádiz",
+      "published_at": "2026-12-01T21:14:17+01:00",
+      "reason": "Obras",
+      "record_ids": [
+        "30597164",
+        "30597165"
+      ],
+      "road": "A-2300",
+      "singularity": "",
+      "situation_ids": [
+        "26144369"
+      ],
+      "source_ids": [
+        "26144369:30597164",
+        "26144369:30597165"
+      ],
+      "source_updated_at": "2026-12-02T11:23:23+01:00"
+    },
     "src-776479b56c7493ecca55": {
       "alternative": "",
       "cause_code": "roadMaintenance",
@@ -527,7 +559,7 @@
       "km_end": "18",
       "km_start": "9.2",
       "last_changed_at": "2026-09-28T08:04:05+02:00",
-      "last_seen_at": "2026-12-01T13:15:22+01:00",
+      "last_seen_at": "2026-12-02T12:05:50+01:00",
       "localities": [
         "Arcos de la Frontera",
         "Espera"
@@ -548,37 +580,6 @@
       ],
       "source_updated_at": "2026-09-28T07:48:12+02:00"
     },
-    "src-81fc3d612bedd60bf00b": {
-      "alternative": "",
-      "cause_code": "roadMaintenance",
-      "detail_code": "roadworks",
-      "direction": "both",
-      "first_seen_at": "2026-12-01T13:15:22+01:00",
-      "km_end": "15.6",
-      "km_start": "15.6",
-      "last_changed_at": "2026-12-01T13:15:22+01:00",
-      "last_seen_at": "2026-12-01T13:15:22+01:00",
-      "localities": [
-        "Huelva"
-      ],
-      "province": "Huelva",
-      "published_at": "2026-12-01T08:41:54+01:00",
-      "reason": "Obras",
-      "record_ids": [
-        "30415339",
-        "30415340"
-      ],
-      "road": "H-30",
-      "singularity": "",
-      "situation_ids": [
-        "25974785"
-      ],
-      "source_ids": [
-        "25974785:30415339",
-        "25974785:30415340"
-      ],
-      "source_updated_at": "2026-12-01T08:41:57+01:00"
-    },
     "src-8f743356980591a9d1ac": {
       "alternative": "",
       "cause_code": "roadMaintenance",
@@ -588,7 +589,7 @@
       "km_end": "33",
       "km_start": "30",
       "last_changed_at": "2026-11-25T14:31:44+01:00",
-      "last_seen_at": "2026-12-01T13:15:22+01:00",
+      "last_seen_at": "2026-12-02T12:05:50+01:00",
       "localities": [
         "Algodonales"
       ],
@@ -619,7 +620,7 @@
       "km_end": "64",
       "km_start": "61.8",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-01T13:15:22+01:00",
+      "last_seen_at": "2026-12-02T12:05:50+01:00",
       "localities": [
         "Villacarrillo"
       ],
@@ -648,7 +649,7 @@
       "km_end": "3",
       "km_start": "0",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-01T13:15:22+01:00",
+      "last_seen_at": "2026-12-02T12:05:50+01:00",
       "localities": [
         "Lucainena de las Torres",
         "Turrillas"
@@ -680,7 +681,7 @@
       "km_end": "16.1",
       "km_start": "14.7",
       "last_changed_at": "2026-10-28T15:23:48+01:00",
-      "last_seen_at": "2026-12-01T13:15:22+01:00",
+      "last_seen_at": "2026-12-02T12:05:50+01:00",
       "localities": [
         "Priego de Córdoba"
       ],
@@ -711,7 +712,7 @@
       "km_end": "392.3",
       "km_start": "390",
       "last_changed_at": "2026-11-27T16:15:17+01:00",
-      "last_seen_at": "2026-12-01T13:15:22+01:00",
+      "last_seen_at": "2026-12-02T12:05:50+01:00",
       "localities": [
         "Pechina",
         "Viator"
@@ -732,36 +733,6 @@
       ],
       "source_updated_at": "2026-11-27T13:48:52+01:00"
     },
-    "src-b5f0069a9334c0a6a7da": {
-      "alternative": "",
-      "cause_code": "roadMaintenance",
-      "detail_code": "roadworks",
-      "direction": "increasing",
-      "first_seen_at": "2026-12-01T13:15:22+01:00",
-      "km_end": "804.8",
-      "km_start": "804.5",
-      "last_changed_at": "2026-12-01T13:15:22+01:00",
-      "last_seen_at": "2026-12-01T13:15:22+01:00",
-      "localities": [
-        "Salteras",
-        "Santiponce"
-      ],
-      "province": "Sevilla",
-      "published_at": "2026-12-01T08:43:25+01:00",
-      "reason": "Obras",
-      "record_ids": [
-        "30565382"
-      ],
-      "road": "A-66",
-      "singularity": "entry",
-      "situation_ids": [
-        "26114855"
-      ],
-      "source_ids": [
-        "26114855:30565382"
-      ],
-      "source_updated_at": "2026-12-01T08:43:25+01:00"
-    },
     "src-c348aacb2b43a4ae4892": {
       "alternative": "",
       "cause_code": "roadMaintenance",
@@ -770,13 +741,13 @@
       "first_seen_at": "2026-12-01T13:15:22+01:00",
       "km_end": "376",
       "km_start": "376",
-      "last_changed_at": "2026-12-01T13:15:22+01:00",
-      "last_seen_at": "2026-12-01T13:15:22+01:00",
+      "last_changed_at": "2026-12-02T12:05:50+01:00",
+      "last_seen_at": "2026-12-02T12:05:50+01:00",
       "localities": [
         "Tabernas"
       ],
       "province": "Almería",
-      "published_at": "2026-12-01T07:01:00+01:00",
+      "published_at": "2026-12-02T10:29:40+01:00",
       "reason": "Obras",
       "record_ids": [
         "30456751"
@@ -789,7 +760,7 @@
       "source_ids": [
         "26011122:30456751"
       ],
-      "source_updated_at": "2026-12-01T07:01:00+01:00"
+      "source_updated_at": "2026-12-02T10:29:40+01:00"
     },
     "src-c575573f040963a6bc95": {
       "alternative": "",
@@ -800,7 +771,7 @@
       "km_end": "9.8",
       "km_start": "8.3",
       "last_changed_at": "2026-11-19T14:55:25+01:00",
-      "last_seen_at": "2026-12-01T13:15:22+01:00",
+      "last_seen_at": "2026-12-02T12:05:50+01:00",
       "localities": [
         "Marchena"
       ],
@@ -822,37 +793,6 @@
       ],
       "source_updated_at": "2026-11-19T08:09:05+01:00"
     },
-    "src-d7674a56c46974ca55c8": {
-      "alternative": "",
-      "cause_code": "roadMaintenance",
-      "detail_code": "roadworks",
-      "direction": "both",
-      "first_seen_at": "2026-12-01T13:15:22+01:00",
-      "km_end": "15.8",
-      "km_start": "15",
-      "last_changed_at": "2026-12-01T13:15:22+01:00",
-      "last_seen_at": "2026-12-01T13:15:22+01:00",
-      "localities": [
-        "Huelva"
-      ],
-      "province": "Huelva",
-      "published_at": "2026-12-01T08:41:42+01:00",
-      "reason": "Obras",
-      "record_ids": [
-        "30415347",
-        "30415348"
-      ],
-      "road": "H-30",
-      "singularity": "entry",
-      "situation_ids": [
-        "25974785"
-      ],
-      "source_ids": [
-        "25974785:30415347",
-        "25974785:30415348"
-      ],
-      "source_updated_at": "2026-12-01T08:41:59+01:00"
-    },
     "src-db76da5ba5353206dfd1": {
       "alternative": "",
       "cause_code": "roadMaintenance",
@@ -862,7 +802,7 @@
       "km_end": "3.38",
       "km_start": "3.28",
       "last_changed_at": "2026-12-01T00:33:33+01:00",
-      "last_seen_at": "2026-12-01T13:15:22+01:00",
+      "last_seen_at": "2026-12-02T12:05:50+01:00",
       "localities": [
         "Manzanilla"
       ],
@@ -893,7 +833,7 @@
       "km_end": "357.6",
       "km_start": "356.9",
       "last_changed_at": "2026-12-01T13:15:22+01:00",
-      "last_seen_at": "2026-12-01T13:15:22+01:00",
+      "last_seen_at": "2026-12-02T12:05:50+01:00",
       "localities": [
         "Rubite"
       ],
@@ -924,7 +864,7 @@
       "km_end": "348.5",
       "km_start": "347.6",
       "last_changed_at": "2026-11-19T00:31:08+01:00",
-      "last_seen_at": "2026-12-01T13:15:22+01:00",
+      "last_seen_at": "2026-12-02T12:05:50+01:00",
       "localities": [
         "Villa del Río"
       ],
@@ -944,37 +884,6 @@
       ],
       "source_updated_at": "2026-11-18T18:53:30+01:00"
     },
-    "src-f12db195ad804e9a4d05": {
-      "alternative": "",
-      "cause_code": "roadMaintenance",
-      "detail_code": "roadworks",
-      "direction": "both",
-      "first_seen_at": "2026-12-01T13:15:22+01:00",
-      "km_end": "15.8",
-      "km_start": "15",
-      "last_changed_at": "2026-12-01T13:15:22+01:00",
-      "last_seen_at": "2026-12-01T13:15:22+01:00",
-      "localities": [
-        "Huelva"
-      ],
-      "province": "Huelva",
-      "published_at": "2026-12-01T08:41:47+01:00",
-      "reason": "Obras",
-      "record_ids": [
-        "30415355",
-        "30415356"
-      ],
-      "road": "H-30",
-      "singularity": "exit",
-      "situation_ids": [
-        "25974785"
-      ],
-      "source_ids": [
-        "25974785:30415355",
-        "25974785:30415356"
-      ],
-      "source_updated_at": "2026-12-01T08:42:02+01:00"
-    },
     "src-f82f02585a8ca7bea74b": {
       "alternative": "",
       "cause_code": "roadMaintenance",
@@ -984,7 +893,7 @@
       "km_end": "28.4",
       "km_start": "27.7",
       "last_changed_at": "2026-11-04T10:56:31+01:00",
-      "last_seen_at": "2026-12-01T13:15:22+01:00",
+      "last_seen_at": "2026-12-02T12:05:50+01:00",
       "localities": [
         "La Rambla"
       ],
@@ -1012,10 +921,10 @@
       "detail_code": "roadworks",
       "direction": "decreasing",
       "first_seen_at": "2026-12-01T13:15:22+01:00",
-      "km_end": "389.3",
+      "km_end": "387",
       "km_start": "383.2",
-      "last_changed_at": "2026-12-01T13:15:22+01:00",
-      "last_seen_at": "2026-12-01T13:15:22+01:00",
+      "last_changed_at": "2026-12-02T12:05:50+01:00",
+      "last_seen_at": "2026-12-02T12:05:50+01:00",
       "localities": [
         "Córdoba"
       ],
@@ -1033,12 +942,12 @@
       "source_ids": [
         "26131213:30583231"
       ],
-      "source_updated_at": "2026-12-01T12:27:20+01:00"
+      "source_updated_at": "2026-12-02T09:24:30+01:00"
     }
   },
   "initialized": true,
   "initialized_at": "2026-08-27T00:52:31+02:00",
-  "revision": 4751,
+  "revision": 4752,
   "telegram_archive": [
     {
       "final_summary": "<b>🟢 CORTE FINALIZADO</b>\n\n📍 Granada\n<i>Polopos</i>\n\n<b>GR-6204</b>, Otro motivo: sports meeting\n<i>7,000–13,000</i>\n<i>Creciente</i>\n\n<b>Historial de la incidencia</b>\n• 03/10/2026 · 10:03 h — Corte comunicado por Otro motivo: sports meeting\n• 03/10/2026 · 15:53 h — Carretera reabierta\n\n<i>Duración total: 5 horas y 50 minutos</i>",
@@ -13961,37 +13870,449 @@
         "source_updated_at": "2026-11-30T22:09:16+01:00"
       },
       "started_at": "2026-11-30T22:08:46+01:00"
+    },
+    {
+      "final_summary": "<b>🟢 CORTE FINALIZADO</b>\n\n📍 Huelva\n<i>Huelva</i>\n\n<b>H-30</b>, Obras\n<i>15,400–15,600</i>\n<i>Doble sentido</i>\n\n<b>Historial de la incidencia</b>\n• 01/12/2026 · 08:41 h — Corte comunicado por Obras\n• 02/12/2026 · 12:05 h — Carretera reabierta\n\n<i>Duración total: 1 día y 3 horas y 24 minutos</i>",
+      "finalized_at": "2026-12-02T12:05:50+01:00",
+      "history": [
+        {
+          "at": "2026-12-01T08:41:49+01:00",
+          "description": "Corte comunicado por Obras",
+          "event": "closed"
+        },
+        {
+          "at": "2026-12-02T12:05:50+01:00",
+          "description": "Carretera reabierta",
+          "event": "reopened"
+        }
+      ],
+      "initial_closure": {
+        "alternative": "",
+        "cause_code": "roadMaintenance",
+        "detail_code": "roadworks",
+        "direction": "both",
+        "km_end": "15.6",
+        "km_start": "15.4",
+        "localities": [
+          "Huelva"
+        ],
+        "province": "Huelva",
+        "published_at": "2026-12-01T08:41:49+01:00",
+        "reason": "Obras",
+        "record_ids": [
+          "30415331",
+          "30415332"
+        ],
+        "road": "H-30",
+        "singularity": "",
+        "situation_ids": [
+          "25974785"
+        ],
+        "source_ids": [
+          "25974785:30415331",
+          "25974785:30415332"
+        ],
+        "source_updated_at": "2026-12-01T08:41:52+01:00"
+      },
+      "key": "src-294083abeb94c67b11b8",
+      "latest_closure": {
+        "alternative": "",
+        "cause_code": "roadMaintenance",
+        "detail_code": "roadworks",
+        "direction": "both",
+        "km_end": "15.6",
+        "km_start": "15.4",
+        "localities": [
+          "Huelva"
+        ],
+        "province": "Huelva",
+        "published_at": "2026-12-01T08:41:49+01:00",
+        "reason": "Obras",
+        "record_ids": [
+          "30415331",
+          "30415332"
+        ],
+        "road": "H-30",
+        "singularity": "",
+        "situation_ids": [
+          "25974785"
+        ],
+        "source_ids": [
+          "25974785:30415331",
+          "25974785:30415332"
+        ],
+        "source_updated_at": "2026-12-01T08:41:52+01:00"
+      },
+      "started_at": "2026-12-01T08:41:49+01:00"
+    },
+    {
+      "final_summary": "<b>🟢 CORTE FINALIZADO</b>\n\n📍 Sevilla\n<i>Salteras / Santiponce</i>\n\n<b>A-66</b>, Obras\n<i>804,500–804,800</i>\n<b>Singularidad: Salida</b>\n<i>Creciente</i>\n\n<b>Historial de la incidencia</b>\n• 01/12/2026 · 08:43 h — Cierre de salida comunicado por Obras\n• 02/12/2026 · 12:05 h — Salida reabierta\n\n<i>Duración total: 1 día y 3 horas y 22 minutos</i>",
+      "finalized_at": "2026-12-02T12:05:50+01:00",
+      "history": [
+        {
+          "at": "2026-12-01T08:43:22+01:00",
+          "description": "Cierre de salida comunicado por Obras",
+          "event": "closed"
+        },
+        {
+          "at": "2026-12-02T12:05:50+01:00",
+          "description": "Salida reabierta",
+          "event": "reopened"
+        }
+      ],
+      "initial_closure": {
+        "alternative": "",
+        "cause_code": "roadMaintenance",
+        "detail_code": "roadworks",
+        "direction": "increasing",
+        "km_end": "804.8",
+        "km_start": "804.5",
+        "localities": [
+          "Salteras",
+          "Santiponce"
+        ],
+        "province": "Sevilla",
+        "published_at": "2026-12-01T08:43:22+01:00",
+        "reason": "Obras",
+        "record_ids": [
+          "30565383"
+        ],
+        "road": "A-66",
+        "singularity": "exit",
+        "situation_ids": [
+          "26114855"
+        ],
+        "source_ids": [
+          "26114855:30565383"
+        ],
+        "source_updated_at": "2026-12-01T08:43:22+01:00"
+      },
+      "key": "src-3127c7a28efe2a4a7623",
+      "latest_closure": {
+        "alternative": "",
+        "cause_code": "roadMaintenance",
+        "detail_code": "roadworks",
+        "direction": "increasing",
+        "km_end": "804.8",
+        "km_start": "804.5",
+        "localities": [
+          "Salteras",
+          "Santiponce"
+        ],
+        "province": "Sevilla",
+        "published_at": "2026-12-01T08:43:22+01:00",
+        "reason": "Obras",
+        "record_ids": [
+          "30565383"
+        ],
+        "road": "A-66",
+        "singularity": "exit",
+        "situation_ids": [
+          "26114855"
+        ],
+        "source_ids": [
+          "26114855:30565383"
+        ],
+        "source_updated_at": "2026-12-01T08:43:22+01:00"
+      },
+      "started_at": "2026-12-01T08:43:22+01:00"
+    },
+    {
+      "final_summary": "<b>🟢 CORTE FINALIZADO</b>\n\n📍 Huelva\n<i>Huelva</i>\n\n<b>H-30</b>, Obras\n<i>15,600</i>\n<i>Doble sentido</i>\n\n<b>Historial de la incidencia</b>\n• 01/12/2026 · 08:41 h — Corte comunicado por Obras\n• 02/12/2026 · 12:05 h — Carretera reabierta\n\n<i>Duración total: 1 día y 3 horas y 23 minutos</i>",
+      "finalized_at": "2026-12-02T12:05:50+01:00",
+      "history": [
+        {
+          "at": "2026-12-01T08:41:54+01:00",
+          "description": "Corte comunicado por Obras",
+          "event": "closed"
+        },
+        {
+          "at": "2026-12-02T12:05:50+01:00",
+          "description": "Carretera reabierta",
+          "event": "reopened"
+        }
+      ],
+      "initial_closure": {
+        "alternative": "",
+        "cause_code": "roadMaintenance",
+        "detail_code": "roadworks",
+        "direction": "both",
+        "km_end": "15.6",
+        "km_start": "15.6",
+        "localities": [
+          "Huelva"
+        ],
+        "province": "Huelva",
+        "published_at": "2026-12-01T08:41:54+01:00",
+        "reason": "Obras",
+        "record_ids": [
+          "30415339",
+          "30415340"
+        ],
+        "road": "H-30",
+        "singularity": "",
+        "situation_ids": [
+          "25974785"
+        ],
+        "source_ids": [
+          "25974785:30415339",
+          "25974785:30415340"
+        ],
+        "source_updated_at": "2026-12-01T08:41:57+01:00"
+      },
+      "key": "src-81fc3d612bedd60bf00b",
+      "latest_closure": {
+        "alternative": "",
+        "cause_code": "roadMaintenance",
+        "detail_code": "roadworks",
+        "direction": "both",
+        "km_end": "15.6",
+        "km_start": "15.6",
+        "localities": [
+          "Huelva"
+        ],
+        "province": "Huelva",
+        "published_at": "2026-12-01T08:41:54+01:00",
+        "reason": "Obras",
+        "record_ids": [
+          "30415339",
+          "30415340"
+        ],
+        "road": "H-30",
+        "singularity": "",
+        "situation_ids": [
+          "25974785"
+        ],
+        "source_ids": [
+          "25974785:30415339",
+          "25974785:30415340"
+        ],
+        "source_updated_at": "2026-12-01T08:41:57+01:00"
+      },
+      "started_at": "2026-12-01T08:41:54+01:00"
+    },
+    {
+      "final_summary": "<b>🟢 CORTE FINALIZADO</b>\n\n📍 Sevilla\n<i>Salteras / Santiponce</i>\n\n<b>A-66</b>, Obras\n<i>804,500–804,800</i>\n<b>Singularidad: Entrada</b>\n<i>Creciente</i>\n\n<b>Historial de la incidencia</b>\n• 01/12/2026 · 08:43 h — Cierre de entrada comunicado por Obras\n• 02/12/2026 · 12:05 h — Entrada reabierta\n\n<i>Duración total: 1 día y 3 horas y 22 minutos</i>",
+      "finalized_at": "2026-12-02T12:05:50+01:00",
+      "history": [
+        {
+          "at": "2026-12-01T08:43:25+01:00",
+          "description": "Cierre de entrada comunicado por Obras",
+          "event": "closed"
+        },
+        {
+          "at": "2026-12-02T12:05:50+01:00",
+          "description": "Entrada reabierta",
+          "event": "reopened"
+        }
+      ],
+      "initial_closure": {
+        "alternative": "",
+        "cause_code": "roadMaintenance",
+        "detail_code": "roadworks",
+        "direction": "increasing",
+        "km_end": "804.8",
+        "km_start": "804.5",
+        "localities": [
+          "Salteras",
+          "Santiponce"
+        ],
+        "province": "Sevilla",
+        "published_at": "2026-12-01T08:43:25+01:00",
+        "reason": "Obras",
+        "record_ids": [
+          "30565382"
+        ],
+        "road": "A-66",
+        "singularity": "entry",
+        "situation_ids": [
+          "26114855"
+        ],
+        "source_ids": [
+          "26114855:30565382"
+        ],
+        "source_updated_at": "2026-12-01T08:43:25+01:00"
+      },
+      "key": "src-b5f0069a9334c0a6a7da",
+      "latest_closure": {
+        "alternative": "",
+        "cause_code": "roadMaintenance",
+        "detail_code": "roadworks",
+        "direction": "increasing",
+        "km_end": "804.8",
+        "km_start": "804.5",
+        "localities": [
+          "Salteras",
+          "Santiponce"
+        ],
+        "province": "Sevilla",
+        "published_at": "2026-12-01T08:43:25+01:00",
+        "reason": "Obras",
+        "record_ids": [
+          "30565382"
+        ],
+        "road": "A-66",
+        "singularity": "entry",
+        "situation_ids": [
+          "26114855"
+        ],
+        "source_ids": [
+          "26114855:30565382"
+        ],
+        "source_updated_at": "2026-12-01T08:43:25+01:00"
+      },
+      "started_at": "2026-12-01T08:43:25+01:00"
+    },
+    {
+      "final_summary": "<b>🟢 CORTE FINALIZADO</b>\n\n📍 Huelva\n<i>Huelva</i>\n\n<b>H-30</b>, Obras\n<i>15,000–15,800</i>\n<b>Singularidad: Entrada</b>\n<i>Doble sentido</i>\n\n<b>Historial de la incidencia</b>\n• 01/12/2026 · 08:41 h — Cierre de entrada comunicado por Obras\n• 02/12/2026 · 12:05 h — Entrada reabierta\n\n<i>Duración total: 1 día y 3 horas y 24 minutos</i>",
+      "finalized_at": "2026-12-02T12:05:50+01:00",
+      "history": [
+        {
+          "at": "2026-12-01T08:41:42+01:00",
+          "description": "Cierre de entrada comunicado por Obras",
+          "event": "closed"
+        },
+        {
+          "at": "2026-12-02T12:05:50+01:00",
+          "description": "Entrada reabierta",
+          "event": "reopened"
+        }
+      ],
+      "initial_closure": {
+        "alternative": "",
+        "cause_code": "roadMaintenance",
+        "detail_code": "roadworks",
+        "direction": "both",
+        "km_end": "15.8",
+        "km_start": "15",
+        "localities": [
+          "Huelva"
+        ],
+        "province": "Huelva",
+        "published_at": "2026-12-01T08:41:42+01:00",
+        "reason": "Obras",
+        "record_ids": [
+          "30415347",
+          "30415348"
+        ],
+        "road": "H-30",
+        "singularity": "entry",
+        "situation_ids": [
+          "25974785"
+        ],
+        "source_ids": [
+          "25974785:30415347",
+          "25974785:30415348"
+        ],
+        "source_updated_at": "2026-12-01T08:41:59+01:00"
+      },
+      "key": "src-d7674a56c46974ca55c8",
+      "latest_closure": {
+        "alternative": "",
+        "cause_code": "roadMaintenance",
+        "detail_code": "roadworks",
+        "direction": "both",
+        "km_end": "15.8",
+        "km_start": "15",
+        "localities": [
+          "Huelva"
+        ],
+        "province": "Huelva",
+        "published_at": "2026-12-01T08:41:42+01:00",
+        "reason": "Obras",
+        "record_ids": [
+          "30415347",
+          "30415348"
+        ],
+        "road": "H-30",
+        "singularity": "entry",
+        "situation_ids": [
+          "25974785"
+        ],
+        "source_ids": [
+          "25974785:30415347",
+          "25974785:30415348"
+        ],
+        "source_updated_at": "2026-12-01T08:41:59+01:00"
+      },
+      "started_at": "2026-12-01T08:41:42+01:00"
+    },
+    {
+      "final_summary": "<b>🟢 CORTE FINALIZADO</b>\n\n📍 Huelva\n<i>Huelva</i>\n\n<b>H-30</b>, Obras\n<i>15,000–15,800</i>\n<b>Singularidad: Salida</b>\n<i>Doble sentido</i>\n\n<b>Historial de la incidencia</b>\n• 01/12/2026 · 08:41 h — Cierre de salida comunicado por Obras\n• 02/12/2026 · 12:05 h — Salida reabierta\n\n<i>Duración total: 1 día y 3 horas y 24 minutos</i>",
+      "finalized_at": "2026-12-02T12:05:50+01:00",
+      "history": [
+        {
+          "at": "2026-12-01T08:41:47+01:00",
+          "description": "Cierre de salida comunicado por Obras",
+          "event": "closed"
+        },
+        {
+          "at": "2026-12-02T12:05:50+01:00",
+          "description": "Salida reabierta",
+          "event": "reopened"
+        }
+      ],
+      "initial_closure": {
+        "alternative": "",
+        "cause_code": "roadMaintenance",
+        "detail_code": "roadworks",
+        "direction": "both",
+        "km_end": "15.8",
+        "km_start": "15",
+        "localities": [
+          "Huelva"
+        ],
+        "province": "Huelva",
+        "published_at": "2026-12-01T08:41:47+01:00",
+        "reason": "Obras",
+        "record_ids": [
+          "30415355",
+          "30415356"
+        ],
+        "road": "H-30",
+        "singularity": "exit",
+        "situation_ids": [
+          "25974785"
+        ],
+        "source_ids": [
+          "25974785:30415355",
+          "25974785:30415356"
+        ],
+        "source_updated_at": "2026-12-01T08:42:02+01:00"
+      },
+      "key": "src-f12db195ad804e9a4d05",
+      "latest_closure": {
+        "alternative": "",
+        "cause_code": "roadMaintenance",
+        "detail_code": "roadworks",
+        "direction": "both",
+        "km_end": "15.8",
+        "km_start": "15",
+        "localities": [
+          "Huelva"
+        ],
+        "province": "Huelva",
+        "published_at": "2026-12-01T08:41:47+01:00",
+        "reason": "Obras",
+        "record_ids": [
+          "30415355",
+          "30415356"
+        ],
+        "road": "H-30",
+        "singularity": "exit",
+        "situation_ids": [
+          "25974785"
+        ],
+        "source_ids": [
+          "25974785:30415355",
+          "25974785:30415356"
+        ],
+        "source_updated_at": "2026-12-01T08:42:02+01:00"
+      },
+      "started_at": "2026-12-01T08:41:47+01:00"
     }
   ],
   "telegram_cleanup": [
-    {
-      "chat_id": "@carreterascortadas_andalucia",
-      "created_at": "2026-11-24T21:17:17+01:00",
-      "delete_after": "2026-11-26T20:17:17+01:00",
-      "destination": "channel",
-      "message_id": 1002
-    },
-    {
-      "chat_id": "-1001337700771",
-      "created_at": "2026-11-24T21:17:17+01:00",
-      "delete_after": "2026-11-26T20:17:17+01:00",
-      "destination": "forum",
-      "message_id": 13728
-    },
-    {
-      "chat_id": "@carreterascortadas_andalucia",
-      "created_at": "2026-11-25T04:39:45+01:00",
-      "delete_after": "2026-11-27T03:39:45+01:00",
-      "destination": "channel",
-      "message_id": 1006
-    },
-    {
-      "chat_id": "-1001337700771",
-      "created_at": "2026-11-25T04:39:45+01:00",
-      "delete_after": "2026-11-27T03:39:45+01:00",
-      "destination": "forum",
-      "message_id": 13732
-    },
     {
       "chat_id": "@carreterascortadas_andalucia",
       "created_at": "2026-11-25T23:47:30+01:00",
@@ -14460,6 +14781,90 @@
       "delete_after": "2026-12-03T12:15:22+01:00",
       "destination": "forum",
       "message_id": 13849
+    },
+    {
+      "chat_id": "@carreterascortadas_andalucia",
+      "created_at": "2026-12-02T12:05:50+01:00",
+      "delete_after": "2026-12-04T11:05:50+01:00",
+      "destination": "channel",
+      "message_id": 1092
+    },
+    {
+      "chat_id": "-1001337700771",
+      "created_at": "2026-12-02T12:05:50+01:00",
+      "delete_after": "2026-12-04T11:05:50+01:00",
+      "destination": "forum",
+      "message_id": 13859
+    },
+    {
+      "chat_id": "@carreterascortadas_andalucia",
+      "created_at": "2026-12-02T12:05:50+01:00",
+      "delete_after": "2026-12-04T11:05:50+01:00",
+      "destination": "channel",
+      "message_id": 1093
+    },
+    {
+      "chat_id": "-1001337700771",
+      "created_at": "2026-12-02T12:05:50+01:00",
+      "delete_after": "2026-12-04T11:05:50+01:00",
+      "destination": "forum",
+      "message_id": 13860
+    },
+    {
+      "chat_id": "@carreterascortadas_andalucia",
+      "created_at": "2026-12-02T12:05:50+01:00",
+      "delete_after": "2026-12-04T11:05:50+01:00",
+      "destination": "channel",
+      "message_id": 1094
+    },
+    {
+      "chat_id": "-1001337700771",
+      "created_at": "2026-12-02T12:05:50+01:00",
+      "delete_after": "2026-12-04T11:05:50+01:00",
+      "destination": "forum",
+      "message_id": 13861
+    },
+    {
+      "chat_id": "@carreterascortadas_andalucia",
+      "created_at": "2026-12-02T12:05:50+01:00",
+      "delete_after": "2026-12-04T11:05:50+01:00",
+      "destination": "channel",
+      "message_id": 1095
+    },
+    {
+      "chat_id": "-1001337700771",
+      "created_at": "2026-12-02T12:05:50+01:00",
+      "delete_after": "2026-12-04T11:05:50+01:00",
+      "destination": "forum",
+      "message_id": 13862
+    },
+    {
+      "chat_id": "@carreterascortadas_andalucia",
+      "created_at": "2026-12-02T12:05:50+01:00",
+      "delete_after": "2026-12-04T11:05:50+01:00",
+      "destination": "channel",
+      "message_id": 1097
+    },
+    {
+      "chat_id": "-1001337700771",
+      "created_at": "2026-12-02T12:05:50+01:00",
+      "delete_after": "2026-12-04T11:05:50+01:00",
+      "destination": "forum",
+      "message_id": 13864
+    },
+    {
+      "chat_id": "@carreterascortadas_andalucia",
+      "created_at": "2026-12-02T12:05:50+01:00",
+      "delete_after": "2026-12-04T11:05:50+01:00",
+      "destination": "channel",
+      "message_id": 1098
+    },
+    {
+      "chat_id": "-1001337700771",
+      "created_at": "2026-12-02T12:05:50+01:00",
+      "delete_after": "2026-12-04T11:05:50+01:00",
+      "destination": "forum",
+      "message_id": 13865
     }
   ],
   "telegram_incidents": {
@@ -14638,6 +15043,91 @@
       },
       "started_at": "2026-11-30T11:33:28+01:00"
     },
+    "src-0abf298ae0c31da28d63": {
+      "destinations": {
+        "channel": {
+          "chat_id": "@carreterascortadas_andalucia",
+          "content_hash": "c7abb6bb28a9add895f471583b838547aca61c66d3b5b4ebe4bcaac3be5ac7df",
+          "message_thread_id": null,
+          "primary_id": 1096,
+          "primary_sent_at": "2026-12-02T12:05:50+01:00"
+        },
+        "forum": {
+          "chat_id": "-1001337700771",
+          "content_hash": "c7abb6bb28a9add895f471583b838547aca61c66d3b5b4ebe4bcaac3be5ac7df",
+          "message_thread_id": 1359,
+          "primary_id": 13863,
+          "primary_sent_at": "2026-12-02T12:05:50+01:00"
+        }
+      },
+      "history": [
+        {
+          "at": "2026-12-01T18:00:12+01:00",
+          "description": "Corte comunicado por Obras",
+          "event": "closed"
+        }
+      ],
+      "initial_closure": {
+        "alternative": "",
+        "cause_code": "roadMaintenance",
+        "detail_code": "roadworks",
+        "direction": "both",
+        "km_end": "22.3",
+        "km_start": "0",
+        "localities": [
+          "Arahal",
+          "Carmona"
+        ],
+        "province": "Sevilla",
+        "published_at": "2026-12-01T18:00:12+01:00",
+        "reason": "Obras",
+        "record_ids": [
+          "30542167",
+          "30542168"
+        ],
+        "road": "SE-4108",
+        "singularity": "",
+        "situation_ids": [
+          "26092723"
+        ],
+        "source_ids": [
+          "26092723:30542167",
+          "26092723:30542168"
+        ],
+        "source_updated_at": "2026-12-01T18:00:46+01:00"
+      },
+      "key": "src-0abf298ae0c31da28d63",
+      "latest_closure": {
+        "alternative": "",
+        "cause_code": "roadMaintenance",
+        "detail_code": "roadworks",
+        "direction": "both",
+        "km_end": "22.3",
+        "km_start": "0",
+        "localities": [
+          "Arahal",
+          "Carmona"
+        ],
+        "province": "Sevilla",
+        "published_at": "2026-12-01T18:00:12+01:00",
+        "reason": "Obras",
+        "record_ids": [
+          "30542167",
+          "30542168"
+        ],
+        "road": "SE-4108",
+        "singularity": "",
+        "situation_ids": [
+          "26092723"
+        ],
+        "source_ids": [
+          "26092723:30542167",
+          "26092723:30542168"
+        ],
+        "source_updated_at": "2026-12-01T18:00:46+01:00"
+      },
+      "started_at": "2026-12-01T18:00:12+01:00"
+    },
     "src-0d1273e5d353bf359a30": {
       "alerts": [],
       "destinations": {
@@ -14721,6 +15211,85 @@
         "source_updated_at": "2026-11-24T09:43:50+01:00"
       },
       "started_at": "2026-11-24T09:41:35+01:00"
+    },
+    "src-21e8c11adcca5a88a693": {
+      "destinations": {
+        "channel": {
+          "chat_id": "@carreterascortadas_andalucia",
+          "content_hash": "5f134b7cbca875ca43c98b8708bc71593a9c2d28caea73462180209c37104380",
+          "message_thread_id": null,
+          "primary_id": 1088,
+          "primary_sent_at": "2026-12-02T12:05:50+01:00"
+        },
+        "forum": {
+          "chat_id": "-1001337700771",
+          "content_hash": "5f134b7cbca875ca43c98b8708bc71593a9c2d28caea73462180209c37104380",
+          "message_thread_id": 1299,
+          "primary_id": 13855,
+          "primary_sent_at": "2026-12-02T12:05:50+01:00"
+        }
+      },
+      "history": [
+        {
+          "at": "2026-12-02T08:57:54+01:00",
+          "description": "Cierre de entrada comunicado por Obras",
+          "event": "closed"
+        }
+      ],
+      "initial_closure": {
+        "alternative": "",
+        "cause_code": "roadMaintenance",
+        "detail_code": "roadworks",
+        "direction": "decreasing",
+        "km_end": "376",
+        "km_start": "376",
+        "localities": [
+          "Tabernas"
+        ],
+        "province": "Almería",
+        "published_at": "2026-12-02T08:57:54+01:00",
+        "reason": "Obras",
+        "record_ids": [
+          "30456752"
+        ],
+        "road": "A-92",
+        "singularity": "entry",
+        "situation_ids": [
+          "26011122"
+        ],
+        "source_ids": [
+          "26011122:30456752"
+        ],
+        "source_updated_at": "2026-12-02T08:57:54+01:00"
+      },
+      "key": "src-21e8c11adcca5a88a693",
+      "latest_closure": {
+        "alternative": "",
+        "cause_code": "roadMaintenance",
+        "detail_code": "roadworks",
+        "direction": "decreasing",
+        "km_end": "376",
+        "km_start": "376",
+        "localities": [
+          "Tabernas"
+        ],
+        "province": "Almería",
+        "published_at": "2026-12-02T08:57:54+01:00",
+        "reason": "Obras",
+        "record_ids": [
+          "30456752"
+        ],
+        "road": "A-92",
+        "singularity": "entry",
+        "situation_ids": [
+          "26011122"
+        ],
+        "source_ids": [
+          "26011122:30456752"
+        ],
+        "source_updated_at": "2026-12-02T08:57:54+01:00"
+      },
+      "started_at": "2026-12-02T08:57:54+01:00"
     },
     "src-27796297f6767e485b5c": {
       "alerts": [],
@@ -14893,89 +15462,6 @@
       },
       "started_at": "2026-10-05T13:48:32+02:00"
     },
-    "src-294083abeb94c67b11b8": {
-      "destinations": {
-        "channel": {
-          "chat_id": "@carreterascortadas_andalucia",
-          "content_hash": "5d7b70505608d6cd0dd7c3b219859c026f1a9eb9679bf585e23c3b98f55f8b5c",
-          "message_thread_id": null,
-          "primary_id": 1081,
-          "primary_sent_at": "2026-12-01T13:15:22+01:00"
-        },
-        "forum": {
-          "chat_id": "-1001337700771",
-          "content_hash": "5d7b70505608d6cd0dd7c3b219859c026f1a9eb9679bf585e23c3b98f55f8b5c",
-          "message_thread_id": 2396,
-          "primary_id": 13845,
-          "primary_sent_at": "2026-12-01T13:15:22+01:00"
-        }
-      },
-      "history": [
-        {
-          "at": "2026-12-01T08:41:49+01:00",
-          "description": "Corte comunicado por Obras",
-          "event": "closed"
-        }
-      ],
-      "initial_closure": {
-        "alternative": "",
-        "cause_code": "roadMaintenance",
-        "detail_code": "roadworks",
-        "direction": "both",
-        "km_end": "15.6",
-        "km_start": "15.4",
-        "localities": [
-          "Huelva"
-        ],
-        "province": "Huelva",
-        "published_at": "2026-12-01T08:41:49+01:00",
-        "reason": "Obras",
-        "record_ids": [
-          "30415331",
-          "30415332"
-        ],
-        "road": "H-30",
-        "singularity": "",
-        "situation_ids": [
-          "25974785"
-        ],
-        "source_ids": [
-          "25974785:30415331",
-          "25974785:30415332"
-        ],
-        "source_updated_at": "2026-12-01T08:41:52+01:00"
-      },
-      "key": "src-294083abeb94c67b11b8",
-      "latest_closure": {
-        "alternative": "",
-        "cause_code": "roadMaintenance",
-        "detail_code": "roadworks",
-        "direction": "both",
-        "km_end": "15.6",
-        "km_start": "15.4",
-        "localities": [
-          "Huelva"
-        ],
-        "province": "Huelva",
-        "published_at": "2026-12-01T08:41:49+01:00",
-        "reason": "Obras",
-        "record_ids": [
-          "30415331",
-          "30415332"
-        ],
-        "road": "H-30",
-        "singularity": "",
-        "situation_ids": [
-          "25974785"
-        ],
-        "source_ids": [
-          "25974785:30415331",
-          "25974785:30415332"
-        ],
-        "source_updated_at": "2026-12-01T08:41:52+01:00"
-      },
-      "started_at": "2026-12-01T08:41:49+01:00"
-    },
     "src-2c03919fe5beeb0c9151": {
       "alerts": [],
       "destinations": {
@@ -15059,87 +15545,6 @@
         "source_updated_at": "2026-10-29T13:06:50+01:00"
       },
       "started_at": "2026-10-29T13:06:19+01:00"
-    },
-    "src-3127c7a28efe2a4a7623": {
-      "destinations": {
-        "channel": {
-          "chat_id": "@carreterascortadas_andalucia",
-          "content_hash": "bafacad0b2ed57ccaa74a776b074ebbc5f51be708dce4a3f3473c6bae1ca7351",
-          "message_thread_id": null,
-          "primary_id": 1087,
-          "primary_sent_at": "2026-12-01T13:15:22+01:00"
-        },
-        "forum": {
-          "chat_id": "-1001337700771",
-          "content_hash": "bafacad0b2ed57ccaa74a776b074ebbc5f51be708dce4a3f3473c6bae1ca7351",
-          "message_thread_id": 1359,
-          "primary_id": 13851,
-          "primary_sent_at": "2026-12-01T13:15:22+01:00"
-        }
-      },
-      "history": [
-        {
-          "at": "2026-12-01T08:43:22+01:00",
-          "description": "Cierre de salida comunicado por Obras",
-          "event": "closed"
-        }
-      ],
-      "initial_closure": {
-        "alternative": "",
-        "cause_code": "roadMaintenance",
-        "detail_code": "roadworks",
-        "direction": "increasing",
-        "km_end": "804.8",
-        "km_start": "804.5",
-        "localities": [
-          "Salteras",
-          "Santiponce"
-        ],
-        "province": "Sevilla",
-        "published_at": "2026-12-01T08:43:22+01:00",
-        "reason": "Obras",
-        "record_ids": [
-          "30565383"
-        ],
-        "road": "A-66",
-        "singularity": "exit",
-        "situation_ids": [
-          "26114855"
-        ],
-        "source_ids": [
-          "26114855:30565383"
-        ],
-        "source_updated_at": "2026-12-01T08:43:22+01:00"
-      },
-      "key": "src-3127c7a28efe2a4a7623",
-      "latest_closure": {
-        "alternative": "",
-        "cause_code": "roadMaintenance",
-        "detail_code": "roadworks",
-        "direction": "increasing",
-        "km_end": "804.8",
-        "km_start": "804.5",
-        "localities": [
-          "Salteras",
-          "Santiponce"
-        ],
-        "province": "Sevilla",
-        "published_at": "2026-12-01T08:43:22+01:00",
-        "reason": "Obras",
-        "record_ids": [
-          "30565383"
-        ],
-        "road": "A-66",
-        "singularity": "exit",
-        "situation_ids": [
-          "26114855"
-        ],
-        "source_ids": [
-          "26114855:30565383"
-        ],
-        "source_updated_at": "2026-12-01T08:43:22+01:00"
-      },
-      "started_at": "2026-12-01T08:43:22+01:00"
     },
     "src-4197525dc796d7929e01": {
       "alerts": [],
@@ -15309,26 +15714,26 @@
       },
       "started_at": "2026-10-30T14:26:46+01:00"
     },
-    "src-81fc3d612bedd60bf00b": {
+    "src-56a39316f6a20e14218f": {
       "destinations": {
         "channel": {
           "chat_id": "@carreterascortadas_andalucia",
-          "content_hash": "73c1082ea2e9ae1077760aeff76565da3c7d7e8d853c220ae39a918bc7b634bd",
+          "content_hash": "e53da63f4b70d9f9802b2c2403c5061f9a1079e7a980c74aaa841280df8ea367",
           "message_thread_id": null,
-          "primary_id": 1082,
-          "primary_sent_at": "2026-12-01T13:15:22+01:00"
+          "primary_id": 1090,
+          "primary_sent_at": "2026-12-02T12:05:50+01:00"
         },
         "forum": {
           "chat_id": "-1001337700771",
-          "content_hash": "73c1082ea2e9ae1077760aeff76565da3c7d7e8d853c220ae39a918bc7b634bd",
-          "message_thread_id": 2396,
-          "primary_id": 13846,
-          "primary_sent_at": "2026-12-01T13:15:22+01:00"
+          "content_hash": "e53da63f4b70d9f9802b2c2403c5061f9a1079e7a980c74aaa841280df8ea367",
+          "message_thread_id": 1469,
+          "primary_id": 13857,
+          "primary_sent_at": "2026-12-02T12:05:50+01:00"
         }
       },
       "history": [
         {
-          "at": "2026-12-01T08:41:54+01:00",
+          "at": "2026-12-01T21:14:17+01:00",
           "description": "Corte comunicado por Obras",
           "event": "closed"
         }
@@ -15338,59 +15743,61 @@
         "cause_code": "roadMaintenance",
         "detail_code": "roadworks",
         "direction": "both",
-        "km_end": "15.6",
-        "km_start": "15.6",
+        "km_end": "17",
+        "km_start": "13",
         "localities": [
-          "Huelva"
+          "El Gastor",
+          "Grazalema"
         ],
-        "province": "Huelva",
-        "published_at": "2026-12-01T08:41:54+01:00",
+        "province": "Cádiz",
+        "published_at": "2026-12-01T21:14:17+01:00",
         "reason": "Obras",
         "record_ids": [
-          "30415339",
-          "30415340"
+          "30597164",
+          "30597165"
         ],
-        "road": "H-30",
+        "road": "A-2300",
         "singularity": "",
         "situation_ids": [
-          "25974785"
+          "26144369"
         ],
         "source_ids": [
-          "25974785:30415339",
-          "25974785:30415340"
+          "26144369:30597164",
+          "26144369:30597165"
         ],
-        "source_updated_at": "2026-12-01T08:41:57+01:00"
+        "source_updated_at": "2026-12-02T11:23:23+01:00"
       },
-      "key": "src-81fc3d612bedd60bf00b",
+      "key": "src-56a39316f6a20e14218f",
       "latest_closure": {
         "alternative": "",
         "cause_code": "roadMaintenance",
         "detail_code": "roadworks",
         "direction": "both",
-        "km_end": "15.6",
-        "km_start": "15.6",
+        "km_end": "17",
+        "km_start": "13",
         "localities": [
-          "Huelva"
+          "El Gastor",
+          "Grazalema"
         ],
-        "province": "Huelva",
-        "published_at": "2026-12-01T08:41:54+01:00",
+        "province": "Cádiz",
+        "published_at": "2026-12-01T21:14:17+01:00",
         "reason": "Obras",
         "record_ids": [
-          "30415339",
-          "30415340"
+          "30597164",
+          "30597165"
         ],
-        "road": "H-30",
+        "road": "A-2300",
         "singularity": "",
         "situation_ids": [
-          "25974785"
+          "26144369"
         ],
         "source_ids": [
-          "25974785:30415339",
-          "25974785:30415340"
+          "26144369:30597164",
+          "26144369:30597165"
         ],
-        "source_updated_at": "2026-12-01T08:41:57+01:00"
+        "source_updated_at": "2026-12-02T11:23:23+01:00"
       },
-      "started_at": "2026-12-01T08:41:54+01:00"
+      "started_at": "2026-12-01T21:14:17+01:00"
     },
     "src-8f743356980591a9d1ac": {
       "alerts": [
@@ -15857,99 +16264,30 @@
       },
       "started_at": "2026-11-03T09:32:33+01:00"
     },
-    "src-b5f0069a9334c0a6a7da": {
-      "destinations": {
-        "channel": {
-          "chat_id": "@carreterascortadas_andalucia",
-          "content_hash": "27349f53bcb3a0d26040b9c63354862a7d969d525161e2a93cd0191c2a469998",
-          "message_thread_id": null,
-          "primary_id": 1086,
-          "primary_sent_at": "2026-12-01T13:15:22+01:00"
-        },
-        "forum": {
-          "chat_id": "-1001337700771",
-          "content_hash": "27349f53bcb3a0d26040b9c63354862a7d969d525161e2a93cd0191c2a469998",
-          "message_thread_id": 1359,
-          "primary_id": 13850,
-          "primary_sent_at": "2026-12-01T13:15:22+01:00"
-        }
-      },
-      "history": [
+    "src-c348aacb2b43a4ae4892": {
+      "alerts": [
         {
-          "at": "2026-12-01T08:43:25+01:00",
-          "description": "Cierre de entrada comunicado por Obras",
-          "event": "closed"
+          "created_at": "2026-12-02T12:05:50+01:00",
+          "delete_after": "2026-12-04T11:05:50+01:00",
+          "id": "57aa1224cca2d6bcca90b8e4",
+          "message": "<b>🟠 CORTE ACTUALIZADO</b>\n\n📍 Almería\n<i>Tabernas</i>\n\n<b>A-92</b>, Obras\n<i>376,000</i>\n<b>Singularidad: Salida</b>\n<i>Decreciente</i>\n\n<i>Actualizado: 02/12/2026 · 10:29 h</i>",
+          "sent": {
+            "channel": 1089,
+            "forum": 13856
+          }
         }
       ],
-      "initial_closure": {
-        "alternative": "",
-        "cause_code": "roadMaintenance",
-        "detail_code": "roadworks",
-        "direction": "increasing",
-        "km_end": "804.8",
-        "km_start": "804.5",
-        "localities": [
-          "Salteras",
-          "Santiponce"
-        ],
-        "province": "Sevilla",
-        "published_at": "2026-12-01T08:43:25+01:00",
-        "reason": "Obras",
-        "record_ids": [
-          "30565382"
-        ],
-        "road": "A-66",
-        "singularity": "entry",
-        "situation_ids": [
-          "26114855"
-        ],
-        "source_ids": [
-          "26114855:30565382"
-        ],
-        "source_updated_at": "2026-12-01T08:43:25+01:00"
-      },
-      "key": "src-b5f0069a9334c0a6a7da",
-      "latest_closure": {
-        "alternative": "",
-        "cause_code": "roadMaintenance",
-        "detail_code": "roadworks",
-        "direction": "increasing",
-        "km_end": "804.8",
-        "km_start": "804.5",
-        "localities": [
-          "Salteras",
-          "Santiponce"
-        ],
-        "province": "Sevilla",
-        "published_at": "2026-12-01T08:43:25+01:00",
-        "reason": "Obras",
-        "record_ids": [
-          "30565382"
-        ],
-        "road": "A-66",
-        "singularity": "entry",
-        "situation_ids": [
-          "26114855"
-        ],
-        "source_ids": [
-          "26114855:30565382"
-        ],
-        "source_updated_at": "2026-12-01T08:43:25+01:00"
-      },
-      "started_at": "2026-12-01T08:43:25+01:00"
-    },
-    "src-c348aacb2b43a4ae4892": {
       "destinations": {
         "channel": {
           "chat_id": "@carreterascortadas_andalucia",
-          "content_hash": "a93f14cc928c3c7a6872c24e4151173feff63a86fa6ed99edecb1c0fe242b552",
+          "content_hash": "89ca83fb860c136613ab4803155538e06d18c6fd5e4d9c3b3e69665aa971c2b2",
           "message_thread_id": null,
           "primary_id": 1067,
           "primary_sent_at": "2026-12-01T13:15:22+01:00"
         },
         "forum": {
           "chat_id": "-1001337700771",
-          "content_hash": "a93f14cc928c3c7a6872c24e4151173feff63a86fa6ed99edecb1c0fe242b552",
+          "content_hash": "89ca83fb860c136613ab4803155538e06d18c6fd5e4d9c3b3e69665aa971c2b2",
           "message_thread_id": 1299,
           "primary_id": 13831,
           "primary_sent_at": "2026-12-01T13:15:22+01:00"
@@ -15960,6 +16298,11 @@
           "at": "2026-12-01T07:01:00+01:00",
           "description": "Cierre de salida comunicado por Obras",
           "event": "closed"
+        },
+        {
+          "at": "2026-12-02T10:29:40+01:00",
+          "description": "Información del corte actualizada",
+          "event": "updated"
         }
       ],
       "initial_closure": {
@@ -16000,7 +16343,7 @@
           "Tabernas"
         ],
         "province": "Almería",
-        "published_at": "2026-12-01T07:01:00+01:00",
+        "published_at": "2026-12-02T10:29:40+01:00",
         "reason": "Obras",
         "record_ids": [
           "30456751"
@@ -16013,7 +16356,7 @@
         "source_ids": [
           "26011122:30456751"
         ],
-        "source_updated_at": "2026-12-01T07:01:00+01:00"
+        "source_updated_at": "2026-12-02T10:29:40+01:00"
       },
       "started_at": "2026-12-01T07:01:00+01:00"
     },
@@ -16100,89 +16443,6 @@
         "source_updated_at": "2026-11-19T08:09:05+01:00"
       },
       "started_at": "2026-11-19T08:09:01+01:00"
-    },
-    "src-d7674a56c46974ca55c8": {
-      "destinations": {
-        "channel": {
-          "chat_id": "@carreterascortadas_andalucia",
-          "content_hash": "473fea65bab48b816ba28ddb0ea49233b2dc894438a8bc0db5efc859f55451f0",
-          "message_thread_id": null,
-          "primary_id": 1079,
-          "primary_sent_at": "2026-12-01T13:15:22+01:00"
-        },
-        "forum": {
-          "chat_id": "-1001337700771",
-          "content_hash": "473fea65bab48b816ba28ddb0ea49233b2dc894438a8bc0db5efc859f55451f0",
-          "message_thread_id": 2396,
-          "primary_id": 13843,
-          "primary_sent_at": "2026-12-01T13:15:22+01:00"
-        }
-      },
-      "history": [
-        {
-          "at": "2026-12-01T08:41:42+01:00",
-          "description": "Cierre de entrada comunicado por Obras",
-          "event": "closed"
-        }
-      ],
-      "initial_closure": {
-        "alternative": "",
-        "cause_code": "roadMaintenance",
-        "detail_code": "roadworks",
-        "direction": "both",
-        "km_end": "15.8",
-        "km_start": "15",
-        "localities": [
-          "Huelva"
-        ],
-        "province": "Huelva",
-        "published_at": "2026-12-01T08:41:42+01:00",
-        "reason": "Obras",
-        "record_ids": [
-          "30415347",
-          "30415348"
-        ],
-        "road": "H-30",
-        "singularity": "entry",
-        "situation_ids": [
-          "25974785"
-        ],
-        "source_ids": [
-          "25974785:30415347",
-          "25974785:30415348"
-        ],
-        "source_updated_at": "2026-12-01T08:41:59+01:00"
-      },
-      "key": "src-d7674a56c46974ca55c8",
-      "latest_closure": {
-        "alternative": "",
-        "cause_code": "roadMaintenance",
-        "detail_code": "roadworks",
-        "direction": "both",
-        "km_end": "15.8",
-        "km_start": "15",
-        "localities": [
-          "Huelva"
-        ],
-        "province": "Huelva",
-        "published_at": "2026-12-01T08:41:42+01:00",
-        "reason": "Obras",
-        "record_ids": [
-          "30415347",
-          "30415348"
-        ],
-        "road": "H-30",
-        "singularity": "entry",
-        "situation_ids": [
-          "25974785"
-        ],
-        "source_ids": [
-          "25974785:30415347",
-          "25974785:30415348"
-        ],
-        "source_updated_at": "2026-12-01T08:41:59+01:00"
-      },
-      "started_at": "2026-12-01T08:41:42+01:00"
     },
     "src-db76da5ba5353206dfd1": {
       "alerts": [
@@ -16463,89 +16723,6 @@
       },
       "started_at": "2026-11-18T18:53:19+01:00"
     },
-    "src-f12db195ad804e9a4d05": {
-      "destinations": {
-        "channel": {
-          "chat_id": "@carreterascortadas_andalucia",
-          "content_hash": "44a2fef99d7627e43a6992ad2da97d806a0742fc6b70c4fc7c251ffcf5537f59",
-          "message_thread_id": null,
-          "primary_id": 1080,
-          "primary_sent_at": "2026-12-01T13:15:22+01:00"
-        },
-        "forum": {
-          "chat_id": "-1001337700771",
-          "content_hash": "44a2fef99d7627e43a6992ad2da97d806a0742fc6b70c4fc7c251ffcf5537f59",
-          "message_thread_id": 2396,
-          "primary_id": 13844,
-          "primary_sent_at": "2026-12-01T13:15:22+01:00"
-        }
-      },
-      "history": [
-        {
-          "at": "2026-12-01T08:41:47+01:00",
-          "description": "Cierre de salida comunicado por Obras",
-          "event": "closed"
-        }
-      ],
-      "initial_closure": {
-        "alternative": "",
-        "cause_code": "roadMaintenance",
-        "detail_code": "roadworks",
-        "direction": "both",
-        "km_end": "15.8",
-        "km_start": "15",
-        "localities": [
-          "Huelva"
-        ],
-        "province": "Huelva",
-        "published_at": "2026-12-01T08:41:47+01:00",
-        "reason": "Obras",
-        "record_ids": [
-          "30415355",
-          "30415356"
-        ],
-        "road": "H-30",
-        "singularity": "exit",
-        "situation_ids": [
-          "25974785"
-        ],
-        "source_ids": [
-          "25974785:30415355",
-          "25974785:30415356"
-        ],
-        "source_updated_at": "2026-12-01T08:42:02+01:00"
-      },
-      "key": "src-f12db195ad804e9a4d05",
-      "latest_closure": {
-        "alternative": "",
-        "cause_code": "roadMaintenance",
-        "detail_code": "roadworks",
-        "direction": "both",
-        "km_end": "15.8",
-        "km_start": "15",
-        "localities": [
-          "Huelva"
-        ],
-        "province": "Huelva",
-        "published_at": "2026-12-01T08:41:47+01:00",
-        "reason": "Obras",
-        "record_ids": [
-          "30415355",
-          "30415356"
-        ],
-        "road": "H-30",
-        "singularity": "exit",
-        "situation_ids": [
-          "25974785"
-        ],
-        "source_ids": [
-          "25974785:30415355",
-          "25974785:30415356"
-        ],
-        "source_updated_at": "2026-12-01T08:42:02+01:00"
-      },
-      "started_at": "2026-12-01T08:41:47+01:00"
-    },
     "src-f82f02585a8ca7bea74b": {
       "alerts": [],
       "destinations": {
@@ -16631,17 +16808,29 @@
       "started_at": "2026-11-04T08:20:34+01:00"
     },
     "src-fd46196f5bfea400f82b": {
+      "alerts": [
+        {
+          "created_at": "2026-12-02T12:05:50+01:00",
+          "delete_after": "2026-12-04T11:05:50+01:00",
+          "id": "57b8b3aece5e5cd0dd2fd8af",
+          "message": "<b>🟠 CORTE ACTUALIZADO</b>\n\n📍 Córdoba\n<i>Córdoba</i>\n\n<b>A-4</b>, Obras\n<i>383,200–387,000</i>\n<i>Decreciente</i>\n\n↪️ <b>Alternativa:</b> Tráfico desviado por un carril reversible habilitado en la calzada contraria\n\n<i>Actualizado: 02/12/2026 · 09:24 h</i>",
+          "sent": {
+            "channel": 1091,
+            "forum": 13858
+          }
+        }
+      ],
       "destinations": {
         "channel": {
           "chat_id": "@carreterascortadas_andalucia",
-          "content_hash": "64bdd5c5fdd94a1d8598118b28f597f318a4186943419b1ce91c93be6dab2eae",
+          "content_hash": "11ebfbb3af4525677f4e6c33ba3a830fecede38211af353785c2a29ea0006bd3",
           "message_thread_id": null,
           "primary_id": 1076,
           "primary_sent_at": "2026-12-01T13:15:22+01:00"
         },
         "forum": {
           "chat_id": "-1001337700771",
-          "content_hash": "64bdd5c5fdd94a1d8598118b28f597f318a4186943419b1ce91c93be6dab2eae",
+          "content_hash": "11ebfbb3af4525677f4e6c33ba3a830fecede38211af353785c2a29ea0006bd3",
           "message_thread_id": 1597,
           "primary_id": 13840,
           "primary_sent_at": "2026-12-01T13:15:22+01:00"
@@ -16652,6 +16841,11 @@
           "at": "2026-12-01T12:00:39+01:00",
           "description": "Corte comunicado por Obras",
           "event": "closed"
+        },
+        {
+          "at": "2026-12-02T09:24:30+01:00",
+          "description": "PK final: 389.3 → 387",
+          "event": "updated"
         }
       ],
       "initial_closure": {
@@ -16686,7 +16880,7 @@
         "cause_code": "roadMaintenance",
         "detail_code": "roadworks",
         "direction": "decreasing",
-        "km_end": "389.3",
+        "km_end": "387",
         "km_start": "383.2",
         "localities": [
           "Córdoba"
@@ -16705,11 +16899,11 @@
         "source_ids": [
           "26131213:30583231"
         ],
-        "source_updated_at": "2026-12-01T12:27:20+01:00"
+        "source_updated_at": "2026-12-02T09:24:30+01:00"
       },
       "started_at": "2026-12-01T12:00:39+01:00"
     }
   },
-  "updated_at": "2026-12-01T13:15:22+01:00",
+  "updated_at": "2026-12-02T12:05:50+01:00",
   "version": 1
 }
