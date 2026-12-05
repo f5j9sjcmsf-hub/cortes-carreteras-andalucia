@@ -1,37 +1,5 @@
 {
   "active": {
-    "src-0087b3e7e3d4cf2bb9b1": {
-      "alternative": "",
-      "cause_code": "roadMaintenance",
-      "detail_code": "roadworks",
-      "direction": "both",
-      "first_seen_at": "2026-11-09T21:44:30+01:00",
-      "km_end": "18.5",
-      "km_start": "5",
-      "last_changed_at": "2026-11-10T11:58:16+01:00",
-      "last_seen_at": "2026-12-04T18:15:20+01:00",
-      "localities": [
-        "La Puebla de los Infantes",
-        "Lora del Río"
-      ],
-      "province": "Sevilla",
-      "published_at": "2026-11-10T07:06:05+01:00",
-      "reason": "Obras",
-      "record_ids": [
-        "29857866",
-        "29857867"
-      ],
-      "road": "SE-6102",
-      "singularity": "",
-      "situation_ids": [
-        "25454728"
-      ],
-      "source_ids": [
-        "25454728:29857866",
-        "25454728:29857867"
-      ],
-      "source_updated_at": "2026-11-10T07:06:14+01:00"
-    },
     "src-0abf298ae0c31da28d63": {
       "alternative": "",
       "cause_code": "roadMaintenance",
@@ -41,7 +9,7 @@
       "km_end": "22.3",
       "km_start": "0",
       "last_changed_at": "2026-12-02T12:05:50+01:00",
-      "last_seen_at": "2026-12-04T18:15:20+01:00",
+      "last_seen_at": "2026-12-05T01:01:41+01:00",
       "localities": [
         "Arahal",
         "Carmona"
@@ -73,7 +41,7 @@
       "km_end": "5",
       "km_start": "0",
       "last_changed_at": "2026-11-24T10:26:47+01:00",
-      "last_seen_at": "2026-12-04T18:15:20+01:00",
+      "last_seen_at": "2026-12-05T01:01:41+01:00",
       "localities": [
         "Antequera"
       ],
@@ -104,7 +72,7 @@
       "km_end": "14.14",
       "km_start": "13.64",
       "last_changed_at": "2026-09-29T19:22:44+02:00",
-      "last_seen_at": "2026-12-04T18:15:20+01:00",
+      "last_seen_at": "2026-12-05T01:01:41+01:00",
       "localities": [
         "Marchena"
       ],
@@ -133,7 +101,7 @@
       "km_end": "18",
       "km_start": "9",
       "last_changed_at": "2026-09-28T08:04:05+02:00",
-      "last_seen_at": "2026-12-04T18:15:20+01:00",
+      "last_seen_at": "2026-12-05T01:01:41+01:00",
       "localities": [
         "Arcos de la Frontera",
         "Espera"
@@ -163,7 +131,7 @@
       "km_end": "15.7",
       "km_start": "7.8",
       "last_changed_at": "2026-12-04T18:15:20+01:00",
-      "last_seen_at": "2026-12-04T18:15:20+01:00",
+      "last_seen_at": "2026-12-05T01:01:41+01:00",
       "localities": [
         "Cantillana",
         "Villanueva del Río y Minas"
@@ -195,7 +163,7 @@
       "km_end": "8",
       "km_start": "7",
       "last_changed_at": "2026-10-29T18:26:29+01:00",
-      "last_seen_at": "2026-12-04T18:15:20+01:00",
+      "last_seen_at": "2026-12-05T01:01:41+01:00",
       "localities": [
         "Zalamea la Real"
       ],
@@ -226,7 +194,7 @@
       "km_end": "31",
       "km_start": "25",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-04T18:15:20+01:00",
+      "last_seen_at": "2026-12-05T01:01:41+01:00",
       "localities": [
         "Medina Sidonia"
       ],
@@ -255,7 +223,7 @@
       "km_end": "0.6",
       "km_start": "0",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-04T18:15:20+01:00",
+      "last_seen_at": "2026-12-05T01:01:41+01:00",
       "localities": [
         "Almedinilla"
       ],
@@ -284,7 +252,7 @@
       "km_end": "12.1",
       "km_start": "0",
       "last_changed_at": "2026-09-15T09:01:07+02:00",
-      "last_seen_at": "2026-12-04T18:15:20+01:00",
+      "last_seen_at": "2026-12-05T01:01:41+01:00",
       "localities": [
         "Écija"
       ],
@@ -315,7 +283,7 @@
       "km_end": "30",
       "km_start": "27",
       "last_changed_at": "2026-10-26T12:24:15+01:00",
-      "last_seen_at": "2026-12-04T18:15:20+01:00",
+      "last_seen_at": "2026-12-05T01:01:41+01:00",
       "localities": [
         "Arroyomolinos de León"
       ],
@@ -346,7 +314,7 @@
       "km_end": "2.16",
       "km_start": "0",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-04T18:15:20+01:00",
+      "last_seen_at": "2026-12-05T01:01:41+01:00",
       "localities": [
         "Sevilla"
       ],
@@ -375,7 +343,7 @@
       "km_end": "0.5",
       "km_start": "0",
       "last_changed_at": "2026-10-30T16:03:49+01:00",
-      "last_seen_at": "2026-12-04T18:15:20+01:00",
+      "last_seen_at": "2026-12-05T01:01:41+01:00",
       "localities": [
         "San Roque"
       ],
@@ -406,7 +374,7 @@
       "km_end": "12.3",
       "km_start": "12",
       "last_changed_at": "2026-12-03T14:27:03+01:00",
-      "last_seen_at": "2026-12-04T18:15:20+01:00",
+      "last_seen_at": "2026-12-05T01:01:41+01:00",
       "localities": [
         "La Granjuela"
       ],
@@ -437,7 +405,7 @@
       "km_end": "11",
       "km_start": "2",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-04T18:15:20+01:00",
+      "last_seen_at": "2026-12-05T01:01:41+01:00",
       "localities": [
         "Carmona"
       ],
@@ -466,7 +434,7 @@
       "km_end": "17",
       "km_start": "13",
       "last_changed_at": "2026-12-02T12:05:50+01:00",
-      "last_seen_at": "2026-12-04T18:15:20+01:00",
+      "last_seen_at": "2026-12-05T01:01:41+01:00",
       "localities": [
         "El Gastor",
         "Grazalema"
@@ -498,7 +466,7 @@
       "km_end": "18",
       "km_start": "9.2",
       "last_changed_at": "2026-09-28T08:04:05+02:00",
-      "last_seen_at": "2026-12-04T18:15:20+01:00",
+      "last_seen_at": "2026-12-05T01:01:41+01:00",
       "localities": [
         "Arcos de la Frontera",
         "Espera"
@@ -528,7 +496,7 @@
       "km_end": "33",
       "km_start": "30",
       "last_changed_at": "2026-11-25T14:31:44+01:00",
-      "last_seen_at": "2026-12-04T18:15:20+01:00",
+      "last_seen_at": "2026-12-05T01:01:41+01:00",
       "localities": [
         "Algodonales"
       ],
@@ -559,7 +527,7 @@
       "km_end": "64",
       "km_start": "61.8",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-04T18:15:20+01:00",
+      "last_seen_at": "2026-12-05T01:01:41+01:00",
       "localities": [
         "Villacarrillo"
       ],
@@ -588,7 +556,7 @@
       "km_end": "7.35",
       "km_start": "0",
       "last_changed_at": "2026-12-04T18:15:20+01:00",
-      "last_seen_at": "2026-12-04T18:15:20+01:00",
+      "last_seen_at": "2026-12-05T01:01:41+01:00",
       "localities": [
         "Güéjar Sierra",
         "Monachil"
@@ -618,7 +586,7 @@
       "km_end": "3",
       "km_start": "0",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-04T18:15:20+01:00",
+      "last_seen_at": "2026-12-05T01:01:41+01:00",
       "localities": [
         "Lucainena de las Torres",
         "Turrillas"
@@ -650,7 +618,7 @@
       "km_end": "16.1",
       "km_start": "14.7",
       "last_changed_at": "2026-10-28T15:23:48+01:00",
-      "last_seen_at": "2026-12-04T18:15:20+01:00",
+      "last_seen_at": "2026-12-05T01:01:41+01:00",
       "localities": [
         "Priego de Córdoba"
       ],
@@ -681,7 +649,7 @@
       "km_end": "392.3",
       "km_start": "390",
       "last_changed_at": "2026-11-27T16:15:17+01:00",
-      "last_seen_at": "2026-12-04T18:15:20+01:00",
+      "last_seen_at": "2026-12-05T01:01:41+01:00",
       "localities": [
         "Pechina",
         "Viator"
@@ -711,7 +679,7 @@
       "km_end": "9.8",
       "km_start": "8.3",
       "last_changed_at": "2026-11-19T14:55:25+01:00",
-      "last_seen_at": "2026-12-04T18:15:20+01:00",
+      "last_seen_at": "2026-12-05T01:01:41+01:00",
       "localities": [
         "Marchena"
       ],
@@ -742,7 +710,7 @@
       "km_end": "3.38",
       "km_start": "3.28",
       "last_changed_at": "2026-12-01T00:33:33+01:00",
-      "last_seen_at": "2026-12-04T18:15:20+01:00",
+      "last_seen_at": "2026-12-05T01:01:41+01:00",
       "localities": [
         "Manzanilla"
       ],
@@ -764,36 +732,6 @@
       ],
       "source_updated_at": "2026-11-30T15:41:35+01:00"
     },
-    "src-f6edfb7f3c8553b761a5": {
-      "alternative": "",
-      "cause_code": "roadMaintenance",
-      "detail_code": "roadworks",
-      "direction": "increasing",
-      "first_seen_at": "2026-12-03T14:27:03+01:00",
-      "km_end": "12.7",
-      "km_start": "0",
-      "last_changed_at": "2026-12-04T09:20:52+01:00",
-      "last_seen_at": "2026-12-04T18:15:20+01:00",
-      "localities": [
-        "Cazalla de la Sierra",
-        "El Pedroso"
-      ],
-      "province": "Sevilla",
-      "published_at": "2026-12-04T08:13:22+01:00",
-      "reason": "Obras",
-      "record_ids": [
-        "30627805"
-      ],
-      "road": "A-8101",
-      "singularity": "",
-      "situation_ids": [
-        "26173606"
-      ],
-      "source_ids": [
-        "26173606:30627805"
-      ],
-      "source_updated_at": "2026-12-04T08:13:22+01:00"
-    },
     "src-f82f02585a8ca7bea74b": {
       "alternative": "",
       "cause_code": "roadMaintenance",
@@ -803,7 +741,7 @@
       "km_end": "28.4",
       "km_start": "27.7",
       "last_changed_at": "2026-11-04T10:56:31+01:00",
-      "last_seen_at": "2026-12-04T18:15:20+01:00",
+      "last_seen_at": "2026-12-05T01:01:41+01:00",
       "localities": [
         "La Rambla"
       ],
@@ -828,7 +766,7 @@
   },
   "initialized": true,
   "initialized_at": "2026-08-27T00:52:31+02:00",
-  "revision": 4755,
+  "revision": 4756,
   "telegram_archive": [
     {
       "final_summary": "<b>🟢 CORTE FINALIZADO</b>\n\n📍 Granada\n<i>Polopos</i>\n\n<b>GR-6204</b>, Otro motivo: sports meeting\n<i>7,000–13,000</i>\n<i>Creciente</i>\n\n<b>Historial de la incidencia</b>\n• 03/10/2026 · 10:03 h — Corte comunicado por Otro motivo: sports meeting\n• 03/10/2026 · 15:53 h — Carretera reabierta\n\n<i>Duración total: 5 horas y 50 minutos</i>",
@@ -15076,16 +15014,165 @@
         "source_updated_at": "2026-12-02T09:24:30+01:00"
       },
       "started_at": "2026-12-01T12:00:39+01:00"
+    },
+    {
+      "final_summary": "<b>🟢 CORTE FINALIZADO</b>\n\n📍 Sevilla\n<i>La Puebla de los Infantes / Lora del Río</i>\n\n<b>SE-6102</b>, Obras\n<i>5,000–18,500</i>\n<i>Doble sentido</i>\n\n<b>Historial de la incidencia</b>\n• 09/11/2026 · 12:39 h — Corte comunicado por Obras\n• 10/11/2026 · 07:06 h — Información del corte actualizada\n• 05/12/2026 · 01:01 h — Carretera reabierta\n\n<i>Duración total: 25 días y 12 horas y 22 minutos</i>",
+      "finalized_at": "2026-12-05T01:01:41+01:00",
+      "history": [
+        {
+          "at": "2026-11-09T12:39:07+01:00",
+          "description": "Corte comunicado por Obras",
+          "event": "closed"
+        },
+        {
+          "at": "2026-11-10T07:06:14+01:00",
+          "description": "Información del corte actualizada",
+          "event": "updated"
+        },
+        {
+          "at": "2026-12-05T01:01:41+01:00",
+          "description": "Carretera reabierta",
+          "event": "reopened"
+        }
+      ],
+      "initial_closure": {
+        "alternative": "",
+        "cause_code": "roadMaintenance",
+        "detail_code": "roadworks",
+        "direction": "both",
+        "km_end": "18.5",
+        "km_start": "5",
+        "localities": [
+          "La Puebla de los Infantes",
+          "Lora del Río"
+        ],
+        "province": "Sevilla",
+        "published_at": "2026-11-09T12:39:07+01:00",
+        "reason": "Obras",
+        "record_ids": [
+          "29859156"
+        ],
+        "road": "SE-6102",
+        "singularity": "",
+        "situation_ids": [
+          "25455959"
+        ],
+        "source_ids": [
+          "25455959:29859156"
+        ],
+        "source_updated_at": "2026-11-09T12:39:07+01:00"
+      },
+      "key": "src-0087b3e7e3d4cf2bb9b1",
+      "latest_closure": {
+        "alternative": "",
+        "cause_code": "roadMaintenance",
+        "detail_code": "roadworks",
+        "direction": "both",
+        "km_end": "18.5",
+        "km_start": "5",
+        "localities": [
+          "La Puebla de los Infantes",
+          "Lora del Río"
+        ],
+        "province": "Sevilla",
+        "published_at": "2026-11-10T07:06:05+01:00",
+        "reason": "Obras",
+        "record_ids": [
+          "29857866",
+          "29857867"
+        ],
+        "road": "SE-6102",
+        "singularity": "",
+        "situation_ids": [
+          "25454728"
+        ],
+        "source_ids": [
+          "25454728:29857866",
+          "25454728:29857867"
+        ],
+        "source_updated_at": "2026-11-10T07:06:14+01:00"
+      },
+      "started_at": "2026-11-09T12:39:07+01:00"
+    },
+    {
+      "final_summary": "<b>🟢 CORTE FINALIZADO</b>\n\n📍 Sevilla\n<i>Cazalla de la Sierra / El Pedroso</i>\n\n<b>A-8101</b>, Obras\n<i>0,000–12,700</i>\n<i>Creciente</i>\n\n<b>Historial de la incidencia</b>\n• 03/12/2026 · 08:51 h — Corte comunicado por Obras\n• 04/12/2026 · 08:13 h — Información del corte actualizada\n• 05/12/2026 · 01:01 h — Carretera reabierta\n\n<i>Duración total: 1 día y 16 horas y 10 minutos</i>",
+      "finalized_at": "2026-12-05T01:01:41+01:00",
+      "history": [
+        {
+          "at": "2026-12-03T08:51:28+01:00",
+          "description": "Corte comunicado por Obras",
+          "event": "closed"
+        },
+        {
+          "at": "2026-12-04T08:13:22+01:00",
+          "description": "Información del corte actualizada",
+          "event": "updated"
+        },
+        {
+          "at": "2026-12-05T01:01:41+01:00",
+          "description": "Carretera reabierta",
+          "event": "reopened"
+        }
+      ],
+      "initial_closure": {
+        "alternative": "",
+        "cause_code": "roadMaintenance",
+        "detail_code": "roadworks",
+        "direction": "increasing",
+        "km_end": "12.7",
+        "km_start": "0",
+        "localities": [
+          "Cazalla de la Sierra",
+          "El Pedroso"
+        ],
+        "province": "Sevilla",
+        "published_at": "2026-12-03T08:51:28+01:00",
+        "reason": "Obras",
+        "record_ids": [
+          "30627803"
+        ],
+        "road": "A-8101",
+        "singularity": "",
+        "situation_ids": [
+          "26173606"
+        ],
+        "source_ids": [
+          "26173606:30627803"
+        ],
+        "source_updated_at": "2026-12-03T08:51:28+01:00"
+      },
+      "key": "src-f6edfb7f3c8553b761a5",
+      "latest_closure": {
+        "alternative": "",
+        "cause_code": "roadMaintenance",
+        "detail_code": "roadworks",
+        "direction": "increasing",
+        "km_end": "12.7",
+        "km_start": "0",
+        "localities": [
+          "Cazalla de la Sierra",
+          "El Pedroso"
+        ],
+        "province": "Sevilla",
+        "published_at": "2026-12-04T08:13:22+01:00",
+        "reason": "Obras",
+        "record_ids": [
+          "30627805"
+        ],
+        "road": "A-8101",
+        "singularity": "",
+        "situation_ids": [
+          "26173606"
+        ],
+        "source_ids": [
+          "26173606:30627805"
+        ],
+        "source_updated_at": "2026-12-04T08:13:22+01:00"
+      },
+      "started_at": "2026-12-03T08:51:28+01:00"
     }
   ],
   "telegram_cleanup": [
-    {
-      "chat_id": "@carreterascortadas_andalucia",
-      "created_at": "2026-11-28T00:39:10+01:00",
-      "delete_after": "2026-11-29T23:39:10+01:00",
-      "destination": "channel",
-      "message_id": 1033
-    },
     {
       "chat_id": "@carreterascortadas_andalucia",
       "created_at": "2026-11-29T03:40:35+01:00",
@@ -15659,98 +15746,37 @@
       "delete_after": "2026-12-06T17:15:20+01:00",
       "destination": "forum",
       "message_id": 13887
+    },
+    {
+      "chat_id": "@carreterascortadas_andalucia",
+      "created_at": "2026-12-05T01:01:41+01:00",
+      "delete_after": "2026-12-07T00:01:41+01:00",
+      "destination": "channel",
+      "message_id": 1121
+    },
+    {
+      "chat_id": "-1001337700771",
+      "created_at": "2026-12-05T01:01:41+01:00",
+      "delete_after": "2026-12-07T00:01:41+01:00",
+      "destination": "forum",
+      "message_id": 13890
+    },
+    {
+      "chat_id": "@carreterascortadas_andalucia",
+      "created_at": "2026-12-05T01:01:41+01:00",
+      "delete_after": "2026-12-07T00:01:41+01:00",
+      "destination": "channel",
+      "message_id": 1122
+    },
+    {
+      "chat_id": "-1001337700771",
+      "created_at": "2026-12-05T01:01:41+01:00",
+      "delete_after": "2026-12-07T00:01:41+01:00",
+      "destination": "forum",
+      "message_id": 13891
     }
   ],
   "telegram_incidents": {
-    "src-0087b3e7e3d4cf2bb9b1": {
-      "alerts": [],
-      "destinations": {
-        "channel": {
-          "chat_id": "@carreterascortadas_andalucia",
-          "content_hash": "011e1054498480964c1e9107126e838909aad2c6395761be0d90f1f5d2e7454b",
-          "message_thread_id": null,
-          "primary_id": 913,
-          "primary_sent_at": "2026-11-09T21:44:30+01:00"
-        },
-        "forum": {
-          "chat_id": "-1001337700771",
-          "content_hash": "011e1054498480964c1e9107126e838909aad2c6395761be0d90f1f5d2e7454b",
-          "message_thread_id": 1359,
-          "primary_id": 13454,
-          "primary_sent_at": "2026-11-09T21:44:30+01:00"
-        }
-      },
-      "history": [
-        {
-          "at": "2026-11-09T12:39:07+01:00",
-          "description": "Corte comunicado por Obras",
-          "event": "closed"
-        },
-        {
-          "at": "2026-11-10T07:06:14+01:00",
-          "description": "Información del corte actualizada",
-          "event": "updated"
-        }
-      ],
-      "initial_closure": {
-        "alternative": "",
-        "cause_code": "roadMaintenance",
-        "detail_code": "roadworks",
-        "direction": "both",
-        "km_end": "18.5",
-        "km_start": "5",
-        "localities": [
-          "La Puebla de los Infantes",
-          "Lora del Río"
-        ],
-        "province": "Sevilla",
-        "published_at": "2026-11-09T12:39:07+01:00",
-        "reason": "Obras",
-        "record_ids": [
-          "29859156"
-        ],
-        "road": "SE-6102",
-        "singularity": "",
-        "situation_ids": [
-          "25455959"
-        ],
-        "source_ids": [
-          "25455959:29859156"
-        ],
-        "source_updated_at": "2026-11-09T12:39:07+01:00"
-      },
-      "key": "src-0087b3e7e3d4cf2bb9b1",
-      "latest_closure": {
-        "alternative": "",
-        "cause_code": "roadMaintenance",
-        "detail_code": "roadworks",
-        "direction": "both",
-        "km_end": "18.5",
-        "km_start": "5",
-        "localities": [
-          "La Puebla de los Infantes",
-          "Lora del Río"
-        ],
-        "province": "Sevilla",
-        "published_at": "2026-11-10T07:06:05+01:00",
-        "reason": "Obras",
-        "record_ids": [
-          "29857866",
-          "29857867"
-        ],
-        "road": "SE-6102",
-        "singularity": "",
-        "situation_ids": [
-          "25454728"
-        ],
-        "source_ids": [
-          "25454728:29857866",
-          "25454728:29857867"
-        ],
-        "source_updated_at": "2026-11-10T07:06:14+01:00"
-      },
-      "started_at": "2026-11-09T12:39:07+01:00"
-    },
     "src-0abf298ae0c31da28d63": {
       "alerts": [],
       "destinations": {
@@ -16626,6 +16652,7 @@
       "status": "closing"
     },
     "src-a5f8cb53253554210d27": {
+      "alerts": [],
       "destinations": {
         "channel": {
           "chat_id": "@carreterascortadas_andalucia",
@@ -17154,104 +17181,6 @@
       },
       "started_at": "2026-10-16T10:04:16+02:00"
     },
-    "src-f6edfb7f3c8553b761a5": {
-      "alerts": [
-        {
-          "created_at": "2026-12-04T09:20:52+01:00",
-          "delete_after": "2026-12-06T08:20:52+01:00",
-          "id": "09eb4f0099cf7ef5d8a84570",
-          "message": "<b>🟠 CORTE ACTUALIZADO</b>\n\n📍 Sevilla\n<i>Cazalla de la Sierra / El Pedroso</i>\n\n<b>A-8101</b>, Obras\n<i>0,000–12,700</i>\n<i>Creciente</i>\n\n<i>Actualizado: 04/12/2026 · 08:13 h</i>",
-          "sent": {
-            "channel": 1112,
-            "forum": 13880
-          }
-        }
-      ],
-      "destinations": {
-        "channel": {
-          "chat_id": "@carreterascortadas_andalucia",
-          "content_hash": "14acc341208cf74a73ec7a1c9147a211dd8056d8d0c0c1ad3165c1dfdb150982",
-          "message_thread_id": null,
-          "primary_id": 1107,
-          "primary_sent_at": "2026-12-03T14:27:03+01:00"
-        },
-        "forum": {
-          "chat_id": "-1001337700771",
-          "content_hash": "14acc341208cf74a73ec7a1c9147a211dd8056d8d0c0c1ad3165c1dfdb150982",
-          "message_thread_id": 1359,
-          "primary_id": 13874,
-          "primary_sent_at": "2026-12-03T14:27:03+01:00"
-        }
-      },
-      "history": [
-        {
-          "at": "2026-12-03T08:51:28+01:00",
-          "description": "Corte comunicado por Obras",
-          "event": "closed"
-        },
-        {
-          "at": "2026-12-04T08:13:22+01:00",
-          "description": "Información del corte actualizada",
-          "event": "updated"
-        }
-      ],
-      "initial_closure": {
-        "alternative": "",
-        "cause_code": "roadMaintenance",
-        "detail_code": "roadworks",
-        "direction": "increasing",
-        "km_end": "12.7",
-        "km_start": "0",
-        "localities": [
-          "Cazalla de la Sierra",
-          "El Pedroso"
-        ],
-        "province": "Sevilla",
-        "published_at": "2026-12-03T08:51:28+01:00",
-        "reason": "Obras",
-        "record_ids": [
-          "30627803"
-        ],
-        "road": "A-8101",
-        "singularity": "",
-        "situation_ids": [
-          "26173606"
-        ],
-        "source_ids": [
-          "26173606:30627803"
-        ],
-        "source_updated_at": "2026-12-03T08:51:28+01:00"
-      },
-      "key": "src-f6edfb7f3c8553b761a5",
-      "latest_closure": {
-        "alternative": "",
-        "cause_code": "roadMaintenance",
-        "detail_code": "roadworks",
-        "direction": "increasing",
-        "km_end": "12.7",
-        "km_start": "0",
-        "localities": [
-          "Cazalla de la Sierra",
-          "El Pedroso"
-        ],
-        "province": "Sevilla",
-        "published_at": "2026-12-04T08:13:22+01:00",
-        "reason": "Obras",
-        "record_ids": [
-          "30627805"
-        ],
-        "road": "A-8101",
-        "singularity": "",
-        "situation_ids": [
-          "26173606"
-        ],
-        "source_ids": [
-          "26173606:30627805"
-        ],
-        "source_updated_at": "2026-12-04T08:13:22+01:00"
-      },
-      "started_at": "2026-12-03T08:51:28+01:00"
-    },
     "src-f82f02585a8ca7bea74b": {
       "alerts": [],
       "destinations": {
@@ -17337,6 +17266,6 @@
       "started_at": "2026-11-04T08:20:34+01:00"
     }
   },
-  "updated_at": "2026-12-04T18:15:20+01:00",
+  "updated_at": "2026-12-05T01:01:41+01:00",
   "version": 1
 }
