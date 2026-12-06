@@ -9,7 +9,7 @@
       "km_end": "22.3",
       "km_start": "0",
       "last_changed_at": "2026-12-02T12:05:50+01:00",
-      "last_seen_at": "2026-12-06T13:40:16+01:00",
+      "last_seen_at": "2026-12-06T21:57:17+01:00",
       "localities": [
         "Arahal",
         "Carmona"
@@ -41,7 +41,7 @@
       "km_end": "5",
       "km_start": "0",
       "last_changed_at": "2026-11-24T10:26:47+01:00",
-      "last_seen_at": "2026-12-06T13:40:16+01:00",
+      "last_seen_at": "2026-12-06T21:57:17+01:00",
       "localities": [
         "Antequera"
       ],
@@ -72,7 +72,7 @@
       "km_end": "14.14",
       "km_start": "13.64",
       "last_changed_at": "2026-09-29T19:22:44+02:00",
-      "last_seen_at": "2026-12-06T13:40:16+01:00",
+      "last_seen_at": "2026-12-06T21:57:17+01:00",
       "localities": [
         "Marchena"
       ],
@@ -101,7 +101,7 @@
       "km_end": "18",
       "km_start": "9",
       "last_changed_at": "2026-09-28T08:04:05+02:00",
-      "last_seen_at": "2026-12-06T13:40:16+01:00",
+      "last_seen_at": "2026-12-06T21:57:17+01:00",
       "localities": [
         "Arcos de la Frontera",
         "Espera"
@@ -131,7 +131,7 @@
       "km_end": "15.7",
       "km_start": "7.8",
       "last_changed_at": "2026-12-04T18:15:20+01:00",
-      "last_seen_at": "2026-12-06T13:40:16+01:00",
+      "last_seen_at": "2026-12-06T21:57:17+01:00",
       "localities": [
         "Cantillana",
         "Villanueva del Río y Minas"
@@ -163,7 +163,7 @@
       "km_end": "8",
       "km_start": "7",
       "last_changed_at": "2026-10-29T18:26:29+01:00",
-      "last_seen_at": "2026-12-06T13:40:16+01:00",
+      "last_seen_at": "2026-12-06T21:57:17+01:00",
       "localities": [
         "Zalamea la Real"
       ],
@@ -194,7 +194,7 @@
       "km_end": "31",
       "km_start": "25",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-06T13:40:16+01:00",
+      "last_seen_at": "2026-12-06T21:57:17+01:00",
       "localities": [
         "Medina Sidonia"
       ],
@@ -223,7 +223,7 @@
       "km_end": "0.6",
       "km_start": "0",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-06T13:40:16+01:00",
+      "last_seen_at": "2026-12-06T21:57:17+01:00",
       "localities": [
         "Almedinilla"
       ],
@@ -252,7 +252,7 @@
       "km_end": "12.1",
       "km_start": "0",
       "last_changed_at": "2026-09-15T09:01:07+02:00",
-      "last_seen_at": "2026-12-06T13:40:16+01:00",
+      "last_seen_at": "2026-12-06T21:57:17+01:00",
       "localities": [
         "Écija"
       ],
@@ -283,7 +283,7 @@
       "km_end": "30",
       "km_start": "27",
       "last_changed_at": "2026-10-26T12:24:15+01:00",
-      "last_seen_at": "2026-12-06T13:40:16+01:00",
+      "last_seen_at": "2026-12-06T21:57:17+01:00",
       "localities": [
         "Arroyomolinos de León"
       ],
@@ -314,7 +314,7 @@
       "km_end": "2.16",
       "km_start": "0",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-06T13:40:16+01:00",
+      "last_seen_at": "2026-12-06T21:57:17+01:00",
       "localities": [
         "Sevilla"
       ],
@@ -343,7 +343,7 @@
       "km_end": "0.5",
       "km_start": "0",
       "last_changed_at": "2026-10-30T16:03:49+01:00",
-      "last_seen_at": "2026-12-06T13:40:16+01:00",
+      "last_seen_at": "2026-12-06T21:57:17+01:00",
       "localities": [
         "San Roque"
       ],
@@ -365,35 +365,6 @@
       ],
       "source_updated_at": "2026-10-30T14:26:49+01:00"
     },
-    "src-4b20e607400f24f0142a": {
-      "alternative": "",
-      "cause_code": "infrastructureDamageObstruction",
-      "detail_code": "damagedRoadSurface",
-      "direction": "both",
-      "first_seen_at": "2026-12-06T13:40:16+01:00",
-      "km_end": "2",
-      "km_start": "2",
-      "last_changed_at": "2026-12-06T13:40:16+01:00",
-      "last_seen_at": "2026-12-06T13:40:16+01:00",
-      "localities": [
-        "Utrera"
-      ],
-      "province": "Sevilla",
-      "published_at": "2026-12-06T13:34:20+01:00",
-      "reason": "Daños en la calzada",
-      "record_ids": [
-        "30765572"
-      ],
-      "road": "A-8030",
-      "singularity": "",
-      "situation_ids": [
-        "26303726"
-      ],
-      "source_ids": [
-        "26303726:30765572"
-      ],
-      "source_updated_at": "2026-12-06T13:34:20+01:00"
-    },
     "src-4fb08c19b1b4ee377be3": {
       "alternative": "",
       "cause_code": "roadMaintenance",
@@ -403,7 +374,7 @@
       "km_end": "12.3",
       "km_start": "12",
       "last_changed_at": "2026-12-03T14:27:03+01:00",
-      "last_seen_at": "2026-12-06T13:40:16+01:00",
+      "last_seen_at": "2026-12-06T21:57:17+01:00",
       "localities": [
         "La Granjuela"
       ],
@@ -434,7 +405,7 @@
       "km_end": "11",
       "km_start": "2",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-06T13:40:16+01:00",
+      "last_seen_at": "2026-12-06T21:57:17+01:00",
       "localities": [
         "Carmona"
       ],
@@ -463,7 +434,7 @@
       "km_end": "17",
       "km_start": "13",
       "last_changed_at": "2026-12-02T12:05:50+01:00",
-      "last_seen_at": "2026-12-06T13:40:16+01:00",
+      "last_seen_at": "2026-12-06T21:57:17+01:00",
       "localities": [
         "El Gastor",
         "Grazalema"
@@ -495,7 +466,7 @@
       "km_end": "18",
       "km_start": "9.2",
       "last_changed_at": "2026-09-28T08:04:05+02:00",
-      "last_seen_at": "2026-12-06T13:40:16+01:00",
+      "last_seen_at": "2026-12-06T21:57:17+01:00",
       "localities": [
         "Arcos de la Frontera",
         "Espera"
@@ -525,7 +496,7 @@
       "km_end": "33",
       "km_start": "30",
       "last_changed_at": "2026-11-25T14:31:44+01:00",
-      "last_seen_at": "2026-12-06T13:40:16+01:00",
+      "last_seen_at": "2026-12-06T21:57:17+01:00",
       "localities": [
         "Algodonales"
       ],
@@ -556,7 +527,7 @@
       "km_end": "64",
       "km_start": "61.8",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-06T13:40:16+01:00",
+      "last_seen_at": "2026-12-06T21:57:17+01:00",
       "localities": [
         "Villacarrillo"
       ],
@@ -585,7 +556,7 @@
       "km_end": "7.35",
       "km_start": "0",
       "last_changed_at": "2026-12-04T18:15:20+01:00",
-      "last_seen_at": "2026-12-06T13:40:16+01:00",
+      "last_seen_at": "2026-12-06T21:57:17+01:00",
       "localities": [
         "Güéjar Sierra",
         "Monachil"
@@ -615,7 +586,7 @@
       "km_end": "3",
       "km_start": "0",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-06T13:40:16+01:00",
+      "last_seen_at": "2026-12-06T21:57:17+01:00",
       "localities": [
         "Lucainena de las Torres",
         "Turrillas"
@@ -647,7 +618,7 @@
       "km_end": "16.1",
       "km_start": "14.7",
       "last_changed_at": "2026-10-28T15:23:48+01:00",
-      "last_seen_at": "2026-12-06T13:40:16+01:00",
+      "last_seen_at": "2026-12-06T21:57:17+01:00",
       "localities": [
         "Priego de Córdoba"
       ],
@@ -678,7 +649,7 @@
       "km_end": "392.3",
       "km_start": "390",
       "last_changed_at": "2026-11-27T16:15:17+01:00",
-      "last_seen_at": "2026-12-06T13:40:16+01:00",
+      "last_seen_at": "2026-12-06T21:57:17+01:00",
       "localities": [
         "Pechina",
         "Viator"
@@ -708,7 +679,7 @@
       "km_end": "9.8",
       "km_start": "8.3",
       "last_changed_at": "2026-11-19T14:55:25+01:00",
-      "last_seen_at": "2026-12-06T13:40:16+01:00",
+      "last_seen_at": "2026-12-06T21:57:17+01:00",
       "localities": [
         "Marchena"
       ],
@@ -730,6 +701,36 @@
       ],
       "source_updated_at": "2026-11-19T08:09:05+01:00"
     },
+    "src-d533f959859d864616d4": {
+      "alternative": "",
+      "cause_code": "poorEnvironment",
+      "detail_code": "snowfall",
+      "direction": "both",
+      "first_seen_at": "2026-12-06T21:57:17+01:00",
+      "km_end": "38.54",
+      "km_start": "36",
+      "last_changed_at": "2026-12-06T21:57:17+01:00",
+      "last_seen_at": "2026-12-06T21:57:17+01:00",
+      "localities": [
+        "Güéjar Sierra",
+        "Monachil"
+      ],
+      "province": "Granada",
+      "published_at": "2026-12-06T18:45:29+01:00",
+      "reason": "Nevada",
+      "record_ids": [
+        "30771739"
+      ],
+      "road": "A-395",
+      "singularity": "",
+      "situation_ids": [
+        "26309827"
+      ],
+      "source_ids": [
+        "26309827:30771739"
+      ],
+      "source_updated_at": "2026-12-06T18:45:29+01:00"
+    },
     "src-db76da5ba5353206dfd1": {
       "alternative": "",
       "cause_code": "roadMaintenance",
@@ -739,7 +740,7 @@
       "km_end": "3.38",
       "km_start": "3.28",
       "last_changed_at": "2026-12-01T00:33:33+01:00",
-      "last_seen_at": "2026-12-06T13:40:16+01:00",
+      "last_seen_at": "2026-12-06T21:57:17+01:00",
       "localities": [
         "Manzanilla"
       ],
@@ -770,7 +771,7 @@
       "km_end": "28.4",
       "km_start": "27.7",
       "last_changed_at": "2026-11-04T10:56:31+01:00",
-      "last_seen_at": "2026-12-06T13:40:16+01:00",
+      "last_seen_at": "2026-12-06T21:57:17+01:00",
       "localities": [
         "La Rambla"
       ],
@@ -795,7 +796,7 @@
   },
   "initialized": true,
   "initialized_at": "2026-08-27T00:52:31+02:00",
-  "revision": 4761,
+  "revision": 4762,
   "telegram_archive": [
     {
       "final_summary": "<b>🟢 CORTE FINALIZADO</b>\n\n📍 Granada\n<i>Polopos</i>\n\n<b>GR-6204</b>, Otro motivo: sports meeting\n<i>7,000–13,000</i>\n<i>Creciente</i>\n\n<b>Historial de la incidencia</b>\n• 03/10/2026 · 10:03 h — Corte comunicado por Otro motivo: sports meeting\n• 03/10/2026 · 15:53 h — Carretera reabierta\n\n<i>Duración total: 5 horas y 50 minutos</i>",
@@ -15199,6 +15200,76 @@
         "source_updated_at": "2026-12-04T08:13:22+01:00"
       },
       "started_at": "2026-12-03T08:51:28+01:00"
+    },
+    {
+      "final_summary": "<b>🟢 CORTE FINALIZADO</b>\n\n📍 Sevilla\n<i>Utrera</i>\n\n<b>A-8030</b>, Daños en la calzada\n<i>2,000</i>\n<i>Doble sentido</i>\n\n<b>Historial de la incidencia</b>\n• 06/12/2026 · 13:34 h — Corte comunicado por Daños en la calzada\n• 06/12/2026 · 21:57 h — Carretera reabierta\n\n<i>Duración total: 8 horas y 22 minutos</i>",
+      "finalized_at": "2026-12-06T21:57:17+01:00",
+      "history": [
+        {
+          "at": "2026-12-06T13:34:20+01:00",
+          "description": "Corte comunicado por Daños en la calzada",
+          "event": "closed"
+        },
+        {
+          "at": "2026-12-06T21:57:17+01:00",
+          "description": "Carretera reabierta",
+          "event": "reopened"
+        }
+      ],
+      "initial_closure": {
+        "alternative": "",
+        "cause_code": "infrastructureDamageObstruction",
+        "detail_code": "damagedRoadSurface",
+        "direction": "both",
+        "km_end": "2",
+        "km_start": "2",
+        "localities": [
+          "Utrera"
+        ],
+        "province": "Sevilla",
+        "published_at": "2026-12-06T13:34:20+01:00",
+        "reason": "Daños en la calzada",
+        "record_ids": [
+          "30765572"
+        ],
+        "road": "A-8030",
+        "singularity": "",
+        "situation_ids": [
+          "26303726"
+        ],
+        "source_ids": [
+          "26303726:30765572"
+        ],
+        "source_updated_at": "2026-12-06T13:34:20+01:00"
+      },
+      "key": "src-4b20e607400f24f0142a",
+      "latest_closure": {
+        "alternative": "",
+        "cause_code": "infrastructureDamageObstruction",
+        "detail_code": "damagedRoadSurface",
+        "direction": "both",
+        "km_end": "2",
+        "km_start": "2",
+        "localities": [
+          "Utrera"
+        ],
+        "province": "Sevilla",
+        "published_at": "2026-12-06T13:34:20+01:00",
+        "reason": "Daños en la calzada",
+        "record_ids": [
+          "30765572"
+        ],
+        "road": "A-8030",
+        "singularity": "",
+        "situation_ids": [
+          "26303726"
+        ],
+        "source_ids": [
+          "26303726:30765572"
+        ],
+        "source_updated_at": "2026-12-06T13:34:20+01:00"
+      },
+      "started_at": "2026-12-06T13:34:20+01:00"
     }
   ],
   "telegram_cleanup": [
@@ -15789,6 +15860,20 @@
       "delete_after": "2026-12-07T00:01:41+01:00",
       "destination": "forum",
       "message_id": 13891
+    },
+    {
+      "chat_id": "@carreterascortadas_andalucia",
+      "created_at": "2026-12-06T21:57:17+01:00",
+      "delete_after": "2026-12-08T20:57:17+01:00",
+      "destination": "channel",
+      "message_id": 1125
+    },
+    {
+      "chat_id": "-1001337700771",
+      "created_at": "2026-12-06T21:57:17+01:00",
+      "delete_after": "2026-12-08T20:57:17+01:00",
+      "destination": "forum",
+      "message_id": 13894
     }
   ],
   "telegram_incidents": {
@@ -16317,85 +16402,6 @@
         "source_updated_at": "2026-10-30T14:26:49+01:00"
       },
       "started_at": "2026-10-30T14:26:46+01:00"
-    },
-    "src-4b20e607400f24f0142a": {
-      "destinations": {
-        "channel": {
-          "chat_id": "@carreterascortadas_andalucia",
-          "content_hash": "efd90f89cd2175408e36ed8c81287344e847ed0b197e2b114c88503860285a9d",
-          "message_thread_id": null,
-          "primary_id": 1123,
-          "primary_sent_at": "2026-12-06T13:40:16+01:00"
-        },
-        "forum": {
-          "chat_id": "-1001337700771",
-          "content_hash": "efd90f89cd2175408e36ed8c81287344e847ed0b197e2b114c88503860285a9d",
-          "message_thread_id": 1359,
-          "primary_id": 13892,
-          "primary_sent_at": "2026-12-06T13:40:16+01:00"
-        }
-      },
-      "history": [
-        {
-          "at": "2026-12-06T13:34:20+01:00",
-          "description": "Corte comunicado por Daños en la calzada",
-          "event": "closed"
-        }
-      ],
-      "initial_closure": {
-        "alternative": "",
-        "cause_code": "infrastructureDamageObstruction",
-        "detail_code": "damagedRoadSurface",
-        "direction": "both",
-        "km_end": "2",
-        "km_start": "2",
-        "localities": [
-          "Utrera"
-        ],
-        "province": "Sevilla",
-        "published_at": "2026-12-06T13:34:20+01:00",
-        "reason": "Daños en la calzada",
-        "record_ids": [
-          "30765572"
-        ],
-        "road": "A-8030",
-        "singularity": "",
-        "situation_ids": [
-          "26303726"
-        ],
-        "source_ids": [
-          "26303726:30765572"
-        ],
-        "source_updated_at": "2026-12-06T13:34:20+01:00"
-      },
-      "key": "src-4b20e607400f24f0142a",
-      "latest_closure": {
-        "alternative": "",
-        "cause_code": "infrastructureDamageObstruction",
-        "detail_code": "damagedRoadSurface",
-        "direction": "both",
-        "km_end": "2",
-        "km_start": "2",
-        "localities": [
-          "Utrera"
-        ],
-        "province": "Sevilla",
-        "published_at": "2026-12-06T13:34:20+01:00",
-        "reason": "Daños en la calzada",
-        "record_ids": [
-          "30765572"
-        ],
-        "road": "A-8030",
-        "singularity": "",
-        "situation_ids": [
-          "26303726"
-        ],
-        "source_ids": [
-          "26303726:30765572"
-        ],
-        "source_updated_at": "2026-12-06T13:34:20+01:00"
-      },
-      "started_at": "2026-12-06T13:34:20+01:00"
     },
     "src-4fb08c19b1b4ee377be3": {
       "alerts": [],
@@ -17176,6 +17182,87 @@
       },
       "started_at": "2026-11-19T08:09:01+01:00"
     },
+    "src-d533f959859d864616d4": {
+      "destinations": {
+        "channel": {
+          "chat_id": "@carreterascortadas_andalucia",
+          "content_hash": "1c3574cb4583ac46c11abb711b1ed0379698507cd822e5b6a1d4b91dd1af97c5",
+          "message_thread_id": null,
+          "primary_id": 1124,
+          "primary_sent_at": "2026-12-06T21:57:17+01:00"
+        },
+        "forum": {
+          "chat_id": "-1001337700771",
+          "content_hash": "1c3574cb4583ac46c11abb711b1ed0379698507cd822e5b6a1d4b91dd1af97c5",
+          "message_thread_id": 1450,
+          "primary_id": 13893,
+          "primary_sent_at": "2026-12-06T21:57:17+01:00"
+        }
+      },
+      "history": [
+        {
+          "at": "2026-12-06T18:45:29+01:00",
+          "description": "Corte comunicado por Nevada",
+          "event": "closed"
+        }
+      ],
+      "initial_closure": {
+        "alternative": "",
+        "cause_code": "poorEnvironment",
+        "detail_code": "snowfall",
+        "direction": "both",
+        "km_end": "38.54",
+        "km_start": "36",
+        "localities": [
+          "Güéjar Sierra",
+          "Monachil"
+        ],
+        "province": "Granada",
+        "published_at": "2026-12-06T18:45:29+01:00",
+        "reason": "Nevada",
+        "record_ids": [
+          "30771739"
+        ],
+        "road": "A-395",
+        "singularity": "",
+        "situation_ids": [
+          "26309827"
+        ],
+        "source_ids": [
+          "26309827:30771739"
+        ],
+        "source_updated_at": "2026-12-06T18:45:29+01:00"
+      },
+      "key": "src-d533f959859d864616d4",
+      "latest_closure": {
+        "alternative": "",
+        "cause_code": "poorEnvironment",
+        "detail_code": "snowfall",
+        "direction": "both",
+        "km_end": "38.54",
+        "km_start": "36",
+        "localities": [
+          "Güéjar Sierra",
+          "Monachil"
+        ],
+        "province": "Granada",
+        "published_at": "2026-12-06T18:45:29+01:00",
+        "reason": "Nevada",
+        "record_ids": [
+          "30771739"
+        ],
+        "road": "A-395",
+        "singularity": "",
+        "situation_ids": [
+          "26309827"
+        ],
+        "source_ids": [
+          "26309827:30771739"
+        ],
+        "source_updated_at": "2026-12-06T18:45:29+01:00"
+      },
+      "started_at": "2026-12-06T18:45:29+01:00"
+    },
     "src-db76da5ba5353206dfd1": {
       "alerts": [
         {
@@ -17360,6 +17447,6 @@
       "started_at": "2026-11-04T08:20:34+01:00"
     }
   },
-  "updated_at": "2026-12-06T13:40:16+01:00",
+  "updated_at": "2026-12-06T21:57:17+01:00",
   "version": 1
 }
