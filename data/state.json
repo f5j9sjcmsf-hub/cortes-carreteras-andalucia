@@ -9,7 +9,7 @@
       "km_end": "22.3",
       "km_start": "0",
       "last_changed_at": "2026-12-02T12:05:50+01:00",
-      "last_seen_at": "2026-12-08T13:19:40+01:00",
+      "last_seen_at": "2026-12-09T00:42:29+01:00",
       "localities": [
         "Arahal",
         "Carmona"
@@ -41,7 +41,7 @@
       "km_end": "5",
       "km_start": "0",
       "last_changed_at": "2026-11-24T10:26:47+01:00",
-      "last_seen_at": "2026-12-08T13:19:40+01:00",
+      "last_seen_at": "2026-12-09T00:42:29+01:00",
       "localities": [
         "Antequera"
       ],
@@ -72,7 +72,7 @@
       "km_end": "14.14",
       "km_start": "13.64",
       "last_changed_at": "2026-09-29T19:22:44+02:00",
-      "last_seen_at": "2026-12-08T13:19:40+01:00",
+      "last_seen_at": "2026-12-09T00:42:29+01:00",
       "localities": [
         "Marchena"
       ],
@@ -101,7 +101,7 @@
       "km_end": "18",
       "km_start": "9",
       "last_changed_at": "2026-09-28T08:04:05+02:00",
-      "last_seen_at": "2026-12-08T13:19:40+01:00",
+      "last_seen_at": "2026-12-09T00:42:29+01:00",
       "localities": [
         "Arcos de la Frontera",
         "Espera"
@@ -131,7 +131,7 @@
       "km_end": "15.7",
       "km_start": "7.8",
       "last_changed_at": "2026-12-04T18:15:20+01:00",
-      "last_seen_at": "2026-12-08T13:19:40+01:00",
+      "last_seen_at": "2026-12-09T00:42:29+01:00",
       "localities": [
         "Cantillana",
         "Villanueva del Río y Minas"
@@ -154,37 +154,6 @@
       ],
       "source_updated_at": "2026-12-04T13:03:38+01:00"
     },
-    "src-2c03919fe5beeb0c9151": {
-      "alternative": "",
-      "cause_code": "roadMaintenance",
-      "detail_code": "roadworks",
-      "direction": "both",
-      "first_seen_at": "2026-10-29T18:26:29+01:00",
-      "km_end": "8",
-      "km_start": "7",
-      "last_changed_at": "2026-10-29T18:26:29+01:00",
-      "last_seen_at": "2026-12-08T13:19:40+01:00",
-      "localities": [
-        "Zalamea la Real"
-      ],
-      "province": "Huelva",
-      "published_at": "2026-10-29T13:06:19+01:00",
-      "reason": "Obras",
-      "record_ids": [
-        "28013606",
-        "28013607"
-      ],
-      "road": "HU-5104",
-      "singularity": "",
-      "situation_ids": [
-        "23721727"
-      ],
-      "source_ids": [
-        "23721727:28013606",
-        "23721727:28013607"
-      ],
-      "source_updated_at": "2026-10-29T13:06:50+01:00"
-    },
     "src-31cf866711b3de82037c": {
       "alternative": "",
       "cause_code": "environmentalObstruction",
@@ -194,7 +163,7 @@
       "km_end": "31",
       "km_start": "25",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-08T13:19:40+01:00",
+      "last_seen_at": "2026-12-09T00:42:29+01:00",
       "localities": [
         "Medina Sidonia"
       ],
@@ -223,7 +192,7 @@
       "km_end": "0.6",
       "km_start": "0",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-08T13:19:40+01:00",
+      "last_seen_at": "2026-12-09T00:42:29+01:00",
       "localities": [
         "Almedinilla"
       ],
@@ -252,7 +221,7 @@
       "km_end": "12.1",
       "km_start": "0",
       "last_changed_at": "2026-09-15T09:01:07+02:00",
-      "last_seen_at": "2026-12-08T13:19:40+01:00",
+      "last_seen_at": "2026-12-09T00:42:29+01:00",
       "localities": [
         "Écija"
       ],
@@ -283,7 +252,7 @@
       "km_end": "30",
       "km_start": "27",
       "last_changed_at": "2026-10-26T12:24:15+01:00",
-      "last_seen_at": "2026-12-08T13:19:40+01:00",
+      "last_seen_at": "2026-12-09T00:42:29+01:00",
       "localities": [
         "Arroyomolinos de León"
       ],
@@ -314,7 +283,7 @@
       "km_end": "2.16",
       "km_start": "0",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-08T13:19:40+01:00",
+      "last_seen_at": "2026-12-09T00:42:29+01:00",
       "localities": [
         "Sevilla"
       ],
@@ -343,7 +312,7 @@
       "km_end": "0.5",
       "km_start": "0",
       "last_changed_at": "2026-10-30T16:03:49+01:00",
-      "last_seen_at": "2026-12-08T13:19:40+01:00",
+      "last_seen_at": "2026-12-09T00:42:29+01:00",
       "localities": [
         "San Roque"
       ],
@@ -374,7 +343,7 @@
       "km_end": "12.3",
       "km_start": "12",
       "last_changed_at": "2026-12-03T14:27:03+01:00",
-      "last_seen_at": "2026-12-08T13:19:40+01:00",
+      "last_seen_at": "2026-12-09T00:42:29+01:00",
       "localities": [
         "La Granjuela"
       ],
@@ -405,7 +374,7 @@
       "km_end": "11",
       "km_start": "2",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-08T13:19:40+01:00",
+      "last_seen_at": "2026-12-09T00:42:29+01:00",
       "localities": [
         "Carmona"
       ],
@@ -434,7 +403,7 @@
       "km_end": "17",
       "km_start": "13",
       "last_changed_at": "2026-12-02T12:05:50+01:00",
-      "last_seen_at": "2026-12-08T13:19:40+01:00",
+      "last_seen_at": "2026-12-09T00:42:29+01:00",
       "localities": [
         "El Gastor",
         "Grazalema"
@@ -466,7 +435,7 @@
       "km_end": "18",
       "km_start": "9.2",
       "last_changed_at": "2026-09-28T08:04:05+02:00",
-      "last_seen_at": "2026-12-08T13:19:40+01:00",
+      "last_seen_at": "2026-12-09T00:42:29+01:00",
       "localities": [
         "Arcos de la Frontera",
         "Espera"
@@ -496,7 +465,7 @@
       "km_end": "33",
       "km_start": "30",
       "last_changed_at": "2026-11-25T14:31:44+01:00",
-      "last_seen_at": "2026-12-08T13:19:40+01:00",
+      "last_seen_at": "2026-12-09T00:42:29+01:00",
       "localities": [
         "Algodonales"
       ],
@@ -527,7 +496,7 @@
       "km_end": "64",
       "km_start": "61.8",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-08T13:19:40+01:00",
+      "last_seen_at": "2026-12-09T00:42:29+01:00",
       "localities": [
         "Villacarrillo"
       ],
@@ -556,7 +525,7 @@
       "km_end": "7.35",
       "km_start": "0",
       "last_changed_at": "2026-12-04T18:15:20+01:00",
-      "last_seen_at": "2026-12-08T13:19:40+01:00",
+      "last_seen_at": "2026-12-09T00:42:29+01:00",
       "localities": [
         "Güéjar Sierra",
         "Monachil"
@@ -586,7 +555,7 @@
       "km_end": "3",
       "km_start": "0",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-08T13:19:40+01:00",
+      "last_seen_at": "2026-12-09T00:42:29+01:00",
       "localities": [
         "Lucainena de las Torres",
         "Turrillas"
@@ -618,7 +587,7 @@
       "km_end": "16.1",
       "km_start": "14.7",
       "last_changed_at": "2026-10-28T15:23:48+01:00",
-      "last_seen_at": "2026-12-08T13:19:40+01:00",
+      "last_seen_at": "2026-12-09T00:42:29+01:00",
       "localities": [
         "Priego de Córdoba"
       ],
@@ -649,7 +618,7 @@
       "km_end": "392.3",
       "km_start": "390",
       "last_changed_at": "2026-11-27T16:15:17+01:00",
-      "last_seen_at": "2026-12-08T13:19:40+01:00",
+      "last_seen_at": "2026-12-09T00:42:29+01:00",
       "localities": [
         "Pechina",
         "Viator"
@@ -679,7 +648,7 @@
       "km_end": "9.8",
       "km_start": "8.3",
       "last_changed_at": "2026-11-19T14:55:25+01:00",
-      "last_seen_at": "2026-12-08T13:19:40+01:00",
+      "last_seen_at": "2026-12-09T00:42:29+01:00",
       "localities": [
         "Marchena"
       ],
@@ -701,35 +670,6 @@
       ],
       "source_updated_at": "2026-11-19T08:09:05+01:00"
     },
-    "src-c9371ee81cd49bcf0b89": {
-      "alternative": "",
-      "cause_code": "roadOrCarriagewayOrLaneManagement",
-      "detail_code": "",
-      "direction": "decreasing",
-      "first_seen_at": "2026-12-08T13:19:40+01:00",
-      "km_end": "0.5",
-      "km_start": "0",
-      "last_changed_at": "2026-12-08T13:19:40+01:00",
-      "last_seen_at": "2026-12-08T13:19:40+01:00",
-      "localities": [
-        "Bailén"
-      ],
-      "province": "Jaén",
-      "published_at": "2026-12-08T09:23:40+01:00",
-      "reason": "Regulación especial",
-      "record_ids": [
-        "30802725"
-      ],
-      "road": "A-44",
-      "singularity": "",
-      "situation_ids": [
-        "26339599"
-      ],
-      "source_ids": [
-        "26339599:30802725"
-      ],
-      "source_updated_at": "2026-12-08T09:23:40+01:00"
-    },
     "src-db76da5ba5353206dfd1": {
       "alternative": "",
       "cause_code": "roadMaintenance",
@@ -739,7 +679,7 @@
       "km_end": "3.38",
       "km_start": "3.28",
       "last_changed_at": "2026-12-01T00:33:33+01:00",
-      "last_seen_at": "2026-12-08T13:19:40+01:00",
+      "last_seen_at": "2026-12-09T00:42:29+01:00",
       "localities": [
         "Manzanilla"
       ],
@@ -770,7 +710,7 @@
       "km_end": "28.4",
       "km_start": "27.7",
       "last_changed_at": "2026-11-04T10:56:31+01:00",
-      "last_seen_at": "2026-12-08T13:19:40+01:00",
+      "last_seen_at": "2026-12-09T00:42:29+01:00",
       "localities": [
         "La Rambla"
       ],
@@ -795,144 +735,8 @@
   },
   "initialized": true,
   "initialized_at": "2026-08-27T00:52:31+02:00",
-  "revision": 4766,
+  "revision": 4767,
   "telegram_archive": [
-    {
-      "final_summary": "<b>🟢 CORTE FINALIZADO</b>\n\n📍 Granada\n<i>Polopos</i>\n\n<b>GR-6204</b>, Otro motivo: sports meeting\n<i>10,000–12,500</i>\n<i>Doble sentido</i>\n\n<b>Historial de la incidencia</b>\n• 03/10/2026 · 16:43 h — Corte comunicado por Otro motivo: sports meeting\n• 03/10/2026 · 19:10 h — Carretera reabierta\n\n<i>Duración total: 2 horas y 27 minutos</i>",
-      "finalized_at": "2026-10-03T19:10:28+02:00",
-      "history": [
-        {
-          "at": "2026-10-03T16:43:08+02:00",
-          "description": "Corte comunicado por Otro motivo: sports meeting",
-          "event": "closed"
-        },
-        {
-          "at": "2026-10-03T19:10:28+02:00",
-          "description": "Carretera reabierta",
-          "event": "reopened"
-        }
-      ],
-      "initial_closure": {
-        "alternative": "",
-        "cause_code": "publicEvent",
-        "detail_code": "sportsMeeting",
-        "direction": "both",
-        "km_end": "12.5",
-        "km_start": "10",
-        "localities": [
-          "Polopos"
-        ],
-        "province": "Granada",
-        "published_at": "2026-10-03T16:43:08+02:00",
-        "reason": "Otro motivo: sports meeting",
-        "record_ids": [
-          "28634059"
-        ],
-        "road": "GR-6204",
-        "situation_ids": [
-          "24306623"
-        ],
-        "source_ids": [
-          "24306623:28634059"
-        ],
-        "source_updated_at": "2026-10-03T16:43:08+02:00"
-      },
-      "key": "src-762c76122edecabda219",
-      "latest_closure": {
-        "alternative": "",
-        "cause_code": "publicEvent",
-        "detail_code": "sportsMeeting",
-        "direction": "both",
-        "km_end": "12.5",
-        "km_start": "10",
-        "localities": [
-          "Polopos"
-        ],
-        "province": "Granada",
-        "published_at": "2026-10-03T16:43:08+02:00",
-        "reason": "Otro motivo: sports meeting",
-        "record_ids": [
-          "28634059"
-        ],
-        "road": "GR-6204",
-        "situation_ids": [
-          "24306623"
-        ],
-        "source_ids": [
-          "24306623:28634059"
-        ],
-        "source_updated_at": "2026-10-03T16:43:08+02:00"
-      },
-      "started_at": "2026-10-03T16:43:08+02:00"
-    },
-    {
-      "final_summary": "<b>🟢 CORTE FINALIZADO</b>\n\n📍 Sevilla\n<i>Osuna</i>\n\n<b>A-351</b>, Otro motivo: sports meeting\n<i>25,000–34,000</i>\n<i>Doble sentido</i>\n\n<b>Historial de la incidencia</b>\n• 04/10/2026 · 09:29 h — Corte comunicado por Otro motivo: sports meeting\n• 04/10/2026 · 12:18 h — Carretera reabierta\n\n<i>Duración total: 2 horas y 48 minutos</i>",
-      "finalized_at": "2026-10-04T12:18:05+02:00",
-      "history": [
-        {
-          "at": "2026-10-04T09:29:38+02:00",
-          "description": "Corte comunicado por Otro motivo: sports meeting",
-          "event": "closed"
-        },
-        {
-          "at": "2026-10-04T12:18:05+02:00",
-          "description": "Carretera reabierta",
-          "event": "reopened"
-        }
-      ],
-      "initial_closure": {
-        "alternative": "",
-        "cause_code": "publicEvent",
-        "detail_code": "sportsMeeting",
-        "direction": "both",
-        "km_end": "34",
-        "km_start": "25",
-        "localities": [
-          "Osuna"
-        ],
-        "province": "Sevilla",
-        "published_at": "2026-10-04T09:29:38+02:00",
-        "reason": "Otro motivo: sports meeting",
-        "record_ids": [
-          "28644507"
-        ],
-        "road": "A-351",
-        "situation_ids": [
-          "24316843"
-        ],
-        "source_ids": [
-          "24316843:28644507"
-        ],
-        "source_updated_at": "2026-10-04T09:29:38+02:00"
-      },
-      "key": "src-996f15536bf6a051e916",
-      "latest_closure": {
-        "alternative": "",
-        "cause_code": "publicEvent",
-        "detail_code": "sportsMeeting",
-        "direction": "both",
-        "km_end": "34",
-        "km_start": "25",
-        "localities": [
-          "Osuna"
-        ],
-        "province": "Sevilla",
-        "published_at": "2026-10-04T09:29:38+02:00",
-        "reason": "Otro motivo: sports meeting",
-        "record_ids": [
-          "28644507"
-        ],
-        "road": "A-351",
-        "situation_ids": [
-          "24316843"
-        ],
-        "source_ids": [
-          "24316843:28644507"
-        ],
-        "source_updated_at": "2026-10-04T09:29:38+02:00"
-      },
-      "started_at": "2026-10-04T09:29:38+02:00"
-    },
     {
       "final_summary": "<b>🟢 CORTE FINALIZADO</b>\n\n📍 Jaén\n<i>Castillo de Locubín / Valdepeñas de Jaén</i>\n\n<b>A-6050</b>, Otro motivo: sports meeting\n<i>37,800–46,930</i>\n<i>Doble sentido</i>\n\n<b>Historial de la incidencia</b>\n• 04/10/2026 · 11:43 h — Corte comunicado por Otro motivo: sports meeting\n• 04/10/2026 · 16:35 h — Carretera reabierta\n\n<i>Duración total: 4 horas y 51 minutos</i>",
       "finalized_at": "2026-10-04T16:35:03+02:00",
@@ -15273,6 +15077,150 @@
         "source_updated_at": "2026-12-06T18:45:29+01:00"
       },
       "started_at": "2026-12-06T18:45:29+01:00"
+    },
+    {
+      "final_summary": "<b>🟢 CORTE FINALIZADO</b>\n\n📍 Huelva\n<i>Zalamea la Real</i>\n\n<b>HU-5104</b>, Obras\n<i>7,000–8,000</i>\n<i>Doble sentido</i>\n\n<b>Historial de la incidencia</b>\n• 29/10/2026 · 13:06 h — Corte comunicado por Obras\n• 09/12/2026 · 00:42 h — Carretera reabierta\n\n<i>Duración total: 40 días y 11 horas y 36 minutos</i>",
+      "finalized_at": "2026-12-09T00:42:29+01:00",
+      "history": [
+        {
+          "at": "2026-10-29T13:06:19+01:00",
+          "description": "Corte comunicado por Obras",
+          "event": "closed"
+        },
+        {
+          "at": "2026-12-09T00:42:29+01:00",
+          "description": "Carretera reabierta",
+          "event": "reopened"
+        }
+      ],
+      "initial_closure": {
+        "alternative": "",
+        "cause_code": "roadMaintenance",
+        "detail_code": "roadworks",
+        "direction": "both",
+        "km_end": "8",
+        "km_start": "7",
+        "localities": [
+          "Zalamea la Real"
+        ],
+        "province": "Huelva",
+        "published_at": "2026-10-29T13:06:19+01:00",
+        "reason": "Obras",
+        "record_ids": [
+          "28013606",
+          "28013607"
+        ],
+        "road": "HU-5104",
+        "singularity": "",
+        "situation_ids": [
+          "23721727"
+        ],
+        "source_ids": [
+          "23721727:28013606",
+          "23721727:28013607"
+        ],
+        "source_updated_at": "2026-10-29T13:06:50+01:00"
+      },
+      "key": "src-2c03919fe5beeb0c9151",
+      "latest_closure": {
+        "alternative": "",
+        "cause_code": "roadMaintenance",
+        "detail_code": "roadworks",
+        "direction": "both",
+        "km_end": "8",
+        "km_start": "7",
+        "localities": [
+          "Zalamea la Real"
+        ],
+        "province": "Huelva",
+        "published_at": "2026-10-29T13:06:19+01:00",
+        "reason": "Obras",
+        "record_ids": [
+          "28013606",
+          "28013607"
+        ],
+        "road": "HU-5104",
+        "singularity": "",
+        "situation_ids": [
+          "23721727"
+        ],
+        "source_ids": [
+          "23721727:28013606",
+          "23721727:28013607"
+        ],
+        "source_updated_at": "2026-10-29T13:06:50+01:00"
+      },
+      "started_at": "2026-10-29T13:06:19+01:00"
+    },
+    {
+      "final_summary": "<b>🟢 CORTE FINALIZADO</b>\n\n📍 Jaén\n<i>Bailén</i>\n\n<b>A-44</b>, Regulación especial\n<i>0,000–0,500</i>\n<i>Decreciente</i>\n\n<b>Historial de la incidencia</b>\n• 08/12/2026 · 09:23 h — Corte comunicado por Regulación especial\n• 09/12/2026 · 00:42 h — Carretera reabierta\n\n<i>Duración total: 15 horas y 18 minutos</i>",
+      "finalized_at": "2026-12-09T00:42:29+01:00",
+      "history": [
+        {
+          "at": "2026-12-08T09:23:40+01:00",
+          "description": "Corte comunicado por Regulación especial",
+          "event": "closed"
+        },
+        {
+          "at": "2026-12-09T00:42:29+01:00",
+          "description": "Carretera reabierta",
+          "event": "reopened"
+        }
+      ],
+      "initial_closure": {
+        "alternative": "",
+        "cause_code": "roadOrCarriagewayOrLaneManagement",
+        "detail_code": "",
+        "direction": "decreasing",
+        "km_end": "0.5",
+        "km_start": "0",
+        "localities": [
+          "Bailén"
+        ],
+        "province": "Jaén",
+        "published_at": "2026-12-08T09:23:40+01:00",
+        "reason": "Regulación especial",
+        "record_ids": [
+          "30802725"
+        ],
+        "road": "A-44",
+        "singularity": "",
+        "situation_ids": [
+          "26339599"
+        ],
+        "source_ids": [
+          "26339599:30802725"
+        ],
+        "source_updated_at": "2026-12-08T09:23:40+01:00"
+      },
+      "key": "src-c9371ee81cd49bcf0b89",
+      "latest_closure": {
+        "alternative": "",
+        "cause_code": "roadOrCarriagewayOrLaneManagement",
+        "detail_code": "",
+        "direction": "decreasing",
+        "km_end": "0.5",
+        "km_start": "0",
+        "localities": [
+          "Bailén"
+        ],
+        "province": "Jaén",
+        "published_at": "2026-12-08T09:23:40+01:00",
+        "reason": "Regulación especial",
+        "record_ids": [
+          "30802725"
+        ],
+        "road": "A-44",
+        "singularity": "",
+        "situation_ids": [
+          "26339599"
+        ],
+        "source_ids": [
+          "26339599:30802725"
+        ],
+        "source_updated_at": "2026-12-08T09:23:40+01:00"
+      },
+      "started_at": "2026-12-08T09:23:40+01:00"
     }
   ],
   "telegram_cleanup": [
@@ -15597,6 +15545,34 @@
       "delete_after": "2026-12-09T11:55:32+01:00",
       "destination": "forum",
       "message_id": 13895
+    },
+    {
+      "chat_id": "@carreterascortadas_andalucia",
+      "created_at": "2026-12-09T00:42:29+01:00",
+      "delete_after": "2026-12-10T23:42:29+01:00",
+      "destination": "channel",
+      "message_id": 1128
+    },
+    {
+      "chat_id": "-1001337700771",
+      "created_at": "2026-12-09T00:42:29+01:00",
+      "delete_after": "2026-12-10T23:42:29+01:00",
+      "destination": "forum",
+      "message_id": 13898
+    },
+    {
+      "chat_id": "@carreterascortadas_andalucia",
+      "created_at": "2026-12-09T00:42:29+01:00",
+      "delete_after": "2026-12-10T23:42:29+01:00",
+      "destination": "channel",
+      "message_id": 1129
+    },
+    {
+      "chat_id": "-1001337700771",
+      "created_at": "2026-12-09T00:42:29+01:00",
+      "delete_after": "2026-12-10T23:42:29+01:00",
+      "destination": "forum",
+      "message_id": 13899
     }
   ],
   "telegram_incidents": {
@@ -15873,90 +15849,6 @@
         "source_updated_at": "2026-12-04T13:03:38+01:00"
       },
       "started_at": "2026-10-05T13:48:32+02:00"
-    },
-    "src-2c03919fe5beeb0c9151": {
-      "alerts": [],
-      "destinations": {
-        "channel": {
-          "chat_id": "@carreterascortadas_andalucia",
-          "content_hash": "57ee1dd8c02e9c17ba1c2ab6fd777823e810a4ed3eecedd469510f5f7fd1eb2b",
-          "message_thread_id": null,
-          "primary_id": 835,
-          "primary_sent_at": "2026-10-29T18:26:29+01:00"
-        },
-        "forum": {
-          "chat_id": "-1001337700771",
-          "content_hash": "57ee1dd8c02e9c17ba1c2ab6fd777823e810a4ed3eecedd469510f5f7fd1eb2b",
-          "message_thread_id": 2396,
-          "primary_id": 13009,
-          "primary_sent_at": "2026-10-29T18:26:29+01:00"
-        }
-      },
-      "history": [
-        {
-          "at": "2026-10-29T13:06:19+01:00",
-          "description": "Corte comunicado por Obras",
-          "event": "closed"
-        }
-      ],
-      "initial_closure": {
-        "alternative": "",
-        "cause_code": "roadMaintenance",
-        "detail_code": "roadworks",
-        "direction": "both",
-        "km_end": "8",
-        "km_start": "7",
-        "localities": [
-          "Zalamea la Real"
-        ],
-        "province": "Huelva",
-        "published_at": "2026-10-29T13:06:19+01:00",
-        "reason": "Obras",
-        "record_ids": [
-          "28013606",
-          "28013607"
-        ],
-        "road": "HU-5104",
-        "singularity": "",
-        "situation_ids": [
-          "23721727"
-        ],
-        "source_ids": [
-          "23721727:28013606",
-          "23721727:28013607"
-        ],
-        "source_updated_at": "2026-10-29T13:06:50+01:00"
-      },
-      "key": "src-2c03919fe5beeb0c9151",
-      "latest_closure": {
-        "alternative": "",
-        "cause_code": "roadMaintenance",
-        "detail_code": "roadworks",
-        "direction": "both",
-        "km_end": "8",
-        "km_start": "7",
-        "localities": [
-          "Zalamea la Real"
-        ],
-        "province": "Huelva",
-        "published_at": "2026-10-29T13:06:19+01:00",
-        "reason": "Obras",
-        "record_ids": [
-          "28013606",
-          "28013607"
-        ],
-        "road": "HU-5104",
-        "singularity": "",
-        "situation_ids": [
-          "23721727"
-        ],
-        "source_ids": [
-          "23721727:28013606",
-          "23721727:28013607"
-        ],
-        "source_updated_at": "2026-10-29T13:06:50+01:00"
-      },
-      "started_at": "2026-10-29T13:06:19+01:00"
     },
     "src-4197525dc796d7929e01": {
       "alerts": [],
@@ -16905,85 +16797,6 @@
       },
       "started_at": "2026-11-19T08:09:01+01:00"
     },
-    "src-c9371ee81cd49bcf0b89": {
-      "destinations": {
-        "channel": {
-          "chat_id": "@carreterascortadas_andalucia",
-          "content_hash": "ad2f0e002d1f637cdf27b8f55208258fbf56955b1cb0f2a0344e5bbdfca0b10e",
-          "message_thread_id": null,
-          "primary_id": 1127,
-          "primary_sent_at": "2026-12-08T13:19:40+01:00"
-        },
-        "forum": {
-          "chat_id": "-1001337700771",
-          "content_hash": "ad2f0e002d1f637cdf27b8f55208258fbf56955b1cb0f2a0344e5bbdfca0b10e",
-          "message_thread_id": 2397,
-          "primary_id": 13897,
-          "primary_sent_at": "2026-12-08T13:19:40+01:00"
-        }
-      },
-      "history": [
-        {
-          "at": "2026-12-08T09:23:40+01:00",
-          "description": "Corte comunicado por Regulación especial",
-          "event": "closed"
-        }
-      ],
-      "initial_closure": {
-        "alternative": "",
-        "cause_code": "roadOrCarriagewayOrLaneManagement",
-        "detail_code": "",
-        "direction": "decreasing",
-        "km_end": "0.5",
-        "km_start": "0",
-        "localities": [
-          "Bailén"
-        ],
-        "province": "Jaén",
-        "published_at": "2026-12-08T09:23:40+01:00",
-        "reason": "Regulación especial",
-        "record_ids": [
-          "30802725"
-        ],
-        "road": "A-44",
-        "singularity": "",
-        "situation_ids": [
-          "26339599"
-        ],
-        "source_ids": [
-          "26339599:30802725"
-        ],
-        "source_updated_at": "2026-12-08T09:23:40+01:00"
-      },
-      "key": "src-c9371ee81cd49bcf0b89",
-      "latest_closure": {
-        "alternative": "",
-        "cause_code": "roadOrCarriagewayOrLaneManagement",
-        "detail_code": "",
-        "direction": "decreasing",
-        "km_end": "0.5",
-        "km_start": "0",
-        "localities": [
-          "Bailén"
-        ],
-        "province": "Jaén",
-        "published_at": "2026-12-08T09:23:40+01:00",
-        "reason": "Regulación especial",
-        "record_ids": [
-          "30802725"
-        ],
-        "road": "A-44",
-        "singularity": "",
-        "situation_ids": [
-          "26339599"
-        ],
-        "source_ids": [
-          "26339599:30802725"
-        ],
-        "source_updated_at": "2026-12-08T09:23:40+01:00"
-      },
-      "started_at": "2026-12-08T09:23:40+01:00"
-    },
     "src-db76da5ba5353206dfd1": {
       "alerts": [],
       "destinations": {
@@ -17157,6 +16970,6 @@
       "started_at": "2026-11-04T08:20:34+01:00"
     }
   },
-  "updated_at": "2026-12-08T13:19:40+01:00",
+  "updated_at": "2026-12-09T00:42:29+01:00",
   "version": 1
 }
