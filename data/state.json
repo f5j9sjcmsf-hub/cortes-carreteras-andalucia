@@ -9,7 +9,7 @@
       "km_end": "5",
       "km_start": "0",
       "last_changed_at": "2026-11-24T10:26:47+01:00",
-      "last_seen_at": "2026-12-17T20:32:57+01:00",
+      "last_seen_at": "2026-12-18T00:06:04+01:00",
       "localities": [
         "Antequera"
       ],
@@ -40,7 +40,7 @@
       "km_end": "18",
       "km_start": "8",
       "last_changed_at": "2026-12-09T08:59:06+01:00",
-      "last_seen_at": "2026-12-17T20:32:57+01:00",
+      "last_seen_at": "2026-12-18T00:06:04+01:00",
       "localities": [
         "La Puebla de los Infantes",
         "Lora del Río"
@@ -72,7 +72,7 @@
       "km_end": "351.5",
       "km_start": "347.6",
       "last_changed_at": "2026-12-10T00:20:19+01:00",
-      "last_seen_at": "2026-12-17T20:32:57+01:00",
+      "last_seen_at": "2026-12-18T00:06:04+01:00",
       "localities": [
         "Villa del Río"
       ],
@@ -101,7 +101,7 @@
       "km_end": "18",
       "km_start": "9",
       "last_changed_at": "2026-09-28T08:04:05+02:00",
-      "last_seen_at": "2026-12-17T20:32:57+01:00",
+      "last_seen_at": "2026-12-18T00:06:04+01:00",
       "localities": [
         "Arcos de la Frontera",
         "Espera"
@@ -131,7 +131,7 @@
       "km_end": "15.7",
       "km_start": "7.8",
       "last_changed_at": "2026-12-04T18:15:20+01:00",
-      "last_seen_at": "2026-12-17T20:32:57+01:00",
+      "last_seen_at": "2026-12-18T00:06:04+01:00",
       "localities": [
         "Cantillana",
         "Villanueva del Río y Minas"
@@ -163,7 +163,7 @@
       "km_end": "31",
       "km_start": "25",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-17T20:32:57+01:00",
+      "last_seen_at": "2026-12-18T00:06:04+01:00",
       "localities": [
         "Medina Sidonia"
       ],
@@ -192,7 +192,7 @@
       "km_end": "0.6",
       "km_start": "0",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-17T20:32:57+01:00",
+      "last_seen_at": "2026-12-18T00:06:04+01:00",
       "localities": [
         "Almedinilla"
       ],
@@ -221,7 +221,7 @@
       "km_end": "12.1",
       "km_start": "0",
       "last_changed_at": "2026-09-15T09:01:07+02:00",
-      "last_seen_at": "2026-12-17T20:32:57+01:00",
+      "last_seen_at": "2026-12-18T00:06:04+01:00",
       "localities": [
         "Écija"
       ],
@@ -252,7 +252,7 @@
       "km_end": "30",
       "km_start": "27",
       "last_changed_at": "2026-10-26T12:24:15+01:00",
-      "last_seen_at": "2026-12-17T20:32:57+01:00",
+      "last_seen_at": "2026-12-18T00:06:04+01:00",
       "localities": [
         "Arroyomolinos de León"
       ],
@@ -283,7 +283,7 @@
       "km_end": "2.16",
       "km_start": "0",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-17T20:32:57+01:00",
+      "last_seen_at": "2026-12-18T00:06:04+01:00",
       "localities": [
         "Sevilla"
       ],
@@ -312,7 +312,7 @@
       "km_end": "0.5",
       "km_start": "0",
       "last_changed_at": "2026-10-30T16:03:49+01:00",
-      "last_seen_at": "2026-12-17T20:32:57+01:00",
+      "last_seen_at": "2026-12-18T00:06:04+01:00",
       "localities": [
         "San Roque"
       ],
@@ -343,7 +343,7 @@
       "km_end": "12.3",
       "km_start": "12",
       "last_changed_at": "2026-12-03T14:27:03+01:00",
-      "last_seen_at": "2026-12-17T20:32:57+01:00",
+      "last_seen_at": "2026-12-18T00:06:04+01:00",
       "localities": [
         "La Granjuela"
       ],
@@ -374,7 +374,7 @@
       "km_end": "11",
       "km_start": "2",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-17T20:32:57+01:00",
+      "last_seen_at": "2026-12-18T00:06:04+01:00",
       "localities": [
         "Carmona"
       ],
@@ -403,7 +403,7 @@
       "km_end": "17",
       "km_start": "13",
       "last_changed_at": "2026-12-02T12:05:50+01:00",
-      "last_seen_at": "2026-12-17T20:32:57+01:00",
+      "last_seen_at": "2026-12-18T00:06:04+01:00",
       "localities": [
         "El Gastor",
         "Grazalema"
@@ -435,7 +435,7 @@
       "km_end": "396",
       "km_start": "394",
       "last_changed_at": "2026-12-10T00:20:19+01:00",
-      "last_seen_at": "2026-12-17T20:32:57+01:00",
+      "last_seen_at": "2026-12-18T00:06:04+01:00",
       "localities": [
         "Córdoba"
       ],
@@ -464,7 +464,7 @@
       "km_end": "18",
       "km_start": "9.2",
       "last_changed_at": "2026-09-28T08:04:05+02:00",
-      "last_seen_at": "2026-12-17T20:32:57+01:00",
+      "last_seen_at": "2026-12-18T00:06:04+01:00",
       "localities": [
         "Arcos de la Frontera",
         "Espera"
@@ -494,7 +494,7 @@
       "km_end": "33",
       "km_start": "30",
       "last_changed_at": "2026-11-25T14:31:44+01:00",
-      "last_seen_at": "2026-12-17T20:32:57+01:00",
+      "last_seen_at": "2026-12-18T00:06:04+01:00",
       "localities": [
         "Algodonales"
       ],
@@ -525,7 +525,7 @@
       "km_end": "384.5",
       "km_start": "383.2",
       "last_changed_at": "2026-12-15T04:44:54+01:00",
-      "last_seen_at": "2026-12-17T20:32:57+01:00",
+      "last_seen_at": "2026-12-18T00:06:04+01:00",
       "localities": [
         "Córdoba"
       ],
@@ -554,7 +554,7 @@
       "km_end": "64",
       "km_start": "61.8",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-17T20:32:57+01:00",
+      "last_seen_at": "2026-12-18T00:06:04+01:00",
       "localities": [
         "Villacarrillo"
       ],
@@ -583,7 +583,7 @@
       "km_end": "17",
       "km_start": "10",
       "last_changed_at": "2026-12-16T12:13:17+01:00",
-      "last_seen_at": "2026-12-17T20:32:57+01:00",
+      "last_seen_at": "2026-12-18T00:06:04+01:00",
       "localities": [
         "Grazalema",
         "Zahara"
@@ -615,7 +615,7 @@
       "km_end": "7.35",
       "km_start": "0",
       "last_changed_at": "2026-12-04T18:15:20+01:00",
-      "last_seen_at": "2026-12-17T20:32:57+01:00",
+      "last_seen_at": "2026-12-18T00:06:04+01:00",
       "localities": [
         "Güéjar Sierra",
         "Monachil"
@@ -645,7 +645,7 @@
       "km_end": "3",
       "km_start": "0",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-17T20:32:57+01:00",
+      "last_seen_at": "2026-12-18T00:06:04+01:00",
       "localities": [
         "Lucainena de las Torres",
         "Turrillas"
@@ -677,7 +677,7 @@
       "km_end": "16.1",
       "km_start": "14.7",
       "last_changed_at": "2026-10-28T15:23:48+01:00",
-      "last_seen_at": "2026-12-17T20:32:57+01:00",
+      "last_seen_at": "2026-12-18T00:06:04+01:00",
       "localities": [
         "Priego de Córdoba"
       ],
@@ -708,7 +708,7 @@
       "km_end": "392.3",
       "km_start": "390",
       "last_changed_at": "2026-12-11T22:28:32+01:00",
-      "last_seen_at": "2026-12-17T20:32:57+01:00",
+      "last_seen_at": "2026-12-18T00:06:04+01:00",
       "localities": [
         "Pechina",
         "Viator"
@@ -738,7 +738,7 @@
       "km_end": "15.2",
       "km_start": "8.2",
       "last_changed_at": "2026-12-15T04:44:54+01:00",
-      "last_seen_at": "2026-12-17T20:32:57+01:00",
+      "last_seen_at": "2026-12-18T00:06:04+01:00",
       "localities": [
         "Jerez de la Frontera"
       ],
@@ -769,7 +769,7 @@
       "km_end": "9.8",
       "km_start": "8.3",
       "last_changed_at": "2026-11-19T14:55:25+01:00",
-      "last_seen_at": "2026-12-17T20:32:57+01:00",
+      "last_seen_at": "2026-12-18T00:06:04+01:00",
       "localities": [
         "Marchena"
       ],
@@ -800,7 +800,7 @@
       "km_end": "357.6",
       "km_start": "356.9",
       "last_changed_at": "2026-12-16T00:53:57+01:00",
-      "last_seen_at": "2026-12-17T20:32:57+01:00",
+      "last_seen_at": "2026-12-18T00:06:04+01:00",
       "localities": [
         "Rubite"
       ],
@@ -831,7 +831,7 @@
       "km_end": "3.38",
       "km_start": "3.28",
       "last_changed_at": "2026-12-01T00:33:33+01:00",
-      "last_seen_at": "2026-12-17T20:32:57+01:00",
+      "last_seen_at": "2026-12-18T00:06:04+01:00",
       "localities": [
         "Manzanilla"
       ],
@@ -853,66 +853,6 @@
       ],
       "source_updated_at": "2026-11-30T15:41:35+01:00"
     },
-    "src-e47d4a9210e7fc5fa634": {
-      "alternative": "",
-      "cause_code": "roadMaintenance",
-      "detail_code": "roadworks",
-      "direction": "increasing",
-      "first_seen_at": "2026-12-17T08:47:01+01:00",
-      "km_end": "9.3",
-      "km_start": "8",
-      "last_changed_at": "2026-12-17T08:47:01+01:00",
-      "last_seen_at": "2026-12-17T20:32:57+01:00",
-      "localities": [
-        "Antequera"
-      ],
-      "province": "Málaga",
-      "published_at": "2026-12-17T08:03:56+01:00",
-      "reason": "Obras",
-      "record_ids": [
-        "30893634"
-      ],
-      "road": "A-7282",
-      "singularity": "",
-      "situation_ids": [
-        "26423554"
-      ],
-      "source_ids": [
-        "26423554:30893634"
-      ],
-      "source_updated_at": "2026-12-17T08:03:56+01:00"
-    },
-    "src-f0ea42c9490fbd7f658d": {
-      "alternative": "",
-      "cause_code": "roadMaintenance",
-      "detail_code": "roadworks",
-      "direction": "both",
-      "first_seen_at": "2026-12-17T08:47:01+01:00",
-      "km_end": "9.7",
-      "km_start": "9.3",
-      "last_changed_at": "2026-12-17T08:47:01+01:00",
-      "last_seen_at": "2026-12-17T20:32:57+01:00",
-      "localities": [
-        "Antequera"
-      ],
-      "province": "Málaga",
-      "published_at": "2026-12-17T08:04:08+01:00",
-      "reason": "Obras",
-      "record_ids": [
-        "30893635",
-        "30893636"
-      ],
-      "road": "A-7282",
-      "singularity": "",
-      "situation_ids": [
-        "26423554"
-      ],
-      "source_ids": [
-        "26423554:30893635",
-        "26423554:30893636"
-      ],
-      "source_updated_at": "2026-12-17T08:04:12+01:00"
-    },
     "src-f82f02585a8ca7bea74b": {
       "alternative": "",
       "cause_code": "roadMaintenance",
@@ -922,7 +862,7 @@
       "km_end": "28.4",
       "km_start": "27.7",
       "last_changed_at": "2026-11-04T10:56:31+01:00",
-      "last_seen_at": "2026-12-17T20:32:57+01:00",
+      "last_seen_at": "2026-12-18T00:06:04+01:00",
       "localities": [
         "La Rambla"
       ],
@@ -947,154 +887,8 @@
   },
   "initialized": true,
   "initialized_at": "2026-08-27T00:52:31+02:00",
-  "revision": 4784,
+  "revision": 4785,
   "telegram_archive": [
-    {
-      "final_summary": "<b>🟢 CORTE FINALIZADO</b>\n\n📍 Cádiz\n<i>Jerez de la Frontera</i>\n\n<b>AP-4</b>, Otro motivo: vehicle stuck\n<i>68,500</i>\n<i>Creciente</i>\n\n<b>Historial de la incidencia</b>\n• 19/10/2026 · 18:40 h — Corte comunicado por Otro motivo: vehicle stuck\n• 19/10/2026 · 23:21 h — Carretera reabierta\n\n<i>Duración total: 4 horas y 41 minutos</i>",
-      "finalized_at": "2026-10-19T23:21:49+02:00",
-      "history": [
-        {
-          "at": "2026-10-19T18:40:47+02:00",
-          "description": "Corte comunicado por Otro motivo: vehicle stuck",
-          "event": "closed"
-        },
-        {
-          "at": "2026-10-19T23:21:49+02:00",
-          "description": "Carretera reabierta",
-          "event": "reopened"
-        }
-      ],
-      "initial_closure": {
-        "alternative": "",
-        "cause_code": "vehicleObstruction",
-        "detail_code": "vehicleStuck",
-        "direction": "increasing",
-        "km_end": "68.5",
-        "km_start": "68.5",
-        "localities": [
-          "Jerez de la Frontera"
-        ],
-        "province": "Cádiz",
-        "published_at": "2026-10-19T18:40:47+02:00",
-        "reason": "Otro motivo: vehicle stuck",
-        "record_ids": [
-          "29205987"
-        ],
-        "road": "AP-4",
-        "singularity": "",
-        "situation_ids": [
-          "24844633"
-        ],
-        "source_ids": [
-          "24844633:29205987"
-        ],
-        "source_updated_at": "2026-10-19T18:40:47+02:00"
-      },
-      "key": "src-a604ef65303d70e5551a",
-      "latest_closure": {
-        "alternative": "",
-        "cause_code": "vehicleObstruction",
-        "detail_code": "vehicleStuck",
-        "direction": "increasing",
-        "km_end": "68.5",
-        "km_start": "68.5",
-        "localities": [
-          "Jerez de la Frontera"
-        ],
-        "province": "Cádiz",
-        "published_at": "2026-10-19T18:40:47+02:00",
-        "reason": "Otro motivo: vehicle stuck",
-        "record_ids": [
-          "29205987"
-        ],
-        "road": "AP-4",
-        "singularity": "",
-        "situation_ids": [
-          "24844633"
-        ],
-        "source_ids": [
-          "24844633:29205987"
-        ],
-        "source_updated_at": "2026-10-19T18:40:47+02:00"
-      },
-      "started_at": "2026-10-19T18:40:47+02:00"
-    },
-    {
-      "final_summary": "<b>🟢 CORTE FINALIZADO</b>\n\n📍 Málaga\n<i>Almáchar / El Borge</i>\n\n<b>MA-3114</b>, Obras\n<i>4,000–7,700</i>\n<i>Doble sentido</i>\n\n<b>Historial de la incidencia</b>\n• 19/10/2026 · 07:09 h — Corte comunicado por Obras\n• 19/10/2026 · 23:21 h — Carretera reabierta\n\n<i>Duración total: 16 horas y 12 minutos</i>",
-      "finalized_at": "2026-10-19T23:21:49+02:00",
-      "history": [
-        {
-          "at": "2026-10-19T07:09:08+02:00",
-          "description": "Corte comunicado por Obras",
-          "event": "closed"
-        },
-        {
-          "at": "2026-10-19T23:21:49+02:00",
-          "description": "Carretera reabierta",
-          "event": "reopened"
-        }
-      ],
-      "initial_closure": {
-        "alternative": "",
-        "cause_code": "roadMaintenance",
-        "detail_code": "roadworks",
-        "direction": "both",
-        "km_end": "7.7",
-        "km_start": "4",
-        "localities": [
-          "Almáchar",
-          "El Borge"
-        ],
-        "province": "Málaga",
-        "published_at": "2026-10-19T07:09:08+02:00",
-        "reason": "Obras",
-        "record_ids": [
-          "29060399",
-          "29060400"
-        ],
-        "road": "MA-3114",
-        "singularity": "",
-        "situation_ids": [
-          "24709405"
-        ],
-        "source_ids": [
-          "24709405:29060399",
-          "24709405:29060400"
-        ],
-        "source_updated_at": "2026-10-19T07:09:11+02:00"
-      },
-      "key": "src-c1f97d8649f3142e9f56",
-      "latest_closure": {
-        "alternative": "",
-        "cause_code": "roadMaintenance",
-        "detail_code": "roadworks",
-        "direction": "both",
-        "km_end": "7.7",
-        "km_start": "4",
-        "localities": [
-          "Almáchar",
-          "El Borge"
-        ],
-        "province": "Málaga",
-        "published_at": "2026-10-19T07:09:08+02:00",
-        "reason": "Obras",
-        "record_ids": [
-          "29060399",
-          "29060400"
-        ],
-        "road": "MA-3114",
-        "singularity": "",
-        "situation_ids": [
-          "24709405"
-        ],
-        "source_ids": [
-          "24709405:29060399",
-          "24709405:29060400"
-        ],
-        "source_updated_at": "2026-10-19T07:09:11+02:00"
-      },
-      "started_at": "2026-10-19T07:09:08+02:00"
-    },
     {
       "final_summary": "<b>🟢 CORTE FINALIZADO</b>\n\n📍 Jaén\n<i>Cazorla / La Iruela</i>\n\n<b>A-319</b>, Obras\n<i>23,000–32,700</i>\n<i>Creciente</i>\n\n<b>Historial de la incidencia</b>\n• 19/10/2026 · 09:39 h — Corte comunicado por Obras\n• 19/10/2026 · 16:13 h — Información del corte actualizada\n• 19/10/2026 · 23:21 h — Carretera reabierta\n\n<i>Duración total: 13 horas y 42 minutos</i>",
       "finalized_at": "2026-10-19T23:21:49+02:00",
@@ -15425,6 +15219,150 @@
         "source_updated_at": "2026-12-17T08:21:43+01:00"
       },
       "started_at": "2026-12-17T08:21:43+01:00"
+    },
+    {
+      "final_summary": "<b>🟢 CORTE FINALIZADO</b>\n\n📍 Málaga\n<i>Antequera</i>\n\n<b>A-7282</b>, Obras\n<i>8,000–9,300</i>\n<i>Creciente</i>\n\n<b>Historial de la incidencia</b>\n• 17/12/2026 · 08:03 h — Corte comunicado por Obras\n• 18/12/2026 · 00:06 h — Carretera reabierta\n\n<i>Duración total: 16 horas y 2 minutos</i>",
+      "finalized_at": "2026-12-18T00:06:04+01:00",
+      "history": [
+        {
+          "at": "2026-12-17T08:03:56+01:00",
+          "description": "Corte comunicado por Obras",
+          "event": "closed"
+        },
+        {
+          "at": "2026-12-18T00:06:04+01:00",
+          "description": "Carretera reabierta",
+          "event": "reopened"
+        }
+      ],
+      "initial_closure": {
+        "alternative": "",
+        "cause_code": "roadMaintenance",
+        "detail_code": "roadworks",
+        "direction": "increasing",
+        "km_end": "9.3",
+        "km_start": "8",
+        "localities": [
+          "Antequera"
+        ],
+        "province": "Málaga",
+        "published_at": "2026-12-17T08:03:56+01:00",
+        "reason": "Obras",
+        "record_ids": [
+          "30893634"
+        ],
+        "road": "A-7282",
+        "singularity": "",
+        "situation_ids": [
+          "26423554"
+        ],
+        "source_ids": [
+          "26423554:30893634"
+        ],
+        "source_updated_at": "2026-12-17T08:03:56+01:00"
+      },
+      "key": "src-e47d4a9210e7fc5fa634",
+      "latest_closure": {
+        "alternative": "",
+        "cause_code": "roadMaintenance",
+        "detail_code": "roadworks",
+        "direction": "increasing",
+        "km_end": "9.3",
+        "km_start": "8",
+        "localities": [
+          "Antequera"
+        ],
+        "province": "Málaga",
+        "published_at": "2026-12-17T08:03:56+01:00",
+        "reason": "Obras",
+        "record_ids": [
+          "30893634"
+        ],
+        "road": "A-7282",
+        "singularity": "",
+        "situation_ids": [
+          "26423554"
+        ],
+        "source_ids": [
+          "26423554:30893634"
+        ],
+        "source_updated_at": "2026-12-17T08:03:56+01:00"
+      },
+      "started_at": "2026-12-17T08:03:56+01:00"
+    },
+    {
+      "final_summary": "<b>🟢 CORTE FINALIZADO</b>\n\n📍 Málaga\n<i>Antequera</i>\n\n<b>A-7282</b>, Obras\n<i>9,300–9,700</i>\n<i>Doble sentido</i>\n\n<b>Historial de la incidencia</b>\n• 17/12/2026 · 08:04 h — Corte comunicado por Obras\n• 18/12/2026 · 00:06 h — Carretera reabierta\n\n<i>Duración total: 16 horas y 1 minuto</i>",
+      "finalized_at": "2026-12-18T00:06:04+01:00",
+      "history": [
+        {
+          "at": "2026-12-17T08:04:08+01:00",
+          "description": "Corte comunicado por Obras",
+          "event": "closed"
+        },
+        {
+          "at": "2026-12-18T00:06:04+01:00",
+          "description": "Carretera reabierta",
+          "event": "reopened"
+        }
+      ],
+      "initial_closure": {
+        "alternative": "",
+        "cause_code": "roadMaintenance",
+        "detail_code": "roadworks",
+        "direction": "both",
+        "km_end": "9.7",
+        "km_start": "9.3",
+        "localities": [
+          "Antequera"
+        ],
+        "province": "Málaga",
+        "published_at": "2026-12-17T08:04:08+01:00",
+        "reason": "Obras",
+        "record_ids": [
+          "30893635",
+          "30893636"
+        ],
+        "road": "A-7282",
+        "singularity": "",
+        "situation_ids": [
+          "26423554"
+        ],
+        "source_ids": [
+          "26423554:30893635",
+          "26423554:30893636"
+        ],
+        "source_updated_at": "2026-12-17T08:04:12+01:00"
+      },
+      "key": "src-f0ea42c9490fbd7f658d",
+      "latest_closure": {
+        "alternative": "",
+        "cause_code": "roadMaintenance",
+        "detail_code": "roadworks",
+        "direction": "both",
+        "km_end": "9.7",
+        "km_start": "9.3",
+        "localities": [
+          "Antequera"
+        ],
+        "province": "Málaga",
+        "published_at": "2026-12-17T08:04:08+01:00",
+        "reason": "Obras",
+        "record_ids": [
+          "30893635",
+          "30893636"
+        ],
+        "road": "A-7282",
+        "singularity": "",
+        "situation_ids": [
+          "26423554"
+        ],
+        "source_ids": [
+          "26423554:30893635",
+          "26423554:30893636"
+        ],
+        "source_updated_at": "2026-12-17T08:04:12+01:00"
+      },
+      "started_at": "2026-12-17T08:04:08+01:00"
     }
   ],
   "telegram_cleanup": [
@@ -15612,20 +15550,6 @@
     },
     {
       "chat_id": "@carreterascortadas_andalucia",
-      "created_at": "2026-12-16T00:53:57+01:00",
-      "delete_after": "2026-12-17T23:53:57+01:00",
-      "destination": "channel",
-      "message_id": 1172
-    },
-    {
-      "chat_id": "-1001337700771",
-      "created_at": "2026-12-16T00:53:57+01:00",
-      "delete_after": "2026-12-17T23:53:57+01:00",
-      "destination": "forum",
-      "message_id": 13999
-    },
-    {
-      "chat_id": "@carreterascortadas_andalucia",
       "created_at": "2026-12-16T12:13:17+01:00",
       "delete_after": "2026-12-18T11:13:17+01:00",
       "destination": "channel",
@@ -15763,6 +15687,34 @@
       "delete_after": "2026-12-19T19:32:57+01:00",
       "destination": "forum",
       "message_id": 14059
+    },
+    {
+      "chat_id": "@carreterascortadas_andalucia",
+      "created_at": "2026-12-18T00:06:04+01:00",
+      "delete_after": "2026-12-19T23:06:04+01:00",
+      "destination": "channel",
+      "message_id": 1196
+    },
+    {
+      "chat_id": "-1001337700771",
+      "created_at": "2026-12-18T00:06:04+01:00",
+      "delete_after": "2026-12-19T23:06:04+01:00",
+      "destination": "forum",
+      "message_id": 14068
+    },
+    {
+      "chat_id": "@carreterascortadas_andalucia",
+      "created_at": "2026-12-18T00:06:04+01:00",
+      "delete_after": "2026-12-19T23:06:04+01:00",
+      "destination": "channel",
+      "message_id": 1197
+    },
+    {
+      "chat_id": "-1001337700771",
+      "created_at": "2026-12-18T00:06:04+01:00",
+      "delete_after": "2026-12-19T23:06:04+01:00",
+      "destination": "forum",
+      "message_id": 14069
     }
   ],
   "telegram_incidents": {
@@ -17574,170 +17526,6 @@
       },
       "started_at": "2026-10-16T10:04:16+02:00"
     },
-    "src-e47d4a9210e7fc5fa634": {
-      "alerts": [],
-      "destinations": {
-        "channel": {
-          "chat_id": "@carreterascortadas_andalucia",
-          "content_hash": "58cddd10209321dd00bcbcda3e82a4016953cccba60fb88e5cdea25a92a2a4df",
-          "message_thread_id": null,
-          "primary_id": 1186,
-          "primary_sent_at": "2026-12-17T08:47:01+01:00"
-        },
-        "forum": {
-          "chat_id": "-1001337700771",
-          "content_hash": "58cddd10209321dd00bcbcda3e82a4016953cccba60fb88e5cdea25a92a2a4df",
-          "message_thread_id": 1358,
-          "primary_id": 14048,
-          "primary_sent_at": "2026-12-17T08:47:01+01:00"
-        }
-      },
-      "history": [
-        {
-          "at": "2026-12-17T08:03:56+01:00",
-          "description": "Corte comunicado por Obras",
-          "event": "closed"
-        }
-      ],
-      "initial_closure": {
-        "alternative": "",
-        "cause_code": "roadMaintenance",
-        "detail_code": "roadworks",
-        "direction": "increasing",
-        "km_end": "9.3",
-        "km_start": "8",
-        "localities": [
-          "Antequera"
-        ],
-        "province": "Málaga",
-        "published_at": "2026-12-17T08:03:56+01:00",
-        "reason": "Obras",
-        "record_ids": [
-          "30893634"
-        ],
-        "road": "A-7282",
-        "singularity": "",
-        "situation_ids": [
-          "26423554"
-        ],
-        "source_ids": [
-          "26423554:30893634"
-        ],
-        "source_updated_at": "2026-12-17T08:03:56+01:00"
-      },
-      "key": "src-e47d4a9210e7fc5fa634",
-      "latest_closure": {
-        "alternative": "",
-        "cause_code": "roadMaintenance",
-        "detail_code": "roadworks",
-        "direction": "increasing",
-        "km_end": "9.3",
-        "km_start": "8",
-        "localities": [
-          "Antequera"
-        ],
-        "province": "Málaga",
-        "published_at": "2026-12-17T08:03:56+01:00",
-        "reason": "Obras",
-        "record_ids": [
-          "30893634"
-        ],
-        "road": "A-7282",
-        "singularity": "",
-        "situation_ids": [
-          "26423554"
-        ],
-        "source_ids": [
-          "26423554:30893634"
-        ],
-        "source_updated_at": "2026-12-17T08:03:56+01:00"
-      },
-      "started_at": "2026-12-17T08:03:56+01:00"
-    },
-    "src-f0ea42c9490fbd7f658d": {
-      "alerts": [],
-      "destinations": {
-        "channel": {
-          "chat_id": "@carreterascortadas_andalucia",
-          "content_hash": "8ae8d4d5ab4e0c8d123abd3e4d38b6058240a393e442944f76d56c480d324c2c",
-          "message_thread_id": null,
-          "primary_id": 1187,
-          "primary_sent_at": "2026-12-17T08:47:01+01:00"
-        },
-        "forum": {
-          "chat_id": "-1001337700771",
-          "content_hash": "8ae8d4d5ab4e0c8d123abd3e4d38b6058240a393e442944f76d56c480d324c2c",
-          "message_thread_id": 1358,
-          "primary_id": 14049,
-          "primary_sent_at": "2026-12-17T08:47:01+01:00"
-        }
-      },
-      "history": [
-        {
-          "at": "2026-12-17T08:04:08+01:00",
-          "description": "Corte comunicado por Obras",
-          "event": "closed"
-        }
-      ],
-      "initial_closure": {
-        "alternative": "",
-        "cause_code": "roadMaintenance",
-        "detail_code": "roadworks",
-        "direction": "both",
-        "km_end": "9.7",
-        "km_start": "9.3",
-        "localities": [
-          "Antequera"
-        ],
-        "province": "Málaga",
-        "published_at": "2026-12-17T08:04:08+01:00",
-        "reason": "Obras",
-        "record_ids": [
-          "30893635",
-          "30893636"
-        ],
-        "road": "A-7282",
-        "singularity": "",
-        "situation_ids": [
-          "26423554"
-        ],
-        "source_ids": [
-          "26423554:30893635",
-          "26423554:30893636"
-        ],
-        "source_updated_at": "2026-12-17T08:04:12+01:00"
-      },
-      "key": "src-f0ea42c9490fbd7f658d",
-      "latest_closure": {
-        "alternative": "",
-        "cause_code": "roadMaintenance",
-        "detail_code": "roadworks",
-        "direction": "both",
-        "km_end": "9.7",
-        "km_start": "9.3",
-        "localities": [
-          "Antequera"
-        ],
-        "province": "Málaga",
-        "published_at": "2026-12-17T08:04:08+01:00",
-        "reason": "Obras",
-        "record_ids": [
-          "30893635",
-          "30893636"
-        ],
-        "road": "A-7282",
-        "singularity": "",
-        "situation_ids": [
-          "26423554"
-        ],
-        "source_ids": [
-          "26423554:30893635",
-          "26423554:30893636"
-        ],
-        "source_updated_at": "2026-12-17T08:04:12+01:00"
-      },
-      "started_at": "2026-12-17T08:04:08+01:00"
-    },
     "src-f82f02585a8ca7bea74b": {
       "alerts": [],
       "destinations": {
@@ -17823,6 +17611,6 @@
       "started_at": "2026-11-04T08:20:34+01:00"
     }
   },
-  "updated_at": "2026-12-17T20:32:57+01:00",
+  "updated_at": "2026-12-18T00:06:04+01:00",
   "version": 1
 }
