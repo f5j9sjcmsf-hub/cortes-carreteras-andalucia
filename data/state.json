@@ -9,7 +9,7 @@
       "km_end": "5",
       "km_start": "0",
       "last_changed_at": "2026-11-24T10:26:47+01:00",
-      "last_seen_at": "2026-12-16T21:19:16+01:00",
+      "last_seen_at": "2026-12-17T02:31:43+01:00",
       "localities": [
         "Antequera"
       ],
@@ -40,7 +40,7 @@
       "km_end": "18",
       "km_start": "8",
       "last_changed_at": "2026-12-09T08:59:06+01:00",
-      "last_seen_at": "2026-12-16T21:19:16+01:00",
+      "last_seen_at": "2026-12-17T02:31:43+01:00",
       "localities": [
         "La Puebla de los Infantes",
         "Lora del Río"
@@ -72,7 +72,7 @@
       "km_end": "351.5",
       "km_start": "347.6",
       "last_changed_at": "2026-12-10T00:20:19+01:00",
-      "last_seen_at": "2026-12-16T21:19:16+01:00",
+      "last_seen_at": "2026-12-17T02:31:43+01:00",
       "localities": [
         "Villa del Río"
       ],
@@ -101,7 +101,7 @@
       "km_end": "18",
       "km_start": "9",
       "last_changed_at": "2026-09-28T08:04:05+02:00",
-      "last_seen_at": "2026-12-16T21:19:16+01:00",
+      "last_seen_at": "2026-12-17T02:31:43+01:00",
       "localities": [
         "Arcos de la Frontera",
         "Espera"
@@ -131,7 +131,7 @@
       "km_end": "15.7",
       "km_start": "7.8",
       "last_changed_at": "2026-12-04T18:15:20+01:00",
-      "last_seen_at": "2026-12-16T21:19:16+01:00",
+      "last_seen_at": "2026-12-17T02:31:43+01:00",
       "localities": [
         "Cantillana",
         "Villanueva del Río y Minas"
@@ -163,7 +163,7 @@
       "km_end": "31",
       "km_start": "25",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-16T21:19:16+01:00",
+      "last_seen_at": "2026-12-17T02:31:43+01:00",
       "localities": [
         "Medina Sidonia"
       ],
@@ -192,7 +192,7 @@
       "km_end": "0.6",
       "km_start": "0",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-16T21:19:16+01:00",
+      "last_seen_at": "2026-12-17T02:31:43+01:00",
       "localities": [
         "Almedinilla"
       ],
@@ -221,7 +221,7 @@
       "km_end": "12.1",
       "km_start": "0",
       "last_changed_at": "2026-09-15T09:01:07+02:00",
-      "last_seen_at": "2026-12-16T21:19:16+01:00",
+      "last_seen_at": "2026-12-17T02:31:43+01:00",
       "localities": [
         "Écija"
       ],
@@ -252,7 +252,7 @@
       "km_end": "30",
       "km_start": "27",
       "last_changed_at": "2026-10-26T12:24:15+01:00",
-      "last_seen_at": "2026-12-16T21:19:16+01:00",
+      "last_seen_at": "2026-12-17T02:31:43+01:00",
       "localities": [
         "Arroyomolinos de León"
       ],
@@ -283,7 +283,7 @@
       "km_end": "2.16",
       "km_start": "0",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-16T21:19:16+01:00",
+      "last_seen_at": "2026-12-17T02:31:43+01:00",
       "localities": [
         "Sevilla"
       ],
@@ -312,7 +312,7 @@
       "km_end": "0.5",
       "km_start": "0",
       "last_changed_at": "2026-10-30T16:03:49+01:00",
-      "last_seen_at": "2026-12-16T21:19:16+01:00",
+      "last_seen_at": "2026-12-17T02:31:43+01:00",
       "localities": [
         "San Roque"
       ],
@@ -343,7 +343,7 @@
       "km_end": "12.3",
       "km_start": "12",
       "last_changed_at": "2026-12-03T14:27:03+01:00",
-      "last_seen_at": "2026-12-16T21:19:16+01:00",
+      "last_seen_at": "2026-12-17T02:31:43+01:00",
       "localities": [
         "La Granjuela"
       ],
@@ -374,7 +374,7 @@
       "km_end": "11",
       "km_start": "2",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-16T21:19:16+01:00",
+      "last_seen_at": "2026-12-17T02:31:43+01:00",
       "localities": [
         "Carmona"
       ],
@@ -403,7 +403,7 @@
       "km_end": "17",
       "km_start": "13",
       "last_changed_at": "2026-12-02T12:05:50+01:00",
-      "last_seen_at": "2026-12-16T21:19:16+01:00",
+      "last_seen_at": "2026-12-17T02:31:43+01:00",
       "localities": [
         "El Gastor",
         "Grazalema"
@@ -435,7 +435,7 @@
       "km_end": "535.2",
       "km_start": "534.4",
       "last_changed_at": "2026-12-16T21:19:16+01:00",
-      "last_seen_at": "2026-12-16T21:19:16+01:00",
+      "last_seen_at": "2026-12-17T02:31:43+01:00",
       "localities": [
         "Sevilla"
       ],
@@ -464,7 +464,7 @@
       "km_end": "396",
       "km_start": "394",
       "last_changed_at": "2026-12-10T00:20:19+01:00",
-      "last_seen_at": "2026-12-16T21:19:16+01:00",
+      "last_seen_at": "2026-12-17T02:31:43+01:00",
       "localities": [
         "Córdoba"
       ],
@@ -493,7 +493,7 @@
       "km_end": "18",
       "km_start": "9.2",
       "last_changed_at": "2026-09-28T08:04:05+02:00",
-      "last_seen_at": "2026-12-16T21:19:16+01:00",
+      "last_seen_at": "2026-12-17T02:31:43+01:00",
       "localities": [
         "Arcos de la Frontera",
         "Espera"
@@ -523,7 +523,7 @@
       "km_end": "33",
       "km_start": "30",
       "last_changed_at": "2026-11-25T14:31:44+01:00",
-      "last_seen_at": "2026-12-16T21:19:16+01:00",
+      "last_seen_at": "2026-12-17T02:31:43+01:00",
       "localities": [
         "Algodonales"
       ],
@@ -554,7 +554,7 @@
       "km_end": "384.5",
       "km_start": "383.2",
       "last_changed_at": "2026-12-15T04:44:54+01:00",
-      "last_seen_at": "2026-12-16T21:19:16+01:00",
+      "last_seen_at": "2026-12-17T02:31:43+01:00",
       "localities": [
         "Córdoba"
       ],
@@ -583,7 +583,7 @@
       "km_end": "64",
       "km_start": "61.8",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-16T21:19:16+01:00",
+      "last_seen_at": "2026-12-17T02:31:43+01:00",
       "localities": [
         "Villacarrillo"
       ],
@@ -612,7 +612,7 @@
       "km_end": "17",
       "km_start": "10",
       "last_changed_at": "2026-12-16T12:13:17+01:00",
-      "last_seen_at": "2026-12-16T21:19:16+01:00",
+      "last_seen_at": "2026-12-17T02:31:43+01:00",
       "localities": [
         "Grazalema",
         "Zahara"
@@ -644,7 +644,7 @@
       "km_end": "7.35",
       "km_start": "0",
       "last_changed_at": "2026-12-04T18:15:20+01:00",
-      "last_seen_at": "2026-12-16T21:19:16+01:00",
+      "last_seen_at": "2026-12-17T02:31:43+01:00",
       "localities": [
         "Güéjar Sierra",
         "Monachil"
@@ -674,7 +674,7 @@
       "km_end": "3",
       "km_start": "0",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-16T21:19:16+01:00",
+      "last_seen_at": "2026-12-17T02:31:43+01:00",
       "localities": [
         "Lucainena de las Torres",
         "Turrillas"
@@ -706,7 +706,7 @@
       "km_end": "16.1",
       "km_start": "14.7",
       "last_changed_at": "2026-10-28T15:23:48+01:00",
-      "last_seen_at": "2026-12-16T21:19:16+01:00",
+      "last_seen_at": "2026-12-17T02:31:43+01:00",
       "localities": [
         "Priego de Córdoba"
       ],
@@ -737,7 +737,7 @@
       "km_end": "392.3",
       "km_start": "390",
       "last_changed_at": "2026-12-11T22:28:32+01:00",
-      "last_seen_at": "2026-12-16T21:19:16+01:00",
+      "last_seen_at": "2026-12-17T02:31:43+01:00",
       "localities": [
         "Pechina",
         "Viator"
@@ -758,35 +758,6 @@
       ],
       "source_updated_at": "2026-12-11T13:10:09+01:00"
     },
-    "src-c0447c5f7e09aff275c1": {
-      "alternative": "Tráfico desviado por un carril reversible habilitado en la calzada contraria",
-      "cause_code": "roadMaintenance",
-      "detail_code": "roadworks",
-      "direction": "decreasing",
-      "first_seen_at": "2026-12-09T08:59:06+01:00",
-      "km_end": "377.5",
-      "km_start": "376",
-      "last_changed_at": "2026-12-10T12:26:41+01:00",
-      "last_seen_at": "2026-12-16T21:19:16+01:00",
-      "localities": [
-        "Villafranca de Córdoba"
-      ],
-      "province": "Córdoba",
-      "published_at": "2026-12-09T04:54:15+01:00",
-      "reason": "Obras",
-      "record_ids": [
-        "30604561"
-      ],
-      "road": "A-4",
-      "singularity": "",
-      "situation_ids": [
-        "26151611"
-      ],
-      "source_ids": [
-        "26151611:30604561"
-      ],
-      "source_updated_at": "2026-12-10T08:29:56+01:00"
-    },
     "src-c4e04c584289201e4221": {
       "alternative": "",
       "cause_code": "roadMaintenance",
@@ -796,7 +767,7 @@
       "km_end": "15.2",
       "km_start": "8.2",
       "last_changed_at": "2026-12-15T04:44:54+01:00",
-      "last_seen_at": "2026-12-16T21:19:16+01:00",
+      "last_seen_at": "2026-12-17T02:31:43+01:00",
       "localities": [
         "Jerez de la Frontera"
       ],
@@ -827,7 +798,7 @@
       "km_end": "9.8",
       "km_start": "8.3",
       "last_changed_at": "2026-11-19T14:55:25+01:00",
-      "last_seen_at": "2026-12-16T21:19:16+01:00",
+      "last_seen_at": "2026-12-17T02:31:43+01:00",
       "localities": [
         "Marchena"
       ],
@@ -858,7 +829,7 @@
       "km_end": "357.6",
       "km_start": "356.9",
       "last_changed_at": "2026-12-16T00:53:57+01:00",
-      "last_seen_at": "2026-12-16T21:19:16+01:00",
+      "last_seen_at": "2026-12-17T02:31:43+01:00",
       "localities": [
         "Rubite"
       ],
@@ -889,7 +860,7 @@
       "km_end": "3.38",
       "km_start": "3.28",
       "last_changed_at": "2026-12-01T00:33:33+01:00",
-      "last_seen_at": "2026-12-16T21:19:16+01:00",
+      "last_seen_at": "2026-12-17T02:31:43+01:00",
       "localities": [
         "Manzanilla"
       ],
@@ -920,7 +891,7 @@
       "km_end": "28.4",
       "km_start": "27.7",
       "last_changed_at": "2026-11-04T10:56:31+01:00",
-      "last_seen_at": "2026-12-16T21:19:16+01:00",
+      "last_seen_at": "2026-12-17T02:31:43+01:00",
       "localities": [
         "La Rambla"
       ],
@@ -941,87 +912,42 @@
         "25245626:29634092"
       ],
       "source_updated_at": "2026-11-04T08:20:43+01:00"
+    },
+    "src-fc12784b67d75eb3f0a9": {
+      "alternative": "",
+      "cause_code": "environmentalObstruction",
+      "detail_code": "flooding",
+      "direction": "both",
+      "first_seen_at": "2026-12-17T02:31:43+01:00",
+      "km_end": "6",
+      "km_start": "5",
+      "last_changed_at": "2026-12-17T02:31:43+01:00",
+      "last_seen_at": "2026-12-17T02:31:43+01:00",
+      "localities": [
+        "Carrión de los Céspedes",
+        "Huévar del Aljarafe"
+      ],
+      "province": "Sevilla",
+      "published_at": "2026-12-17T01:43:59+01:00",
+      "reason": "Inundación",
+      "record_ids": [
+        "31053760"
+      ],
+      "road": "A-8061",
+      "singularity": "",
+      "situation_ids": [
+        "26574667"
+      ],
+      "source_ids": [
+        "26574667:31053760"
+      ],
+      "source_updated_at": "2026-12-17T01:52:14+01:00"
     }
   },
   "initialized": true,
   "initialized_at": "2026-08-27T00:52:31+02:00",
-  "revision": 4780,
+  "revision": 4781,
   "telegram_archive": [
-    {
-      "final_summary": "<b>🟢 CORTE FINALIZADO</b>\n\n📍 Málaga\n<i>Casabermeja</i>\n\n<b>MA-3101</b>, Desprendimientos\n<i>25,000</i>\n<i>Doble sentido</i>\n\n<b>Historial de la incidencia</b>\n• 18/10/2026 · 00:15 h — Corte comunicado por Desprendimientos\n• 18/10/2026 · 01:37 h — PK inicial: 1 → 25; PK final: 1 → 25; Municipio: Málaga → Casabermeja\n• 18/10/2026 · 19:23 h — Carretera reabierta\n\n<i>Duración total: 19 horas y 8 minutos</i>",
-      "finalized_at": "2026-10-18T19:23:40+02:00",
-      "history": [
-        {
-          "at": "2026-10-18T00:15:19+02:00",
-          "description": "Corte comunicado por Desprendimientos",
-          "event": "closed"
-        },
-        {
-          "at": "2026-10-18T01:37:08+02:00",
-          "description": "PK inicial: 1 → 25; PK final: 1 → 25; Municipio: Málaga → Casabermeja",
-          "event": "updated"
-        },
-        {
-          "at": "2026-10-18T19:23:40+02:00",
-          "description": "Carretera reabierta",
-          "event": "reopened"
-        }
-      ],
-      "initial_closure": {
-        "alternative": "",
-        "cause_code": "environmentalObstruction",
-        "detail_code": "rockfalls",
-        "direction": "both",
-        "km_end": "1",
-        "km_start": "1",
-        "localities": [
-          "Málaga"
-        ],
-        "province": "Málaga",
-        "published_at": "2026-10-18T00:15:19+02:00",
-        "reason": "Desprendimientos",
-        "record_ids": [
-          "29155154"
-        ],
-        "road": "MA-3101",
-        "singularity": "",
-        "situation_ids": [
-          "24797120"
-        ],
-        "source_ids": [
-          "24797120:29155154"
-        ],
-        "source_updated_at": "2026-10-18T00:15:19+02:00"
-      },
-      "key": "src-daa7123acf4da4aa8239",
-      "latest_closure": {
-        "alternative": "",
-        "cause_code": "environmentalObstruction",
-        "detail_code": "rockfalls",
-        "direction": "both",
-        "km_end": "25",
-        "km_start": "25",
-        "localities": [
-          "Casabermeja"
-        ],
-        "province": "Málaga",
-        "published_at": "2026-10-18T00:15:19+02:00",
-        "reason": "Desprendimientos",
-        "record_ids": [
-          "29155154"
-        ],
-        "road": "MA-3101",
-        "singularity": "",
-        "situation_ids": [
-          "24797120"
-        ],
-        "source_ids": [
-          "24797120:29155154"
-        ],
-        "source_updated_at": "2026-10-18T01:37:08+02:00"
-      },
-      "started_at": "2026-10-18T00:15:19+02:00"
-    },
     {
       "final_summary": "<b>🟢 CORTE FINALIZADO</b>\n\n📍 Cádiz\n<i>Jerez de la Frontera</i>\n\n<b>CA-4103</b>, Inundación\n<i>0,000–1,000</i>\n<i>Doble sentido</i>\n\n<b>Historial de la incidencia</b>\n• 18/10/2026 · 19:21 h — Corte comunicado por Inundación\n• 18/10/2026 · 21:32 h — Carretera reabierta\n\n<i>Duración total: 2 horas y 11 minutos</i>",
       "finalized_at": "2026-10-18T21:32:45+02:00",
@@ -15433,23 +15359,85 @@
         "source_updated_at": "2026-12-16T07:32:17+01:00"
       },
       "started_at": "2026-12-16T07:32:17+01:00"
+    },
+    {
+      "final_summary": "<b>🟢 CORTE FINALIZADO</b>\n\n📍 Córdoba\n<i>Villafranca de Córdoba</i>\n\n<b>A-4</b>, Obras\n<i>376,000–377,500</i>\n<i>Decreciente</i>\n\n<b>Historial de la incidencia</b>\n• 09/12/2026 · 04:54 h — Corte comunicado por Obras\n• 10/12/2026 · 08:29 h — PK inicial: 377.5 → 376; PK final: 384.5 → 377.5; Municipio: Córdoba / Villafranca de Córdoba → Villafranca de Córdoba\n• 17/12/2026 · 02:31 h — Carretera reabierta\n\n<i>Duración total: 7 días y 21 horas y 37 minutos</i>",
+      "finalized_at": "2026-12-17T02:31:43+01:00",
+      "history": [
+        {
+          "at": "2026-12-09T04:54:15+01:00",
+          "description": "Corte comunicado por Obras",
+          "event": "closed"
+        },
+        {
+          "at": "2026-12-10T08:29:56+01:00",
+          "description": "PK inicial: 377.5 → 376; PK final: 384.5 → 377.5; Municipio: Córdoba / Villafranca de Córdoba → Villafranca de Córdoba",
+          "event": "updated"
+        },
+        {
+          "at": "2026-12-17T02:31:43+01:00",
+          "description": "Carretera reabierta",
+          "event": "reopened"
+        }
+      ],
+      "initial_closure": {
+        "alternative": "Tráfico desviado por un carril reversible habilitado en la calzada contraria",
+        "cause_code": "roadMaintenance",
+        "detail_code": "roadworks",
+        "direction": "decreasing",
+        "km_end": "384.5",
+        "km_start": "377.5",
+        "localities": [
+          "Córdoba",
+          "Villafranca de Córdoba"
+        ],
+        "province": "Córdoba",
+        "published_at": "2026-12-09T04:54:15+01:00",
+        "reason": "Obras",
+        "record_ids": [
+          "30604561"
+        ],
+        "road": "A-4",
+        "singularity": "",
+        "situation_ids": [
+          "26151611"
+        ],
+        "source_ids": [
+          "26151611:30604561"
+        ],
+        "source_updated_at": "2026-12-09T04:54:35+01:00"
+      },
+      "key": "src-c0447c5f7e09aff275c1",
+      "latest_closure": {
+        "alternative": "Tráfico desviado por un carril reversible habilitado en la calzada contraria",
+        "cause_code": "roadMaintenance",
+        "detail_code": "roadworks",
+        "direction": "decreasing",
+        "km_end": "377.5",
+        "km_start": "376",
+        "localities": [
+          "Villafranca de Córdoba"
+        ],
+        "province": "Córdoba",
+        "published_at": "2026-12-09T04:54:15+01:00",
+        "reason": "Obras",
+        "record_ids": [
+          "30604561"
+        ],
+        "road": "A-4",
+        "singularity": "",
+        "situation_ids": [
+          "26151611"
+        ],
+        "source_ids": [
+          "26151611:30604561"
+        ],
+        "source_updated_at": "2026-12-10T08:29:56+01:00"
+      },
+      "started_at": "2026-12-09T04:54:15+01:00"
     }
   ],
   "telegram_cleanup": [
-    {
-      "chat_id": "@carreterascortadas_andalucia",
-      "created_at": "2026-12-10T00:20:19+01:00",
-      "delete_after": "2026-12-11T23:20:19+01:00",
-      "destination": "channel",
-      "message_id": 1133
-    },
-    {
-      "chat_id": "-1001337700771",
-      "created_at": "2026-12-10T00:20:19+01:00",
-      "delete_after": "2026-12-11T23:20:19+01:00",
-      "destination": "forum",
-      "message_id": 13903
-    },
     {
       "chat_id": "@carreterascortadas_andalucia",
       "created_at": "2026-12-11T05:38:07+01:00",
@@ -15687,6 +15675,20 @@
       "delete_after": "2026-12-18T20:19:16+01:00",
       "destination": "forum",
       "message_id": 14038
+    },
+    {
+      "chat_id": "@carreterascortadas_andalucia",
+      "created_at": "2026-12-17T02:31:43+01:00",
+      "delete_after": "2026-12-19T01:31:43+01:00",
+      "destination": "channel",
+      "message_id": 1181
+    },
+    {
+      "chat_id": "-1001337700771",
+      "created_at": "2026-12-17T02:31:43+01:00",
+      "delete_after": "2026-12-19T01:31:43+01:00",
+      "destination": "forum",
+      "message_id": 14043
     }
   ],
   "telegram_incidents": {
@@ -16372,6 +16374,7 @@
       "started_at": "2026-12-01T21:14:17+01:00"
     },
     "src-5a1d1c6cb670df283647": {
+      "alerts": [],
       "destinations": {
         "channel": {
           "chat_id": "@carreterascortadas_andalucia",
@@ -17237,92 +17240,6 @@
       },
       "started_at": "2026-11-03T09:32:33+01:00"
     },
-    "src-c0447c5f7e09aff275c1": {
-      "alerts": [],
-      "destinations": {
-        "channel": {
-          "chat_id": "@carreterascortadas_andalucia",
-          "content_hash": "177f8b626bd475ef1762ddf38f113f2424138b24570da77fed67ab45225bfec3",
-          "message_thread_id": null,
-          "primary_id": 1131,
-          "primary_sent_at": "2026-12-09T08:59:06+01:00"
-        },
-        "forum": {
-          "chat_id": "-1001337700771",
-          "content_hash": "177f8b626bd475ef1762ddf38f113f2424138b24570da77fed67ab45225bfec3",
-          "message_thread_id": 1597,
-          "primary_id": 13901,
-          "primary_sent_at": "2026-12-09T08:59:06+01:00"
-        }
-      },
-      "history": [
-        {
-          "at": "2026-12-09T04:54:15+01:00",
-          "description": "Corte comunicado por Obras",
-          "event": "closed"
-        },
-        {
-          "at": "2026-12-10T08:29:56+01:00",
-          "description": "PK inicial: 377.5 → 376; PK final: 384.5 → 377.5; Municipio: Córdoba / Villafranca de Córdoba → Villafranca de Córdoba",
-          "event": "updated"
-        }
-      ],
-      "initial_closure": {
-        "alternative": "Tráfico desviado por un carril reversible habilitado en la calzada contraria",
-        "cause_code": "roadMaintenance",
-        "detail_code": "roadworks",
-        "direction": "decreasing",
-        "km_end": "384.5",
-        "km_start": "377.5",
-        "localities": [
-          "Córdoba",
-          "Villafranca de Córdoba"
-        ],
-        "province": "Córdoba",
-        "published_at": "2026-12-09T04:54:15+01:00",
-        "reason": "Obras",
-        "record_ids": [
-          "30604561"
-        ],
-        "road": "A-4",
-        "singularity": "",
-        "situation_ids": [
-          "26151611"
-        ],
-        "source_ids": [
-          "26151611:30604561"
-        ],
-        "source_updated_at": "2026-12-09T04:54:35+01:00"
-      },
-      "key": "src-c0447c5f7e09aff275c1",
-      "latest_closure": {
-        "alternative": "Tráfico desviado por un carril reversible habilitado en la calzada contraria",
-        "cause_code": "roadMaintenance",
-        "detail_code": "roadworks",
-        "direction": "decreasing",
-        "km_end": "377.5",
-        "km_start": "376",
-        "localities": [
-          "Villafranca de Córdoba"
-        ],
-        "province": "Córdoba",
-        "published_at": "2026-12-09T04:54:15+01:00",
-        "reason": "Obras",
-        "record_ids": [
-          "30604561"
-        ],
-        "road": "A-4",
-        "singularity": "",
-        "situation_ids": [
-          "26151611"
-        ],
-        "source_ids": [
-          "26151611:30604561"
-        ],
-        "source_updated_at": "2026-12-10T08:29:56+01:00"
-      },
-      "started_at": "2026-12-09T04:54:15+01:00"
-    },
     "src-c4e04c584289201e4221": {
       "alerts": [],
       "destinations": {
@@ -17746,8 +17663,89 @@
         "source_updated_at": "2026-11-04T08:20:43+01:00"
       },
       "started_at": "2026-11-04T08:20:34+01:00"
+    },
+    "src-fc12784b67d75eb3f0a9": {
+      "destinations": {
+        "channel": {
+          "chat_id": "@carreterascortadas_andalucia",
+          "content_hash": "49d4eefeca36fe14608301b4ddf9ab4ec52afa57ec36196fd36381d7ba482e3b",
+          "message_thread_id": null,
+          "primary_id": 1182,
+          "primary_sent_at": "2026-12-17T02:31:43+01:00"
+        },
+        "forum": {
+          "chat_id": "-1001337700771",
+          "content_hash": "49d4eefeca36fe14608301b4ddf9ab4ec52afa57ec36196fd36381d7ba482e3b",
+          "message_thread_id": 1359,
+          "primary_id": 14044,
+          "primary_sent_at": "2026-12-17T02:31:43+01:00"
+        }
+      },
+      "history": [
+        {
+          "at": "2026-12-17T01:43:59+01:00",
+          "description": "Corte comunicado por Inundación",
+          "event": "closed"
+        }
+      ],
+      "initial_closure": {
+        "alternative": "",
+        "cause_code": "environmentalObstruction",
+        "detail_code": "flooding",
+        "direction": "both",
+        "km_end": "6",
+        "km_start": "5",
+        "localities": [
+          "Carrión de los Céspedes",
+          "Huévar del Aljarafe"
+        ],
+        "province": "Sevilla",
+        "published_at": "2026-12-17T01:43:59+01:00",
+        "reason": "Inundación",
+        "record_ids": [
+          "31053760"
+        ],
+        "road": "A-8061",
+        "singularity": "",
+        "situation_ids": [
+          "26574667"
+        ],
+        "source_ids": [
+          "26574667:31053760"
+        ],
+        "source_updated_at": "2026-12-17T01:52:14+01:00"
+      },
+      "key": "src-fc12784b67d75eb3f0a9",
+      "latest_closure": {
+        "alternative": "",
+        "cause_code": "environmentalObstruction",
+        "detail_code": "flooding",
+        "direction": "both",
+        "km_end": "6",
+        "km_start": "5",
+        "localities": [
+          "Carrión de los Céspedes",
+          "Huévar del Aljarafe"
+        ],
+        "province": "Sevilla",
+        "published_at": "2026-12-17T01:43:59+01:00",
+        "reason": "Inundación",
+        "record_ids": [
+          "31053760"
+        ],
+        "road": "A-8061",
+        "singularity": "",
+        "situation_ids": [
+          "26574667"
+        ],
+        "source_ids": [
+          "26574667:31053760"
+        ],
+        "source_updated_at": "2026-12-17T01:52:14+01:00"
+      },
+      "started_at": "2026-12-17T01:43:59+01:00"
     }
   },
-  "updated_at": "2026-12-16T21:19:16+01:00",
+  "updated_at": "2026-12-17T02:31:43+01:00",
   "version": 1
 }
