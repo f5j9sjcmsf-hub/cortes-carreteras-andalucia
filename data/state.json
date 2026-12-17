@@ -9,7 +9,7 @@
       "km_end": "5",
       "km_start": "0",
       "last_changed_at": "2026-11-24T10:26:47+01:00",
-      "last_seen_at": "2026-12-17T08:47:01+01:00",
+      "last_seen_at": "2026-12-17T15:54:44+01:00",
       "localities": [
         "Antequera"
       ],
@@ -40,7 +40,7 @@
       "km_end": "18",
       "km_start": "8",
       "last_changed_at": "2026-12-09T08:59:06+01:00",
-      "last_seen_at": "2026-12-17T08:47:01+01:00",
+      "last_seen_at": "2026-12-17T15:54:44+01:00",
       "localities": [
         "La Puebla de los Infantes",
         "Lora del Río"
@@ -72,7 +72,7 @@
       "km_end": "351.5",
       "km_start": "347.6",
       "last_changed_at": "2026-12-10T00:20:19+01:00",
-      "last_seen_at": "2026-12-17T08:47:01+01:00",
+      "last_seen_at": "2026-12-17T15:54:44+01:00",
       "localities": [
         "Villa del Río"
       ],
@@ -101,7 +101,7 @@
       "km_end": "18",
       "km_start": "9",
       "last_changed_at": "2026-09-28T08:04:05+02:00",
-      "last_seen_at": "2026-12-17T08:47:01+01:00",
+      "last_seen_at": "2026-12-17T15:54:44+01:00",
       "localities": [
         "Arcos de la Frontera",
         "Espera"
@@ -131,7 +131,7 @@
       "km_end": "15.7",
       "km_start": "7.8",
       "last_changed_at": "2026-12-04T18:15:20+01:00",
-      "last_seen_at": "2026-12-17T08:47:01+01:00",
+      "last_seen_at": "2026-12-17T15:54:44+01:00",
       "localities": [
         "Cantillana",
         "Villanueva del Río y Minas"
@@ -163,7 +163,7 @@
       "km_end": "31",
       "km_start": "25",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-17T08:47:01+01:00",
+      "last_seen_at": "2026-12-17T15:54:44+01:00",
       "localities": [
         "Medina Sidonia"
       ],
@@ -192,7 +192,7 @@
       "km_end": "0.6",
       "km_start": "0",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-17T08:47:01+01:00",
+      "last_seen_at": "2026-12-17T15:54:44+01:00",
       "localities": [
         "Almedinilla"
       ],
@@ -221,7 +221,7 @@
       "km_end": "12.1",
       "km_start": "0",
       "last_changed_at": "2026-09-15T09:01:07+02:00",
-      "last_seen_at": "2026-12-17T08:47:01+01:00",
+      "last_seen_at": "2026-12-17T15:54:44+01:00",
       "localities": [
         "Écija"
       ],
@@ -252,7 +252,7 @@
       "km_end": "30",
       "km_start": "27",
       "last_changed_at": "2026-10-26T12:24:15+01:00",
-      "last_seen_at": "2026-12-17T08:47:01+01:00",
+      "last_seen_at": "2026-12-17T15:54:44+01:00",
       "localities": [
         "Arroyomolinos de León"
       ],
@@ -283,7 +283,7 @@
       "km_end": "2.16",
       "km_start": "0",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-17T08:47:01+01:00",
+      "last_seen_at": "2026-12-17T15:54:44+01:00",
       "localities": [
         "Sevilla"
       ],
@@ -312,7 +312,7 @@
       "km_end": "0.5",
       "km_start": "0",
       "last_changed_at": "2026-10-30T16:03:49+01:00",
-      "last_seen_at": "2026-12-17T08:47:01+01:00",
+      "last_seen_at": "2026-12-17T15:54:44+01:00",
       "localities": [
         "San Roque"
       ],
@@ -343,7 +343,7 @@
       "km_end": "12.3",
       "km_start": "12",
       "last_changed_at": "2026-12-03T14:27:03+01:00",
-      "last_seen_at": "2026-12-17T08:47:01+01:00",
+      "last_seen_at": "2026-12-17T15:54:44+01:00",
       "localities": [
         "La Granjuela"
       ],
@@ -374,7 +374,7 @@
       "km_end": "11",
       "km_start": "2",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-17T08:47:01+01:00",
+      "last_seen_at": "2026-12-17T15:54:44+01:00",
       "localities": [
         "Carmona"
       ],
@@ -403,7 +403,7 @@
       "km_end": "17",
       "km_start": "13",
       "last_changed_at": "2026-12-02T12:05:50+01:00",
-      "last_seen_at": "2026-12-17T08:47:01+01:00",
+      "last_seen_at": "2026-12-17T15:54:44+01:00",
       "localities": [
         "El Gastor",
         "Grazalema"
@@ -435,7 +435,7 @@
       "km_end": "396",
       "km_start": "394",
       "last_changed_at": "2026-12-10T00:20:19+01:00",
-      "last_seen_at": "2026-12-17T08:47:01+01:00",
+      "last_seen_at": "2026-12-17T15:54:44+01:00",
       "localities": [
         "Córdoba"
       ],
@@ -464,7 +464,7 @@
       "km_end": "18",
       "km_start": "9.2",
       "last_changed_at": "2026-09-28T08:04:05+02:00",
-      "last_seen_at": "2026-12-17T08:47:01+01:00",
+      "last_seen_at": "2026-12-17T15:54:44+01:00",
       "localities": [
         "Arcos de la Frontera",
         "Espera"
@@ -485,35 +485,6 @@
       ],
       "source_updated_at": "2026-09-28T07:48:12+02:00"
     },
-    "src-84213f0e6494ecf2e7eb": {
-      "alternative": "",
-      "cause_code": "vehicleObstruction",
-      "detail_code": "vehicleStuck",
-      "direction": "increasing",
-      "first_seen_at": "2026-12-17T08:47:01+01:00",
-      "km_end": "3",
-      "km_start": "3",
-      "last_changed_at": "2026-12-17T08:47:01+01:00",
-      "last_seen_at": "2026-12-17T08:47:01+01:00",
-      "localities": [
-        "Benacazón"
-      ],
-      "province": "Sevilla",
-      "published_at": "2026-12-17T07:36:38+01:00",
-      "reason": "Otro motivo: vehicle stuck",
-      "record_ids": [
-        "31055996"
-      ],
-      "road": "A-473",
-      "singularity": "exit",
-      "situation_ids": [
-        "26576700"
-      ],
-      "source_ids": [
-        "26576700:31055996"
-      ],
-      "source_updated_at": "2026-12-17T07:36:38+01:00"
-    },
     "src-8f743356980591a9d1ac": {
       "alternative": "",
       "cause_code": "roadMaintenance",
@@ -523,7 +494,7 @@
       "km_end": "33",
       "km_start": "30",
       "last_changed_at": "2026-11-25T14:31:44+01:00",
-      "last_seen_at": "2026-12-17T08:47:01+01:00",
+      "last_seen_at": "2026-12-17T15:54:44+01:00",
       "localities": [
         "Algodonales"
       ],
@@ -554,7 +525,7 @@
       "km_end": "384.5",
       "km_start": "383.2",
       "last_changed_at": "2026-12-15T04:44:54+01:00",
-      "last_seen_at": "2026-12-17T08:47:01+01:00",
+      "last_seen_at": "2026-12-17T15:54:44+01:00",
       "localities": [
         "Córdoba"
       ],
@@ -583,7 +554,7 @@
       "km_end": "64",
       "km_start": "61.8",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-17T08:47:01+01:00",
+      "last_seen_at": "2026-12-17T15:54:44+01:00",
       "localities": [
         "Villacarrillo"
       ],
@@ -612,7 +583,7 @@
       "km_end": "17",
       "km_start": "10",
       "last_changed_at": "2026-12-16T12:13:17+01:00",
-      "last_seen_at": "2026-12-17T08:47:01+01:00",
+      "last_seen_at": "2026-12-17T15:54:44+01:00",
       "localities": [
         "Grazalema",
         "Zahara"
@@ -644,7 +615,7 @@
       "km_end": "7.35",
       "km_start": "0",
       "last_changed_at": "2026-12-04T18:15:20+01:00",
-      "last_seen_at": "2026-12-17T08:47:01+01:00",
+      "last_seen_at": "2026-12-17T15:54:44+01:00",
       "localities": [
         "Güéjar Sierra",
         "Monachil"
@@ -674,7 +645,7 @@
       "km_end": "3",
       "km_start": "0",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-17T08:47:01+01:00",
+      "last_seen_at": "2026-12-17T15:54:44+01:00",
       "localities": [
         "Lucainena de las Torres",
         "Turrillas"
@@ -706,7 +677,7 @@
       "km_end": "16.1",
       "km_start": "14.7",
       "last_changed_at": "2026-10-28T15:23:48+01:00",
-      "last_seen_at": "2026-12-17T08:47:01+01:00",
+      "last_seen_at": "2026-12-17T15:54:44+01:00",
       "localities": [
         "Priego de Córdoba"
       ],
@@ -737,7 +708,7 @@
       "km_end": "3",
       "km_start": "0",
       "last_changed_at": "2026-12-17T08:47:01+01:00",
-      "last_seen_at": "2026-12-17T08:47:01+01:00",
+      "last_seen_at": "2026-12-17T15:54:44+01:00",
       "localities": [
         "El Puerto de Santa María"
       ],
@@ -766,7 +737,7 @@
       "km_end": "392.3",
       "km_start": "390",
       "last_changed_at": "2026-12-11T22:28:32+01:00",
-      "last_seen_at": "2026-12-17T08:47:01+01:00",
+      "last_seen_at": "2026-12-17T15:54:44+01:00",
       "localities": [
         "Pechina",
         "Viator"
@@ -796,7 +767,7 @@
       "km_end": "15.2",
       "km_start": "8.2",
       "last_changed_at": "2026-12-15T04:44:54+01:00",
-      "last_seen_at": "2026-12-17T08:47:01+01:00",
+      "last_seen_at": "2026-12-17T15:54:44+01:00",
       "localities": [
         "Jerez de la Frontera"
       ],
@@ -827,7 +798,7 @@
       "km_end": "9.8",
       "km_start": "8.3",
       "last_changed_at": "2026-11-19T14:55:25+01:00",
-      "last_seen_at": "2026-12-17T08:47:01+01:00",
+      "last_seen_at": "2026-12-17T15:54:44+01:00",
       "localities": [
         "Marchena"
       ],
@@ -849,64 +820,6 @@
       ],
       "source_updated_at": "2026-11-19T08:09:05+01:00"
     },
-    "src-d3bab0514f9fc88a0398": {
-      "alternative": "",
-      "cause_code": "accident",
-      "detail_code": "accident",
-      "direction": "increasing",
-      "first_seen_at": "2026-12-17T08:47:01+01:00",
-      "km_end": "259",
-      "km_start": "259",
-      "last_changed_at": "2026-12-17T08:47:01+01:00",
-      "last_seen_at": "2026-12-17T08:47:01+01:00",
-      "localities": [
-        "Santa Elena"
-      ],
-      "province": "Jaén",
-      "published_at": "2026-12-17T08:39:13+01:00",
-      "reason": "Accidente",
-      "record_ids": [
-        "31058485"
-      ],
-      "road": "A-4",
-      "singularity": "",
-      "situation_ids": [
-        "26578037"
-      ],
-      "source_ids": [
-        "26578037:31058485"
-      ],
-      "source_updated_at": "2026-12-17T08:39:13+01:00"
-    },
-    "src-d6ff1f4b52af149c9457": {
-      "alternative": "",
-      "cause_code": "poorEnvironment",
-      "detail_code": "snowfall",
-      "direction": "both",
-      "first_seen_at": "2026-12-17T08:47:01+01:00",
-      "km_end": "38",
-      "km_start": "32",
-      "last_changed_at": "2026-12-17T08:47:01+01:00",
-      "last_seen_at": "2026-12-17T08:47:01+01:00",
-      "localities": [
-        "Monachil"
-      ],
-      "province": "Granada",
-      "published_at": "2026-12-17T05:41:37+01:00",
-      "reason": "Nevada",
-      "record_ids": [
-        "31054457"
-      ],
-      "road": "A-395",
-      "singularity": "",
-      "situation_ids": [
-        "26575237"
-      ],
-      "source_ids": [
-        "26575237:31054457"
-      ],
-      "source_updated_at": "2026-12-17T05:41:37+01:00"
-    },
     "src-d9a73d92d351a89c13cc": {
       "alternative": "",
       "cause_code": "roadMaintenance",
@@ -916,7 +829,7 @@
       "km_end": "357.6",
       "km_start": "356.9",
       "last_changed_at": "2026-12-16T00:53:57+01:00",
-      "last_seen_at": "2026-12-17T08:47:01+01:00",
+      "last_seen_at": "2026-12-17T15:54:44+01:00",
       "localities": [
         "Rubite"
       ],
@@ -947,7 +860,7 @@
       "km_end": "3.38",
       "km_start": "3.28",
       "last_changed_at": "2026-12-01T00:33:33+01:00",
-      "last_seen_at": "2026-12-17T08:47:01+01:00",
+      "last_seen_at": "2026-12-17T15:54:44+01:00",
       "localities": [
         "Manzanilla"
       ],
@@ -978,7 +891,7 @@
       "km_end": "9.3",
       "km_start": "8",
       "last_changed_at": "2026-12-17T08:47:01+01:00",
-      "last_seen_at": "2026-12-17T08:47:01+01:00",
+      "last_seen_at": "2026-12-17T15:54:44+01:00",
       "localities": [
         "Antequera"
       ],
@@ -1007,7 +920,7 @@
       "km_end": "9.7",
       "km_start": "9.3",
       "last_changed_at": "2026-12-17T08:47:01+01:00",
-      "last_seen_at": "2026-12-17T08:47:01+01:00",
+      "last_seen_at": "2026-12-17T15:54:44+01:00",
       "localities": [
         "Antequera"
       ],
@@ -1038,7 +951,7 @@
       "km_end": "28.4",
       "km_start": "27.7",
       "last_changed_at": "2026-11-04T10:56:31+01:00",
-      "last_seen_at": "2026-12-17T08:47:01+01:00",
+      "last_seen_at": "2026-12-17T15:54:44+01:00",
       "localities": [
         "La Rambla"
       ],
@@ -1059,338 +972,12 @@
         "25245626:29634092"
       ],
       "source_updated_at": "2026-11-04T08:20:43+01:00"
-    },
-    "src-fc12784b67d75eb3f0a9": {
-      "alternative": "",
-      "cause_code": "environmentalObstruction",
-      "detail_code": "flooding",
-      "direction": "both",
-      "first_seen_at": "2026-12-17T02:31:43+01:00",
-      "km_end": "6",
-      "km_start": "3.8",
-      "last_changed_at": "2026-12-17T08:47:01+01:00",
-      "last_seen_at": "2026-12-17T08:47:01+01:00",
-      "localities": [
-        "Carrión de los Céspedes",
-        "Huévar del Aljarafe"
-      ],
-      "province": "Sevilla",
-      "published_at": "2026-12-17T01:43:59+01:00",
-      "reason": "Inundación",
-      "record_ids": [
-        "31053760"
-      ],
-      "road": "A-8061",
-      "singularity": "",
-      "situation_ids": [
-        "26574667"
-      ],
-      "source_ids": [
-        "26574667:31053760"
-      ],
-      "source_updated_at": "2026-12-17T03:38:42+01:00"
     }
   },
   "initialized": true,
   "initialized_at": "2026-08-27T00:52:31+02:00",
-  "revision": 4782,
+  "revision": 4783,
   "telegram_archive": [
-    {
-      "final_summary": "<b>🟢 CORTE FINALIZADO</b>\n\n📍 Cádiz\n<i>Setenil de las Bodegas / Torre Alháquime</i>\n\n<b>CA-9120</b>, Desprendimientos\n<i>0,000–8,600</i>\n<i>Creciente</i>\n\n<b>Historial de la incidencia</b>\n• 18/10/2026 · 17:31 h — Corte comunicado por Desprendimientos\n• 18/10/2026 · 21:32 h — Carretera reabierta\n\n<i>Duración total: 4 horas y 1 minuto</i>",
-      "finalized_at": "2026-10-18T21:32:45+02:00",
-      "history": [
-        {
-          "at": "2026-10-18T17:31:28+02:00",
-          "description": "Corte comunicado por Desprendimientos",
-          "event": "closed"
-        },
-        {
-          "at": "2026-10-18T21:32:45+02:00",
-          "description": "Carretera reabierta",
-          "event": "reopened"
-        }
-      ],
-      "initial_closure": {
-        "alternative": "",
-        "cause_code": "environmentalObstruction",
-        "detail_code": "rockfalls",
-        "direction": "increasing",
-        "km_end": "8.6",
-        "km_start": "0",
-        "localities": [
-          "Setenil de las Bodegas",
-          "Torre Alháquime"
-        ],
-        "province": "Cádiz",
-        "published_at": "2026-10-18T17:31:28+02:00",
-        "reason": "Desprendimientos",
-        "record_ids": [
-          "29167820"
-        ],
-        "road": "CA-9120",
-        "singularity": "",
-        "situation_ids": [
-          "24809539"
-        ],
-        "source_ids": [
-          "24809539:29167820"
-        ],
-        "source_updated_at": "2026-10-18T17:31:28+02:00"
-      },
-      "key": "src-3bda4d33acef4256717f",
-      "latest_closure": {
-        "alternative": "",
-        "cause_code": "environmentalObstruction",
-        "detail_code": "rockfalls",
-        "direction": "increasing",
-        "km_end": "8.6",
-        "km_start": "0",
-        "localities": [
-          "Setenil de las Bodegas",
-          "Torre Alháquime"
-        ],
-        "province": "Cádiz",
-        "published_at": "2026-10-18T17:31:28+02:00",
-        "reason": "Desprendimientos",
-        "record_ids": [
-          "29167820"
-        ],
-        "road": "CA-9120",
-        "singularity": "",
-        "situation_ids": [
-          "24809539"
-        ],
-        "source_ids": [
-          "24809539:29167820"
-        ],
-        "source_updated_at": "2026-10-18T17:31:28+02:00"
-      },
-      "started_at": "2026-10-18T17:31:28+02:00"
-    },
-    {
-      "final_summary": "<b>🟢 CORTE FINALIZADO</b>\n\n📍 Sevilla\n<i>Dos Hermanas / Sevilla</i>\n\n<b>A-8032</b>, Evento multitudinario\n<i>0,000–5,790</i>\n<i>Doble sentido</i>\n\n<b>Historial de la incidencia</b>\n• 18/10/2026 · 07:49 h — Corte comunicado por Evento multitudinario\n• 18/10/2026 · 07:50 h — Información del corte actualizada\n• 18/10/2026 · 23:54 h — Carretera reabierta\n\n<i>Duración total: 16 horas y 4 minutos</i>",
-      "finalized_at": "2026-10-18T23:54:06+02:00",
-      "history": [
-        {
-          "at": "2026-10-18T07:49:31+02:00",
-          "description": "Corte comunicado por Evento multitudinario",
-          "event": "closed"
-        },
-        {
-          "at": "2026-10-18T07:50:04+02:00",
-          "description": "Información del corte actualizada",
-          "event": "updated"
-        },
-        {
-          "at": "2026-10-18T23:54:06+02:00",
-          "description": "Carretera reabierta",
-          "event": "reopened"
-        }
-      ],
-      "initial_closure": {
-        "alternative": "",
-        "cause_code": "publicEvent",
-        "detail_code": "majorEvent",
-        "direction": "both",
-        "km_end": "5.79",
-        "km_start": "0",
-        "localities": [
-          "Dos Hermanas",
-          "Sevilla"
-        ],
-        "province": "Sevilla",
-        "published_at": "2026-10-18T07:49:31+02:00",
-        "reason": "Evento multitudinario",
-        "record_ids": [
-          "28849442",
-          "28849443",
-          "29157049"
-        ],
-        "road": "A-8032",
-        "singularity": "",
-        "situation_ids": [
-          "24508968"
-        ],
-        "source_ids": [
-          "24508968:28849442",
-          "24508968:28849443",
-          "24508968:29157049"
-        ],
-        "source_updated_at": "2026-10-18T07:50:04+02:00"
-      },
-      "key": "src-17ea8e5cad2f15bf596b",
-      "latest_closure": {
-        "alternative": "",
-        "cause_code": "publicEvent",
-        "detail_code": "majorEvent",
-        "direction": "both",
-        "km_end": "5.79",
-        "km_start": "0",
-        "localities": [
-          "Dos Hermanas",
-          "Sevilla"
-        ],
-        "province": "Sevilla",
-        "published_at": "2026-10-18T07:49:59+02:00",
-        "reason": "Evento multitudinario",
-        "record_ids": [
-          "28849442",
-          "28849443"
-        ],
-        "road": "A-8032",
-        "singularity": "",
-        "situation_ids": [
-          "24508968"
-        ],
-        "source_ids": [
-          "24508968:28849442",
-          "24508968:28849443"
-        ],
-        "source_updated_at": "2026-10-18T07:50:04+02:00"
-      },
-      "started_at": "2026-10-18T07:49:31+02:00"
-    },
-    {
-      "final_summary": "<b>🟢 CORTE FINALIZADO</b>\n\n📍 Jaén\n<i>Úbeda</i>\n\n<b>JV-3130</b>, Obras\n<i>5,330–10,390</i>\n<i>Creciente</i>\n\n<b>Historial de la incidencia</b>\n• 14/10/2026 · 11:36 h — Corte comunicado por Obras\n• 19/10/2026 · 11:58 h — Carretera reabierta\n\n<i>Duración total: 5 días y 21 minutos</i>",
-      "finalized_at": "2026-10-19T11:58:20+02:00",
-      "history": [
-        {
-          "at": "2026-10-14T11:36:30+02:00",
-          "description": "Corte comunicado por Obras",
-          "event": "closed"
-        },
-        {
-          "at": "2026-10-19T11:58:20+02:00",
-          "description": "Carretera reabierta",
-          "event": "reopened"
-        }
-      ],
-      "initial_closure": {
-        "alternative": "",
-        "cause_code": "roadMaintenance",
-        "detail_code": "roadworks",
-        "direction": "increasing",
-        "km_end": "10.39",
-        "km_start": "5.33",
-        "localities": [
-          "Úbeda"
-        ],
-        "province": "Jaén",
-        "published_at": "2026-10-14T11:36:30+02:00",
-        "reason": "Obras",
-        "record_ids": [
-          "29021411"
-        ],
-        "road": "JV-3130",
-        "situation_ids": [
-          "24673241"
-        ],
-        "source_ids": [
-          "24673241:29021411"
-        ],
-        "source_updated_at": "2026-10-14T11:36:30+02:00"
-      },
-      "key": "src-a8f3bc16db559e5a8971",
-      "latest_closure": {
-        "alternative": "",
-        "cause_code": "roadMaintenance",
-        "detail_code": "roadworks",
-        "direction": "increasing",
-        "km_end": "10.39",
-        "km_start": "5.33",
-        "localities": [
-          "Úbeda"
-        ],
-        "province": "Jaén",
-        "published_at": "2026-10-14T11:36:30+02:00",
-        "reason": "Obras",
-        "record_ids": [
-          "29021411"
-        ],
-        "road": "JV-3130",
-        "singularity": "",
-        "situation_ids": [
-          "24673241"
-        ],
-        "source_ids": [
-          "24673241:29021411"
-        ],
-        "source_updated_at": "2026-10-14T11:36:30+02:00"
-      },
-      "started_at": "2026-10-14T11:36:30+02:00"
-    },
-    {
-      "final_summary": "<b>🟢 CORTE FINALIZADO</b>\n\n📍 Cádiz\n<i>Cuevas del Becerro / Setenil de las Bodegas</i>\n\n<b>A-7276</b>, Obras\n<i>0,000–7,300</i>\n<i>Creciente</i>\n\n<b>Historial de la incidencia</b>\n• 19/10/2026 · 08:08 h — Corte comunicado por Obras\n• 19/10/2026 · 18:54 h — Carretera reabierta\n\n<i>Duración total: 10 horas y 45 minutos</i>",
-      "finalized_at": "2026-10-19T18:54:40+02:00",
-      "history": [
-        {
-          "at": "2026-10-19T08:08:53+02:00",
-          "description": "Corte comunicado por Obras",
-          "event": "closed"
-        },
-        {
-          "at": "2026-10-19T18:54:40+02:00",
-          "description": "Carretera reabierta",
-          "event": "reopened"
-        }
-      ],
-      "initial_closure": {
-        "alternative": "",
-        "cause_code": "roadMaintenance",
-        "detail_code": "roadworks",
-        "direction": "increasing",
-        "km_end": "7.3",
-        "km_start": "0",
-        "localities": [
-          "Cuevas del Becerro",
-          "Setenil de las Bodegas"
-        ],
-        "province": "Cádiz",
-        "published_at": "2026-10-19T08:08:53+02:00",
-        "reason": "Obras",
-        "record_ids": [
-          "29070169"
-        ],
-        "road": "A-7276",
-        "singularity": "",
-        "situation_ids": [
-          "24718004"
-        ],
-        "source_ids": [
-          "24718004:29070169"
-        ],
-        "source_updated_at": "2026-10-19T08:08:53+02:00"
-      },
-      "key": "src-2cc654f1d9cf20efad73",
-      "latest_closure": {
-        "alternative": "",
-        "cause_code": "roadMaintenance",
-        "detail_code": "roadworks",
-        "direction": "increasing",
-        "km_end": "7.3",
-        "km_start": "0",
-        "localities": [
-          "Cuevas del Becerro",
-          "Setenil de las Bodegas"
-        ],
-        "province": "Cádiz",
-        "published_at": "2026-10-19T08:08:53+02:00",
-        "reason": "Obras",
-        "record_ids": [
-          "29070169"
-        ],
-        "road": "A-7276",
-        "singularity": "",
-        "situation_ids": [
-          "24718004"
-        ],
-        "source_ids": [
-          "24718004:29070169"
-        ],
-        "source_updated_at": "2026-10-19T08:08:53+02:00"
-      },
-      "started_at": "2026-10-19T08:08:53+02:00"
-    },
     {
       "final_summary": "<b>🟢 CORTE FINALIZADO</b>\n\n📍 Málaga\n<i>Cuevas del Becerro / Setenil de las Bodegas</i>\n\n<b>A-7276</b>, Obras\n<i>0,000–7,300</i>\n<i>Decreciente</i>\n\n<b>Historial de la incidencia</b>\n• 19/10/2026 · 08:09 h — Corte comunicado por Obras\n• 19/10/2026 · 18:54 h — Carretera reabierta\n\n<i>Duración total: 10 horas y 45 minutos</i>",
       "finalized_at": "2026-10-19T18:54:40+02:00",
@@ -15582,6 +15169,293 @@
         "source_updated_at": "2026-12-16T21:01:07+01:00"
       },
       "started_at": "2026-12-16T21:00:58+01:00"
+    },
+    {
+      "final_summary": "<b>🟢 CORTE FINALIZADO</b>\n\n📍 Sevilla\n<i>Benacazón</i>\n\n<b>A-473</b>, Otro motivo: vehicle stuck\n<i>3,000</i>\n<b>Singularidad: Salida</b>\n<i>Creciente</i>\n\n<b>Historial de la incidencia</b>\n• 17/12/2026 · 07:36 h — Cierre de salida comunicado por Otro motivo: vehicle stuck\n• 17/12/2026 · 15:54 h — Salida reabierta\n\n<i>Duración total: 8 horas y 18 minutos</i>",
+      "finalized_at": "2026-12-17T15:54:44+01:00",
+      "history": [
+        {
+          "at": "2026-12-17T07:36:38+01:00",
+          "description": "Cierre de salida comunicado por Otro motivo: vehicle stuck",
+          "event": "closed"
+        },
+        {
+          "at": "2026-12-17T15:54:44+01:00",
+          "description": "Salida reabierta",
+          "event": "reopened"
+        }
+      ],
+      "initial_closure": {
+        "alternative": "",
+        "cause_code": "vehicleObstruction",
+        "detail_code": "vehicleStuck",
+        "direction": "increasing",
+        "km_end": "3",
+        "km_start": "3",
+        "localities": [
+          "Benacazón"
+        ],
+        "province": "Sevilla",
+        "published_at": "2026-12-17T07:36:38+01:00",
+        "reason": "Otro motivo: vehicle stuck",
+        "record_ids": [
+          "31055996"
+        ],
+        "road": "A-473",
+        "singularity": "exit",
+        "situation_ids": [
+          "26576700"
+        ],
+        "source_ids": [
+          "26576700:31055996"
+        ],
+        "source_updated_at": "2026-12-17T07:36:38+01:00"
+      },
+      "key": "src-84213f0e6494ecf2e7eb",
+      "latest_closure": {
+        "alternative": "",
+        "cause_code": "vehicleObstruction",
+        "detail_code": "vehicleStuck",
+        "direction": "increasing",
+        "km_end": "3",
+        "km_start": "3",
+        "localities": [
+          "Benacazón"
+        ],
+        "province": "Sevilla",
+        "published_at": "2026-12-17T07:36:38+01:00",
+        "reason": "Otro motivo: vehicle stuck",
+        "record_ids": [
+          "31055996"
+        ],
+        "road": "A-473",
+        "singularity": "exit",
+        "situation_ids": [
+          "26576700"
+        ],
+        "source_ids": [
+          "26576700:31055996"
+        ],
+        "source_updated_at": "2026-12-17T07:36:38+01:00"
+      },
+      "started_at": "2026-12-17T07:36:38+01:00"
+    },
+    {
+      "final_summary": "<b>🟢 CORTE FINALIZADO</b>\n\n📍 Jaén\n<i>Santa Elena</i>\n\n<b>A-4</b>, Accidente\n<i>259,000</i>\n<i>Creciente</i>\n\n<b>Historial de la incidencia</b>\n• 17/12/2026 · 08:39 h — Corte comunicado por Accidente\n• 17/12/2026 · 15:54 h — Carretera reabierta\n\n<i>Duración total: 7 horas y 15 minutos</i>",
+      "finalized_at": "2026-12-17T15:54:44+01:00",
+      "history": [
+        {
+          "at": "2026-12-17T08:39:13+01:00",
+          "description": "Corte comunicado por Accidente",
+          "event": "closed"
+        },
+        {
+          "at": "2026-12-17T15:54:44+01:00",
+          "description": "Carretera reabierta",
+          "event": "reopened"
+        }
+      ],
+      "initial_closure": {
+        "alternative": "",
+        "cause_code": "accident",
+        "detail_code": "accident",
+        "direction": "increasing",
+        "km_end": "259",
+        "km_start": "259",
+        "localities": [
+          "Santa Elena"
+        ],
+        "province": "Jaén",
+        "published_at": "2026-12-17T08:39:13+01:00",
+        "reason": "Accidente",
+        "record_ids": [
+          "31058485"
+        ],
+        "road": "A-4",
+        "singularity": "",
+        "situation_ids": [
+          "26578037"
+        ],
+        "source_ids": [
+          "26578037:31058485"
+        ],
+        "source_updated_at": "2026-12-17T08:39:13+01:00"
+      },
+      "key": "src-d3bab0514f9fc88a0398",
+      "latest_closure": {
+        "alternative": "",
+        "cause_code": "accident",
+        "detail_code": "accident",
+        "direction": "increasing",
+        "km_end": "259",
+        "km_start": "259",
+        "localities": [
+          "Santa Elena"
+        ],
+        "province": "Jaén",
+        "published_at": "2026-12-17T08:39:13+01:00",
+        "reason": "Accidente",
+        "record_ids": [
+          "31058485"
+        ],
+        "road": "A-4",
+        "singularity": "",
+        "situation_ids": [
+          "26578037"
+        ],
+        "source_ids": [
+          "26578037:31058485"
+        ],
+        "source_updated_at": "2026-12-17T08:39:13+01:00"
+      },
+      "started_at": "2026-12-17T08:39:13+01:00"
+    },
+    {
+      "final_summary": "<b>🟢 CORTE FINALIZADO</b>\n\n📍 Granada\n<i>Monachil</i>\n\n<b>A-395</b>, Nevada\n<i>32,000–38,000</i>\n<i>Doble sentido</i>\n\n<b>Historial de la incidencia</b>\n• 17/12/2026 · 05:41 h — Corte comunicado por Nevada\n• 17/12/2026 · 15:54 h — Carretera reabierta\n\n<i>Duración total: 10 horas y 13 minutos</i>",
+      "finalized_at": "2026-12-17T15:54:44+01:00",
+      "history": [
+        {
+          "at": "2026-12-17T05:41:37+01:00",
+          "description": "Corte comunicado por Nevada",
+          "event": "closed"
+        },
+        {
+          "at": "2026-12-17T15:54:44+01:00",
+          "description": "Carretera reabierta",
+          "event": "reopened"
+        }
+      ],
+      "initial_closure": {
+        "alternative": "",
+        "cause_code": "poorEnvironment",
+        "detail_code": "snowfall",
+        "direction": "both",
+        "km_end": "38",
+        "km_start": "32",
+        "localities": [
+          "Monachil"
+        ],
+        "province": "Granada",
+        "published_at": "2026-12-17T05:41:37+01:00",
+        "reason": "Nevada",
+        "record_ids": [
+          "31054457"
+        ],
+        "road": "A-395",
+        "singularity": "",
+        "situation_ids": [
+          "26575237"
+        ],
+        "source_ids": [
+          "26575237:31054457"
+        ],
+        "source_updated_at": "2026-12-17T05:41:37+01:00"
+      },
+      "key": "src-d6ff1f4b52af149c9457",
+      "latest_closure": {
+        "alternative": "",
+        "cause_code": "poorEnvironment",
+        "detail_code": "snowfall",
+        "direction": "both",
+        "km_end": "38",
+        "km_start": "32",
+        "localities": [
+          "Monachil"
+        ],
+        "province": "Granada",
+        "published_at": "2026-12-17T05:41:37+01:00",
+        "reason": "Nevada",
+        "record_ids": [
+          "31054457"
+        ],
+        "road": "A-395",
+        "singularity": "",
+        "situation_ids": [
+          "26575237"
+        ],
+        "source_ids": [
+          "26575237:31054457"
+        ],
+        "source_updated_at": "2026-12-17T05:41:37+01:00"
+      },
+      "started_at": "2026-12-17T05:41:37+01:00"
+    },
+    {
+      "final_summary": "<b>🟢 CORTE FINALIZADO</b>\n\n📍 Sevilla\n<i>Carrión de los Céspedes / Huévar del Aljarafe</i>\n\n<b>A-8061</b>, Inundación\n<i>3,800–6,000</i>\n<i>Doble sentido</i>\n\n<b>Historial de la incidencia</b>\n• 17/12/2026 · 01:43 h — Corte comunicado por Inundación\n• 17/12/2026 · 03:38 h — PK inicial: 5 → 3.8\n• 17/12/2026 · 15:54 h — Carretera reabierta\n\n<i>Duración total: 14 horas y 10 minutos</i>",
+      "finalized_at": "2026-12-17T15:54:44+01:00",
+      "history": [
+        {
+          "at": "2026-12-17T01:43:59+01:00",
+          "description": "Corte comunicado por Inundación",
+          "event": "closed"
+        },
+        {
+          "at": "2026-12-17T03:38:42+01:00",
+          "description": "PK inicial: 5 → 3.8",
+          "event": "updated"
+        },
+        {
+          "at": "2026-12-17T15:54:44+01:00",
+          "description": "Carretera reabierta",
+          "event": "reopened"
+        }
+      ],
+      "initial_closure": {
+        "alternative": "",
+        "cause_code": "environmentalObstruction",
+        "detail_code": "flooding",
+        "direction": "both",
+        "km_end": "6",
+        "km_start": "5",
+        "localities": [
+          "Carrión de los Céspedes",
+          "Huévar del Aljarafe"
+        ],
+        "province": "Sevilla",
+        "published_at": "2026-12-17T01:43:59+01:00",
+        "reason": "Inundación",
+        "record_ids": [
+          "31053760"
+        ],
+        "road": "A-8061",
+        "singularity": "",
+        "situation_ids": [
+          "26574667"
+        ],
+        "source_ids": [
+          "26574667:31053760"
+        ],
+        "source_updated_at": "2026-12-17T01:52:14+01:00"
+      },
+      "key": "src-fc12784b67d75eb3f0a9",
+      "latest_closure": {
+        "alternative": "",
+        "cause_code": "environmentalObstruction",
+        "detail_code": "flooding",
+        "direction": "both",
+        "km_end": "6",
+        "km_start": "3.8",
+        "localities": [
+          "Carrión de los Céspedes",
+          "Huévar del Aljarafe"
+        ],
+        "province": "Sevilla",
+        "published_at": "2026-12-17T01:43:59+01:00",
+        "reason": "Inundación",
+        "record_ids": [
+          "31053760"
+        ],
+        "road": "A-8061",
+        "singularity": "",
+        "situation_ids": [
+          "26574667"
+        ],
+        "source_ids": [
+          "26574667:31053760"
+        ],
+        "source_updated_at": "2026-12-17T03:38:42+01:00"
+      },
+      "started_at": "2026-12-17T01:43:59+01:00"
     }
   ],
   "telegram_cleanup": [
@@ -15850,6 +15724,62 @@
       "delete_after": "2026-12-19T07:47:01+01:00",
       "destination": "forum",
       "message_id": 14052
+    },
+    {
+      "chat_id": "@carreterascortadas_andalucia",
+      "created_at": "2026-12-17T15:54:44+01:00",
+      "delete_after": "2026-12-19T14:54:44+01:00",
+      "destination": "channel",
+      "message_id": 1191
+    },
+    {
+      "chat_id": "-1001337700771",
+      "created_at": "2026-12-17T15:54:44+01:00",
+      "delete_after": "2026-12-19T14:54:44+01:00",
+      "destination": "forum",
+      "message_id": 14053
+    },
+    {
+      "chat_id": "@carreterascortadas_andalucia",
+      "created_at": "2026-12-17T15:54:44+01:00",
+      "delete_after": "2026-12-19T14:54:44+01:00",
+      "destination": "channel",
+      "message_id": 1192
+    },
+    {
+      "chat_id": "-1001337700771",
+      "created_at": "2026-12-17T15:54:44+01:00",
+      "delete_after": "2026-12-19T14:54:44+01:00",
+      "destination": "forum",
+      "message_id": 14054
+    },
+    {
+      "chat_id": "@carreterascortadas_andalucia",
+      "created_at": "2026-12-17T15:54:44+01:00",
+      "delete_after": "2026-12-19T14:54:44+01:00",
+      "destination": "channel",
+      "message_id": 1193
+    },
+    {
+      "chat_id": "-1001337700771",
+      "created_at": "2026-12-17T15:54:44+01:00",
+      "delete_after": "2026-12-19T14:54:44+01:00",
+      "destination": "forum",
+      "message_id": 14055
+    },
+    {
+      "chat_id": "@carreterascortadas_andalucia",
+      "created_at": "2026-12-17T15:54:44+01:00",
+      "delete_after": "2026-12-19T14:54:44+01:00",
+      "destination": "channel",
+      "message_id": 1194
+    },
+    {
+      "chat_id": "-1001337700771",
+      "created_at": "2026-12-17T15:54:44+01:00",
+      "delete_after": "2026-12-19T14:54:44+01:00",
+      "destination": "forum",
+      "message_id": 14056
     }
   ],
   "telegram_incidents": {
@@ -16614,85 +16544,6 @@
       },
       "started_at": "2026-12-09T10:48:20+01:00"
     },
-    "src-84213f0e6494ecf2e7eb": {
-      "destinations": {
-        "channel": {
-          "chat_id": "@carreterascortadas_andalucia",
-          "content_hash": "8cf3ace963a8400dc08147de94c31b38ab3a12cfc5eaa44e8ccced0586de6f65",
-          "message_thread_id": null,
-          "primary_id": 1188,
-          "primary_sent_at": "2026-12-17T08:47:01+01:00"
-        },
-        "forum": {
-          "chat_id": "-1001337700771",
-          "content_hash": "8cf3ace963a8400dc08147de94c31b38ab3a12cfc5eaa44e8ccced0586de6f65",
-          "message_thread_id": 1359,
-          "primary_id": 14050,
-          "primary_sent_at": "2026-12-17T08:47:01+01:00"
-        }
-      },
-      "history": [
-        {
-          "at": "2026-12-17T07:36:38+01:00",
-          "description": "Cierre de salida comunicado por Otro motivo: vehicle stuck",
-          "event": "closed"
-        }
-      ],
-      "initial_closure": {
-        "alternative": "",
-        "cause_code": "vehicleObstruction",
-        "detail_code": "vehicleStuck",
-        "direction": "increasing",
-        "km_end": "3",
-        "km_start": "3",
-        "localities": [
-          "Benacazón"
-        ],
-        "province": "Sevilla",
-        "published_at": "2026-12-17T07:36:38+01:00",
-        "reason": "Otro motivo: vehicle stuck",
-        "record_ids": [
-          "31055996"
-        ],
-        "road": "A-473",
-        "singularity": "exit",
-        "situation_ids": [
-          "26576700"
-        ],
-        "source_ids": [
-          "26576700:31055996"
-        ],
-        "source_updated_at": "2026-12-17T07:36:38+01:00"
-      },
-      "key": "src-84213f0e6494ecf2e7eb",
-      "latest_closure": {
-        "alternative": "",
-        "cause_code": "vehicleObstruction",
-        "detail_code": "vehicleStuck",
-        "direction": "increasing",
-        "km_end": "3",
-        "km_start": "3",
-        "localities": [
-          "Benacazón"
-        ],
-        "province": "Sevilla",
-        "published_at": "2026-12-17T07:36:38+01:00",
-        "reason": "Otro motivo: vehicle stuck",
-        "record_ids": [
-          "31055996"
-        ],
-        "road": "A-473",
-        "singularity": "exit",
-        "situation_ids": [
-          "26576700"
-        ],
-        "source_ids": [
-          "26576700:31055996"
-        ],
-        "source_updated_at": "2026-12-17T07:36:38+01:00"
-      },
-      "started_at": "2026-12-17T07:36:38+01:00"
-    },
     "src-8f743356980591a9d1ac": {
       "alerts": [],
       "destinations": {
@@ -17293,6 +17144,7 @@
       "started_at": "2026-10-28T12:13:23+01:00"
     },
     "src-b18f96e7b4d5dbd75a34": {
+      "alerts": [],
       "destinations": {
         "channel": {
           "chat_id": "@carreterascortadas_andalucia",
@@ -17647,164 +17499,6 @@
       },
       "started_at": "2026-11-19T08:09:01+01:00"
     },
-    "src-d3bab0514f9fc88a0398": {
-      "destinations": {
-        "channel": {
-          "chat_id": "@carreterascortadas_andalucia",
-          "content_hash": "793a34f3329de79d09945a418a9f0a51ad883159bf01554fcc104e32e0305c1f",
-          "message_thread_id": null,
-          "primary_id": 1185,
-          "primary_sent_at": "2026-12-17T08:47:01+01:00"
-        },
-        "forum": {
-          "chat_id": "-1001337700771",
-          "content_hash": "793a34f3329de79d09945a418a9f0a51ad883159bf01554fcc104e32e0305c1f",
-          "message_thread_id": 2397,
-          "primary_id": 14047,
-          "primary_sent_at": "2026-12-17T08:47:01+01:00"
-        }
-      },
-      "history": [
-        {
-          "at": "2026-12-17T08:39:13+01:00",
-          "description": "Corte comunicado por Accidente",
-          "event": "closed"
-        }
-      ],
-      "initial_closure": {
-        "alternative": "",
-        "cause_code": "accident",
-        "detail_code": "accident",
-        "direction": "increasing",
-        "km_end": "259",
-        "km_start": "259",
-        "localities": [
-          "Santa Elena"
-        ],
-        "province": "Jaén",
-        "published_at": "2026-12-17T08:39:13+01:00",
-        "reason": "Accidente",
-        "record_ids": [
-          "31058485"
-        ],
-        "road": "A-4",
-        "singularity": "",
-        "situation_ids": [
-          "26578037"
-        ],
-        "source_ids": [
-          "26578037:31058485"
-        ],
-        "source_updated_at": "2026-12-17T08:39:13+01:00"
-      },
-      "key": "src-d3bab0514f9fc88a0398",
-      "latest_closure": {
-        "alternative": "",
-        "cause_code": "accident",
-        "detail_code": "accident",
-        "direction": "increasing",
-        "km_end": "259",
-        "km_start": "259",
-        "localities": [
-          "Santa Elena"
-        ],
-        "province": "Jaén",
-        "published_at": "2026-12-17T08:39:13+01:00",
-        "reason": "Accidente",
-        "record_ids": [
-          "31058485"
-        ],
-        "road": "A-4",
-        "singularity": "",
-        "situation_ids": [
-          "26578037"
-        ],
-        "source_ids": [
-          "26578037:31058485"
-        ],
-        "source_updated_at": "2026-12-17T08:39:13+01:00"
-      },
-      "started_at": "2026-12-17T08:39:13+01:00"
-    },
-    "src-d6ff1f4b52af149c9457": {
-      "destinations": {
-        "channel": {
-          "chat_id": "@carreterascortadas_andalucia",
-          "content_hash": "e24e2e983faa0cebb173c2bc0041cfe4129e739d2917b0bfd87e2b0a3eea13aa",
-          "message_thread_id": null,
-          "primary_id": 1184,
-          "primary_sent_at": "2026-12-17T08:47:01+01:00"
-        },
-        "forum": {
-          "chat_id": "-1001337700771",
-          "content_hash": "e24e2e983faa0cebb173c2bc0041cfe4129e739d2917b0bfd87e2b0a3eea13aa",
-          "message_thread_id": 1450,
-          "primary_id": 14046,
-          "primary_sent_at": "2026-12-17T08:47:01+01:00"
-        }
-      },
-      "history": [
-        {
-          "at": "2026-12-17T05:41:37+01:00",
-          "description": "Corte comunicado por Nevada",
-          "event": "closed"
-        }
-      ],
-      "initial_closure": {
-        "alternative": "",
-        "cause_code": "poorEnvironment",
-        "detail_code": "snowfall",
-        "direction": "both",
-        "km_end": "38",
-        "km_start": "32",
-        "localities": [
-          "Monachil"
-        ],
-        "province": "Granada",
-        "published_at": "2026-12-17T05:41:37+01:00",
-        "reason": "Nevada",
-        "record_ids": [
-          "31054457"
-        ],
-        "road": "A-395",
-        "singularity": "",
-        "situation_ids": [
-          "26575237"
-        ],
-        "source_ids": [
-          "26575237:31054457"
-        ],
-        "source_updated_at": "2026-12-17T05:41:37+01:00"
-      },
-      "key": "src-d6ff1f4b52af149c9457",
-      "latest_closure": {
-        "alternative": "",
-        "cause_code": "poorEnvironment",
-        "detail_code": "snowfall",
-        "direction": "both",
-        "km_end": "38",
-        "km_start": "32",
-        "localities": [
-          "Monachil"
-        ],
-        "province": "Granada",
-        "published_at": "2026-12-17T05:41:37+01:00",
-        "reason": "Nevada",
-        "record_ids": [
-          "31054457"
-        ],
-        "road": "A-395",
-        "singularity": "",
-        "situation_ids": [
-          "26575237"
-        ],
-        "source_ids": [
-          "26575237:31054457"
-        ],
-        "source_updated_at": "2026-12-17T05:41:37+01:00"
-      },
-      "started_at": "2026-12-17T05:41:37+01:00"
-    },
     "src-d9a73d92d351a89c13cc": {
       "alerts": [],
       "destinations": {
@@ -17978,6 +17672,7 @@
       "started_at": "2026-10-16T10:04:16+02:00"
     },
     "src-e47d4a9210e7fc5fa634": {
+      "alerts": [],
       "destinations": {
         "channel": {
           "chat_id": "@carreterascortadas_andalucia",
@@ -18057,6 +17752,7 @@
       "started_at": "2026-12-17T08:03:56+01:00"
     },
     "src-f0ea42c9490fbd7f658d": {
+      "alerts": [],
       "destinations": {
         "channel": {
           "chat_id": "@carreterascortadas_andalucia",
@@ -18222,106 +17918,8 @@
         "source_updated_at": "2026-11-04T08:20:43+01:00"
       },
       "started_at": "2026-11-04T08:20:34+01:00"
-    },
-    "src-fc12784b67d75eb3f0a9": {
-      "alerts": [
-        {
-          "created_at": "2026-12-17T08:47:01+01:00",
-          "delete_after": "2026-12-19T07:47:01+01:00",
-          "id": "63102a8889d2b4d9cfe54142",
-          "message": "<b>🟠 CORTE ACTUALIZADO</b>\n\n📍 Sevilla\n<i>Carrión de los Céspedes / Huévar del Aljarafe</i>\n\n<b>A-8061</b>, Inundación\n<i>3,800–6,000</i>\n<i>Doble sentido</i>\n\n<i>Actualizado: 17/12/2026 · 03:38 h</i>",
-          "sent": {
-            "channel": 1189,
-            "forum": 14051
-          }
-        }
-      ],
-      "destinations": {
-        "channel": {
-          "chat_id": "@carreterascortadas_andalucia",
-          "content_hash": "76e1a29ae0b34f7285d13fed0986f6d5f7c9d7e9e1a07e23e405750c84709d88",
-          "message_thread_id": null,
-          "primary_id": 1182,
-          "primary_sent_at": "2026-12-17T02:31:43+01:00"
-        },
-        "forum": {
-          "chat_id": "-1001337700771",
-          "content_hash": "76e1a29ae0b34f7285d13fed0986f6d5f7c9d7e9e1a07e23e405750c84709d88",
-          "message_thread_id": 1359,
-          "primary_id": 14044,
-          "primary_sent_at": "2026-12-17T02:31:43+01:00"
-        }
-      },
-      "history": [
-        {
-          "at": "2026-12-17T01:43:59+01:00",
-          "description": "Corte comunicado por Inundación",
-          "event": "closed"
-        },
-        {
-          "at": "2026-12-17T03:38:42+01:00",
-          "description": "PK inicial: 5 → 3.8",
-          "event": "updated"
-        }
-      ],
-      "initial_closure": {
-        "alternative": "",
-        "cause_code": "environmentalObstruction",
-        "detail_code": "flooding",
-        "direction": "both",
-        "km_end": "6",
-        "km_start": "5",
-        "localities": [
-          "Carrión de los Céspedes",
-          "Huévar del Aljarafe"
-        ],
-        "province": "Sevilla",
-        "published_at": "2026-12-17T01:43:59+01:00",
-        "reason": "Inundación",
-        "record_ids": [
-          "31053760"
-        ],
-        "road": "A-8061",
-        "singularity": "",
-        "situation_ids": [
-          "26574667"
-        ],
-        "source_ids": [
-          "26574667:31053760"
-        ],
-        "source_updated_at": "2026-12-17T01:52:14+01:00"
-      },
-      "key": "src-fc12784b67d75eb3f0a9",
-      "latest_closure": {
-        "alternative": "",
-        "cause_code": "environmentalObstruction",
-        "detail_code": "flooding",
-        "direction": "both",
-        "km_end": "6",
-        "km_start": "3.8",
-        "localities": [
-          "Carrión de los Céspedes",
-          "Huévar del Aljarafe"
-        ],
-        "province": "Sevilla",
-        "published_at": "2026-12-17T01:43:59+01:00",
-        "reason": "Inundación",
-        "record_ids": [
-          "31053760"
-        ],
-        "road": "A-8061",
-        "singularity": "",
-        "situation_ids": [
-          "26574667"
-        ],
-        "source_ids": [
-          "26574667:31053760"
-        ],
-        "source_updated_at": "2026-12-17T03:38:42+01:00"
-      },
-      "started_at": "2026-12-17T01:43:59+01:00"
     }
   },
-  "updated_at": "2026-12-17T08:47:01+01:00",
+  "updated_at": "2026-12-17T15:54:44+01:00",
   "version": 1
 }
