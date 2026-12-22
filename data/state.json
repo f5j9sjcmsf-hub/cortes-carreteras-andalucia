@@ -9,7 +9,7 @@
       "km_end": "5",
       "km_start": "0",
       "last_changed_at": "2026-11-24T10:26:47+01:00",
-      "last_seen_at": "2026-12-22T02:48:16+01:00",
+      "last_seen_at": "2026-12-22T09:32:50+01:00",
       "localities": [
         "Antequera"
       ],
@@ -40,7 +40,7 @@
       "km_end": "38.7",
       "km_start": "32",
       "last_changed_at": "2026-12-22T02:48:16+01:00",
-      "last_seen_at": "2026-12-22T02:48:16+01:00",
+      "last_seen_at": "2026-12-22T09:32:50+01:00",
       "localities": [
         "Monachil"
       ],
@@ -69,7 +69,7 @@
       "km_end": "18",
       "km_start": "8",
       "last_changed_at": "2026-12-09T08:59:06+01:00",
-      "last_seen_at": "2026-12-22T02:48:16+01:00",
+      "last_seen_at": "2026-12-22T09:32:50+01:00",
       "localities": [
         "La Puebla de los Infantes",
         "Lora del Río"
@@ -101,7 +101,7 @@
       "km_end": "18",
       "km_start": "9",
       "last_changed_at": "2026-09-28T08:04:05+02:00",
-      "last_seen_at": "2026-12-22T02:48:16+01:00",
+      "last_seen_at": "2026-12-22T09:32:50+01:00",
       "localities": [
         "Arcos de la Frontera",
         "Espera"
@@ -131,7 +131,7 @@
       "km_end": "15.7",
       "km_start": "7.8",
       "last_changed_at": "2026-12-04T18:15:20+01:00",
-      "last_seen_at": "2026-12-22T02:48:16+01:00",
+      "last_seen_at": "2026-12-22T09:32:50+01:00",
       "localities": [
         "Cantillana",
         "Villanueva del Río y Minas"
@@ -163,7 +163,7 @@
       "km_end": "31",
       "km_start": "25",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-22T02:48:16+01:00",
+      "last_seen_at": "2026-12-22T09:32:50+01:00",
       "localities": [
         "Medina Sidonia"
       ],
@@ -192,7 +192,7 @@
       "km_end": "0.6",
       "km_start": "0",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-22T02:48:16+01:00",
+      "last_seen_at": "2026-12-22T09:32:50+01:00",
       "localities": [
         "Almedinilla"
       ],
@@ -221,7 +221,7 @@
       "km_end": "12.1",
       "km_start": "0",
       "last_changed_at": "2026-09-15T09:01:07+02:00",
-      "last_seen_at": "2026-12-22T02:48:16+01:00",
+      "last_seen_at": "2026-12-22T09:32:50+01:00",
       "localities": [
         "Écija"
       ],
@@ -252,7 +252,7 @@
       "km_end": "30",
       "km_start": "27",
       "last_changed_at": "2026-10-26T12:24:15+01:00",
-      "last_seen_at": "2026-12-22T02:48:16+01:00",
+      "last_seen_at": "2026-12-22T09:32:50+01:00",
       "localities": [
         "Arroyomolinos de León"
       ],
@@ -283,7 +283,7 @@
       "km_end": "2.16",
       "km_start": "0",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-22T02:48:16+01:00",
+      "last_seen_at": "2026-12-22T09:32:50+01:00",
       "localities": [
         "Sevilla"
       ],
@@ -312,7 +312,7 @@
       "km_end": "0.5",
       "km_start": "0",
       "last_changed_at": "2026-10-30T16:03:49+01:00",
-      "last_seen_at": "2026-12-22T02:48:16+01:00",
+      "last_seen_at": "2026-12-22T09:32:50+01:00",
       "localities": [
         "San Roque"
       ],
@@ -343,7 +343,7 @@
       "km_end": "12.3",
       "km_start": "12",
       "last_changed_at": "2026-12-03T14:27:03+01:00",
-      "last_seen_at": "2026-12-22T02:48:16+01:00",
+      "last_seen_at": "2026-12-22T09:32:50+01:00",
       "localities": [
         "La Granjuela"
       ],
@@ -365,6 +365,35 @@
       ],
       "source_updated_at": "2026-12-02T14:04:12+01:00"
     },
+    "src-5422be3af1bc45094459": {
+      "alternative": "",
+      "cause_code": "roadMaintenance",
+      "detail_code": "roadworks",
+      "direction": "both",
+      "first_seen_at": "2026-12-22T09:32:50+01:00",
+      "km_end": "3.04",
+      "km_start": "0",
+      "last_changed_at": "2026-12-22T09:32:50+01:00",
+      "last_seen_at": "2026-12-22T09:32:50+01:00",
+      "localities": [
+        "El Puerto de Santa María"
+      ],
+      "province": "Cádiz",
+      "published_at": "2026-12-22T08:30:05+01:00",
+      "reason": "Obras",
+      "record_ids": [
+        "31182927"
+      ],
+      "road": "CA-3106",
+      "singularity": "",
+      "situation_ids": [
+        "26697784"
+      ],
+      "source_ids": [
+        "26697784:31182927"
+      ],
+      "source_updated_at": "2026-12-22T08:30:05+01:00"
+    },
     "src-54577bf6eb5459876b7f": {
       "alternative": "",
       "cause_code": "roadMaintenance",
@@ -374,7 +403,7 @@
       "km_end": "11",
       "km_start": "2",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-22T02:48:16+01:00",
+      "last_seen_at": "2026-12-22T09:32:50+01:00",
       "localities": [
         "Carmona"
       ],
@@ -403,7 +432,7 @@
       "km_end": "17",
       "km_start": "13",
       "last_changed_at": "2026-12-21T20:30:11+01:00",
-      "last_seen_at": "2026-12-22T02:48:16+01:00",
+      "last_seen_at": "2026-12-22T09:32:50+01:00",
       "localities": [
         "El Gastor",
         "Grazalema"
@@ -435,7 +464,7 @@
       "km_end": "18",
       "km_start": "9.2",
       "last_changed_at": "2026-09-28T08:04:05+02:00",
-      "last_seen_at": "2026-12-22T02:48:16+01:00",
+      "last_seen_at": "2026-12-22T09:32:50+01:00",
       "localities": [
         "Arcos de la Frontera",
         "Espera"
@@ -465,7 +494,7 @@
       "km_end": "33",
       "km_start": "30",
       "last_changed_at": "2026-11-25T14:31:44+01:00",
-      "last_seen_at": "2026-12-22T02:48:16+01:00",
+      "last_seen_at": "2026-12-22T09:32:50+01:00",
       "localities": [
         "Algodonales"
       ],
@@ -496,7 +525,7 @@
       "km_end": "64",
       "km_start": "61.8",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-22T02:48:16+01:00",
+      "last_seen_at": "2026-12-22T09:32:50+01:00",
       "localities": [
         "Villacarrillo"
       ],
@@ -525,7 +554,7 @@
       "km_end": "17",
       "km_start": "10",
       "last_changed_at": "2026-12-16T12:13:17+01:00",
-      "last_seen_at": "2026-12-22T02:48:16+01:00",
+      "last_seen_at": "2026-12-22T09:32:50+01:00",
       "localities": [
         "Grazalema",
         "Zahara"
@@ -557,7 +586,7 @@
       "km_end": "7.35",
       "km_start": "0",
       "last_changed_at": "2026-12-04T18:15:20+01:00",
-      "last_seen_at": "2026-12-22T02:48:16+01:00",
+      "last_seen_at": "2026-12-22T09:32:50+01:00",
       "localities": [
         "Güéjar Sierra",
         "Monachil"
@@ -587,7 +616,7 @@
       "km_end": "3",
       "km_start": "0",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-22T02:48:16+01:00",
+      "last_seen_at": "2026-12-22T09:32:50+01:00",
       "localities": [
         "Lucainena de las Torres",
         "Turrillas"
@@ -619,7 +648,7 @@
       "km_end": "16.1",
       "km_start": "14.7",
       "last_changed_at": "2026-10-28T15:23:48+01:00",
-      "last_seen_at": "2026-12-22T02:48:16+01:00",
+      "last_seen_at": "2026-12-22T09:32:50+01:00",
       "localities": [
         "Priego de Córdoba"
       ],
@@ -650,7 +679,7 @@
       "km_end": "392.3",
       "km_start": "390",
       "last_changed_at": "2026-12-11T22:28:32+01:00",
-      "last_seen_at": "2026-12-22T02:48:16+01:00",
+      "last_seen_at": "2026-12-22T09:32:50+01:00",
       "localities": [
         "Pechina",
         "Viator"
@@ -680,7 +709,7 @@
       "km_end": "15.2",
       "km_start": "8.2",
       "last_changed_at": "2026-12-15T04:44:54+01:00",
-      "last_seen_at": "2026-12-22T02:48:16+01:00",
+      "last_seen_at": "2026-12-22T09:32:50+01:00",
       "localities": [
         "Jerez de la Frontera"
       ],
@@ -711,7 +740,7 @@
       "km_end": "9.8",
       "km_start": "8.3",
       "last_changed_at": "2026-12-18T16:22:01+01:00",
-      "last_seen_at": "2026-12-22T02:48:16+01:00",
+      "last_seen_at": "2026-12-22T09:32:50+01:00",
       "localities": [
         "Marchena"
       ],
@@ -742,7 +771,7 @@
       "km_end": "357.6",
       "km_start": "356.9",
       "last_changed_at": "2026-12-16T00:53:57+01:00",
-      "last_seen_at": "2026-12-22T02:48:16+01:00",
+      "last_seen_at": "2026-12-22T09:32:50+01:00",
       "localities": [
         "Rubite"
       ],
@@ -773,7 +802,7 @@
       "km_end": "3.38",
       "km_start": "3.28",
       "last_changed_at": "2026-12-21T20:30:11+01:00",
-      "last_seen_at": "2026-12-22T02:48:16+01:00",
+      "last_seen_at": "2026-12-22T09:32:50+01:00",
       "localities": [
         "Manzanilla"
       ],
@@ -804,7 +833,7 @@
       "km_end": "28.4",
       "km_start": "27.7",
       "last_changed_at": "2026-11-04T10:56:31+01:00",
-      "last_seen_at": "2026-12-22T02:48:16+01:00",
+      "last_seen_at": "2026-12-22T09:32:50+01:00",
       "localities": [
         "La Rambla"
       ],
@@ -829,7 +858,7 @@
   },
   "initialized": true,
   "initialized_at": "2026-08-27T00:52:31+02:00",
-  "revision": 4805,
+  "revision": 4806,
   "telegram_archive": [
     {
       "final_summary": "<b>🟢 CORTE FINALIZADO</b>\n\n📍 Málaga\n<i>Almáchar / El Borge</i>\n\n<b>MA-3114</b>, Obras\n<i>4,000–7,700</i>\n<i>Doble sentido</i>\n\n<b>Historial de la incidencia</b>\n• 22/10/2026 · 07:20 h — Corte comunicado por Obras\n• 22/10/2026 · 19:33 h — Carretera reabierta\n\n<i>Duración total: 12 horas y 12 minutos</i>",
@@ -15293,20 +15322,6 @@
   "telegram_cleanup": [
     {
       "chat_id": "@carreterascortadas_andalucia",
-      "created_at": "2026-12-15T04:44:54+01:00",
-      "delete_after": "2026-12-17T03:44:54+01:00",
-      "destination": "channel",
-      "message_id": 1168
-    },
-    {
-      "chat_id": "-1001337700771",
-      "created_at": "2026-12-15T04:44:54+01:00",
-      "delete_after": "2026-12-17T03:44:54+01:00",
-      "destination": "forum",
-      "message_id": 13986
-    },
-    {
-      "chat_id": "@carreterascortadas_andalucia",
       "created_at": "2026-12-16T12:13:17+01:00",
       "delete_after": "2026-12-18T11:13:17+01:00",
       "destination": "channel",
@@ -15630,6 +15645,7 @@
       "started_at": "2026-11-24T09:41:35+01:00"
     },
     "src-1a8a5e0dedb146fdf6da": {
+      "alerts": [],
       "destinations": {
         "channel": {
           "chat_id": "@carreterascortadas_andalucia",
@@ -16138,6 +16154,85 @@
         "source_updated_at": "2026-12-02T14:04:12+01:00"
       },
       "started_at": "2026-12-02T14:04:09+01:00"
+    },
+    "src-5422be3af1bc45094459": {
+      "destinations": {
+        "channel": {
+          "chat_id": "@carreterascortadas_andalucia",
+          "content_hash": "5d9afe1ad4e4e9e8422e8e9a82c0247506d515a192ed48faa226c5f811d7b36c",
+          "message_thread_id": null,
+          "primary_id": 1223,
+          "primary_sent_at": "2026-12-22T09:32:50+01:00"
+        },
+        "forum": {
+          "chat_id": "-1001337700771",
+          "content_hash": "5d9afe1ad4e4e9e8422e8e9a82c0247506d515a192ed48faa226c5f811d7b36c",
+          "message_thread_id": 1469,
+          "primary_id": 14154,
+          "primary_sent_at": "2026-12-22T09:32:50+01:00"
+        }
+      },
+      "history": [
+        {
+          "at": "2026-12-22T08:30:05+01:00",
+          "description": "Corte comunicado por Obras",
+          "event": "closed"
+        }
+      ],
+      "initial_closure": {
+        "alternative": "",
+        "cause_code": "roadMaintenance",
+        "detail_code": "roadworks",
+        "direction": "both",
+        "km_end": "3.04",
+        "km_start": "0",
+        "localities": [
+          "El Puerto de Santa María"
+        ],
+        "province": "Cádiz",
+        "published_at": "2026-12-22T08:30:05+01:00",
+        "reason": "Obras",
+        "record_ids": [
+          "31182927"
+        ],
+        "road": "CA-3106",
+        "singularity": "",
+        "situation_ids": [
+          "26697784"
+        ],
+        "source_ids": [
+          "26697784:31182927"
+        ],
+        "source_updated_at": "2026-12-22T08:30:05+01:00"
+      },
+      "key": "src-5422be3af1bc45094459",
+      "latest_closure": {
+        "alternative": "",
+        "cause_code": "roadMaintenance",
+        "detail_code": "roadworks",
+        "direction": "both",
+        "km_end": "3.04",
+        "km_start": "0",
+        "localities": [
+          "El Puerto de Santa María"
+        ],
+        "province": "Cádiz",
+        "published_at": "2026-12-22T08:30:05+01:00",
+        "reason": "Obras",
+        "record_ids": [
+          "31182927"
+        ],
+        "road": "CA-3106",
+        "singularity": "",
+        "situation_ids": [
+          "26697784"
+        ],
+        "source_ids": [
+          "26697784:31182927"
+        ],
+        "source_updated_at": "2026-12-22T08:30:05+01:00"
+      },
+      "started_at": "2026-12-22T08:30:05+01:00"
     },
     "src-56a39316f6a20e14218f": {
       "alerts": [
@@ -17314,6 +17409,6 @@
       "started_at": "2026-11-04T08:20:34+01:00"
     }
   },
-  "updated_at": "2026-12-22T02:48:16+01:00",
+  "updated_at": "2026-12-22T09:32:50+01:00",
   "version": 1
 }
