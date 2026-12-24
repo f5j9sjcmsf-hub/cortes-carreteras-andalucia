@@ -9,7 +9,7 @@
       "km_end": "18",
       "km_start": "8",
       "last_changed_at": "2026-12-09T08:59:06+01:00",
-      "last_seen_at": "2026-12-24T16:02:42+01:00",
+      "last_seen_at": "2026-12-24T21:39:12+01:00",
       "localities": [
         "La Puebla de los Infantes",
         "Lora del Río"
@@ -41,7 +41,7 @@
       "km_end": "18",
       "km_start": "9",
       "last_changed_at": "2026-09-28T08:04:05+02:00",
-      "last_seen_at": "2026-12-24T16:02:42+01:00",
+      "last_seen_at": "2026-12-24T21:39:12+01:00",
       "localities": [
         "Arcos de la Frontera",
         "Espera"
@@ -71,7 +71,7 @@
       "km_end": "15.7",
       "km_start": "7.8",
       "last_changed_at": "2026-12-04T18:15:20+01:00",
-      "last_seen_at": "2026-12-24T16:02:42+01:00",
+      "last_seen_at": "2026-12-24T21:39:12+01:00",
       "localities": [
         "Cantillana",
         "Villanueva del Río y Minas"
@@ -103,7 +103,7 @@
       "km_end": "31",
       "km_start": "25",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-24T16:02:42+01:00",
+      "last_seen_at": "2026-12-24T21:39:12+01:00",
       "localities": [
         "Medina Sidonia"
       ],
@@ -132,7 +132,7 @@
       "km_end": "0.6",
       "km_start": "0",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-24T16:02:42+01:00",
+      "last_seen_at": "2026-12-24T21:39:12+01:00",
       "localities": [
         "Almedinilla"
       ],
@@ -161,7 +161,7 @@
       "km_end": "12.1",
       "km_start": "0",
       "last_changed_at": "2026-09-15T09:01:07+02:00",
-      "last_seen_at": "2026-12-24T16:02:42+01:00",
+      "last_seen_at": "2026-12-24T21:39:12+01:00",
       "localities": [
         "Écija"
       ],
@@ -192,7 +192,7 @@
       "km_end": "30",
       "km_start": "27",
       "last_changed_at": "2026-10-26T12:24:15+01:00",
-      "last_seen_at": "2026-12-24T16:02:42+01:00",
+      "last_seen_at": "2026-12-24T21:39:12+01:00",
       "localities": [
         "Arroyomolinos de León"
       ],
@@ -223,7 +223,7 @@
       "km_end": "2.16",
       "km_start": "0",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-24T16:02:42+01:00",
+      "last_seen_at": "2026-12-24T21:39:12+01:00",
       "localities": [
         "Sevilla"
       ],
@@ -252,7 +252,7 @@
       "km_end": "0.5",
       "km_start": "0",
       "last_changed_at": "2026-10-30T16:03:49+01:00",
-      "last_seen_at": "2026-12-24T16:02:42+01:00",
+      "last_seen_at": "2026-12-24T21:39:12+01:00",
       "localities": [
         "San Roque"
       ],
@@ -283,7 +283,7 @@
       "km_end": "12.3",
       "km_start": "12",
       "last_changed_at": "2026-12-03T14:27:03+01:00",
-      "last_seen_at": "2026-12-24T16:02:42+01:00",
+      "last_seen_at": "2026-12-24T21:39:12+01:00",
       "localities": [
         "La Granjuela"
       ],
@@ -314,7 +314,7 @@
       "km_end": "11",
       "km_start": "2",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-24T16:02:42+01:00",
+      "last_seen_at": "2026-12-24T21:39:12+01:00",
       "localities": [
         "Carmona"
       ],
@@ -343,7 +343,7 @@
       "km_end": "17",
       "km_start": "13",
       "last_changed_at": "2026-12-21T20:30:11+01:00",
-      "last_seen_at": "2026-12-24T16:02:42+01:00",
+      "last_seen_at": "2026-12-24T21:39:12+01:00",
       "localities": [
         "El Gastor",
         "Grazalema"
@@ -375,7 +375,7 @@
       "km_end": "18",
       "km_start": "9.2",
       "last_changed_at": "2026-09-28T08:04:05+02:00",
-      "last_seen_at": "2026-12-24T16:02:42+01:00",
+      "last_seen_at": "2026-12-24T21:39:12+01:00",
       "localities": [
         "Arcos de la Frontera",
         "Espera"
@@ -396,35 +396,6 @@
       ],
       "source_updated_at": "2026-09-28T07:48:12+02:00"
     },
-    "src-897af6c617a84c3bb8a6": {
-      "alternative": "",
-      "cause_code": "roadOrCarriagewayOrLaneManagement",
-      "detail_code": "",
-      "direction": "both",
-      "first_seen_at": "2026-12-24T08:28:18+01:00",
-      "km_end": "39",
-      "km_start": "36",
-      "last_changed_at": "2026-12-24T08:28:18+01:00",
-      "last_seen_at": "2026-12-24T16:02:42+01:00",
-      "localities": [
-        "Monachil"
-      ],
-      "province": "Granada",
-      "published_at": "2026-12-24T07:03:34+01:00",
-      "reason": "Regulación especial",
-      "record_ids": [
-        "31277670"
-      ],
-      "road": "A-395",
-      "singularity": "",
-      "situation_ids": [
-        "26791213"
-      ],
-      "source_ids": [
-        "26791213:31277670"
-      ],
-      "source_updated_at": "2026-12-24T07:03:34+01:00"
-    },
     "src-8f743356980591a9d1ac": {
       "alternative": "",
       "cause_code": "roadMaintenance",
@@ -434,7 +405,7 @@
       "km_end": "33",
       "km_start": "30",
       "last_changed_at": "2026-11-25T14:31:44+01:00",
-      "last_seen_at": "2026-12-24T16:02:42+01:00",
+      "last_seen_at": "2026-12-24T21:39:12+01:00",
       "localities": [
         "Algodonales"
       ],
@@ -465,7 +436,7 @@
       "km_end": "5",
       "km_start": "0",
       "last_changed_at": "2026-12-24T16:02:42+01:00",
-      "last_seen_at": "2026-12-24T16:02:42+01:00",
+      "last_seen_at": "2026-12-24T21:39:12+01:00",
       "localities": [
         "Antequera"
       ],
@@ -494,7 +465,7 @@
       "km_end": "64",
       "km_start": "61.8",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-24T16:02:42+01:00",
+      "last_seen_at": "2026-12-24T21:39:12+01:00",
       "localities": [
         "Villacarrillo"
       ],
@@ -523,7 +494,7 @@
       "km_end": "17",
       "km_start": "10",
       "last_changed_at": "2026-12-16T12:13:17+01:00",
-      "last_seen_at": "2026-12-24T16:02:42+01:00",
+      "last_seen_at": "2026-12-24T21:39:12+01:00",
       "localities": [
         "Grazalema",
         "Zahara"
@@ -555,7 +526,7 @@
       "km_end": "7.35",
       "km_start": "0",
       "last_changed_at": "2026-12-04T18:15:20+01:00",
-      "last_seen_at": "2026-12-24T16:02:42+01:00",
+      "last_seen_at": "2026-12-24T21:39:12+01:00",
       "localities": [
         "Güéjar Sierra",
         "Monachil"
@@ -585,7 +556,7 @@
       "km_end": "3",
       "km_start": "0",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-24T16:02:42+01:00",
+      "last_seen_at": "2026-12-24T21:39:12+01:00",
       "localities": [
         "Lucainena de las Torres",
         "Turrillas"
@@ -617,7 +588,7 @@
       "km_end": "16.1",
       "km_start": "14.7",
       "last_changed_at": "2026-10-28T15:23:48+01:00",
-      "last_seen_at": "2026-12-24T16:02:42+01:00",
+      "last_seen_at": "2026-12-24T21:39:12+01:00",
       "localities": [
         "Priego de Córdoba"
       ],
@@ -648,7 +619,7 @@
       "km_end": "15.2",
       "km_start": "8.2",
       "last_changed_at": "2026-12-23T16:34:05+01:00",
-      "last_seen_at": "2026-12-24T16:02:42+01:00",
+      "last_seen_at": "2026-12-24T21:39:12+01:00",
       "localities": [
         "Jerez de la Frontera"
       ],
@@ -677,7 +648,7 @@
       "km_end": "9.8",
       "km_start": "8.3",
       "last_changed_at": "2026-12-18T16:22:01+01:00",
-      "last_seen_at": "2026-12-24T16:02:42+01:00",
+      "last_seen_at": "2026-12-24T21:39:12+01:00",
       "localities": [
         "Marchena"
       ],
@@ -708,7 +679,7 @@
       "km_end": "3.38",
       "km_start": "3.28",
       "last_changed_at": "2026-12-21T20:30:11+01:00",
-      "last_seen_at": "2026-12-24T16:02:42+01:00",
+      "last_seen_at": "2026-12-24T21:39:12+01:00",
       "localities": [
         "Manzanilla"
       ],
@@ -739,7 +710,7 @@
       "km_end": "28.4",
       "km_start": "27.7",
       "last_changed_at": "2026-11-04T10:56:31+01:00",
-      "last_seen_at": "2026-12-24T16:02:42+01:00",
+      "last_seen_at": "2026-12-24T21:39:12+01:00",
       "localities": [
         "La Rambla"
       ],
@@ -764,78 +735,8 @@
   },
   "initialized": true,
   "initialized_at": "2026-08-27T00:52:31+02:00",
-  "revision": 4815,
+  "revision": 4816,
   "telegram_archive": [
-    {
-      "final_summary": "<b>🟢 CORTE FINALIZADO</b>\n\n📍 Málaga\n<i>Alhaurín el Grande</i>\n\n<b>A-404</b>, Accidente\n<i>12,480</i>\n<i>Doble sentido</i>\n\n<b>Historial de la incidencia</b>\n• 24/10/2026 · 18:01 h — Corte comunicado por Accidente\n• 24/10/2026 · 21:16 h — Carretera reabierta\n\n<i>Duración total: 3 horas y 15 minutos</i>",
-      "finalized_at": "2026-10-24T21:16:55+02:00",
-      "history": [
-        {
-          "at": "2026-10-24T18:01:30+02:00",
-          "description": "Corte comunicado por Accidente",
-          "event": "closed"
-        },
-        {
-          "at": "2026-10-24T21:16:55+02:00",
-          "description": "Carretera reabierta",
-          "event": "reopened"
-        }
-      ],
-      "initial_closure": {
-        "alternative": "",
-        "cause_code": "accident",
-        "detail_code": "accident",
-        "direction": "both",
-        "km_end": "12.48",
-        "km_start": "12.48",
-        "localities": [
-          "Alhaurín el Grande"
-        ],
-        "province": "Málaga",
-        "published_at": "2026-10-24T18:01:30+02:00",
-        "reason": "Accidente",
-        "record_ids": [
-          "29359796"
-        ],
-        "road": "A-404",
-        "singularity": "",
-        "situation_ids": [
-          "24988919"
-        ],
-        "source_ids": [
-          "24988919:29359796"
-        ],
-        "source_updated_at": "2026-10-24T18:01:30+02:00"
-      },
-      "key": "src-cc3d1a8cbd4d31324eb3",
-      "latest_closure": {
-        "alternative": "",
-        "cause_code": "accident",
-        "detail_code": "accident",
-        "direction": "both",
-        "km_end": "12.48",
-        "km_start": "12.48",
-        "localities": [
-          "Alhaurín el Grande"
-        ],
-        "province": "Málaga",
-        "published_at": "2026-10-24T18:01:30+02:00",
-        "reason": "Accidente",
-        "record_ids": [
-          "29359796"
-        ],
-        "road": "A-404",
-        "singularity": "",
-        "situation_ids": [
-          "24988919"
-        ],
-        "source_ids": [
-          "24988919:29359796"
-        ],
-        "source_updated_at": "2026-10-24T18:01:30+02:00"
-      },
-      "started_at": "2026-10-24T18:01:30+02:00"
-    },
     {
       "final_summary": "<b>🟢 CORTE FINALIZADO</b>\n\n📍 Jaén\n<i>Cazorla / La Iruela</i>\n\n<b>A-319</b>, Obras\n<i>23,000–32,700</i>\n<i>Doble sentido</i>\n\n<b>Historial de la incidencia</b>\n• 26/10/2026 · 09:47 h — Corte comunicado por Obras\n• 26/10/2026 · 16:00 h — Información del corte actualizada\n• 26/10/2026 · 22:53 h — Carretera reabierta\n\n<i>Duración total: 13 horas y 6 minutos</i>",
       "finalized_at": "2026-10-26T22:53:22+01:00",
@@ -15230,6 +15131,76 @@
         "source_updated_at": "2026-12-11T13:10:09+01:00"
       },
       "started_at": "2026-11-03T09:32:33+01:00"
+    },
+    {
+      "final_summary": "<b>🟢 CORTE FINALIZADO</b>\n\n📍 Granada\n<i>Monachil</i>\n\n<b>A-395</b>, Regulación especial\n<i>36,000–39,000</i>\n<i>Doble sentido</i>\n\n<b>Historial de la incidencia</b>\n• 24/12/2026 · 07:03 h — Corte comunicado por Regulación especial\n• 24/12/2026 · 21:39 h — Carretera reabierta\n\n<i>Duración total: 14 horas y 35 minutos</i>",
+      "finalized_at": "2026-12-24T21:39:12+01:00",
+      "history": [
+        {
+          "at": "2026-12-24T07:03:34+01:00",
+          "description": "Corte comunicado por Regulación especial",
+          "event": "closed"
+        },
+        {
+          "at": "2026-12-24T21:39:12+01:00",
+          "description": "Carretera reabierta",
+          "event": "reopened"
+        }
+      ],
+      "initial_closure": {
+        "alternative": "",
+        "cause_code": "roadOrCarriagewayOrLaneManagement",
+        "detail_code": "",
+        "direction": "both",
+        "km_end": "39",
+        "km_start": "36",
+        "localities": [
+          "Monachil"
+        ],
+        "province": "Granada",
+        "published_at": "2026-12-24T07:03:34+01:00",
+        "reason": "Regulación especial",
+        "record_ids": [
+          "31277670"
+        ],
+        "road": "A-395",
+        "singularity": "",
+        "situation_ids": [
+          "26791213"
+        ],
+        "source_ids": [
+          "26791213:31277670"
+        ],
+        "source_updated_at": "2026-12-24T07:03:34+01:00"
+      },
+      "key": "src-897af6c617a84c3bb8a6",
+      "latest_closure": {
+        "alternative": "",
+        "cause_code": "roadOrCarriagewayOrLaneManagement",
+        "detail_code": "",
+        "direction": "both",
+        "km_end": "39",
+        "km_start": "36",
+        "localities": [
+          "Monachil"
+        ],
+        "province": "Granada",
+        "published_at": "2026-12-24T07:03:34+01:00",
+        "reason": "Regulación especial",
+        "record_ids": [
+          "31277670"
+        ],
+        "road": "A-395",
+        "singularity": "",
+        "situation_ids": [
+          "26791213"
+        ],
+        "source_ids": [
+          "26791213:31277670"
+        ],
+        "source_updated_at": "2026-12-24T07:03:34+01:00"
+      },
+      "started_at": "2026-12-24T07:03:34+01:00"
     }
   ],
   "telegram_cleanup": [
@@ -15410,48 +15381,6 @@
     },
     {
       "chat_id": "@carreterascortadas_andalucia",
-      "created_at": "2026-12-22T22:29:21+01:00",
-      "delete_after": "2026-12-24T21:29:21+01:00",
-      "destination": "channel",
-      "message_id": 1226
-    },
-    {
-      "chat_id": "-1001337700771",
-      "created_at": "2026-12-22T22:29:21+01:00",
-      "delete_after": "2026-12-24T21:29:21+01:00",
-      "destination": "forum",
-      "message_id": 14157
-    },
-    {
-      "chat_id": "@carreterascortadas_andalucia",
-      "created_at": "2026-12-22T22:29:21+01:00",
-      "delete_after": "2026-12-24T21:29:21+01:00",
-      "destination": "channel",
-      "message_id": 1227
-    },
-    {
-      "chat_id": "-1001337700771",
-      "created_at": "2026-12-22T22:29:21+01:00",
-      "delete_after": "2026-12-24T21:29:21+01:00",
-      "destination": "forum",
-      "message_id": 14158
-    },
-    {
-      "chat_id": "@carreterascortadas_andalucia",
-      "created_at": "2026-12-22T22:29:21+01:00",
-      "delete_after": "2026-12-24T21:29:21+01:00",
-      "destination": "channel",
-      "message_id": 1228
-    },
-    {
-      "chat_id": "-1001337700771",
-      "created_at": "2026-12-22T22:29:21+01:00",
-      "delete_after": "2026-12-24T21:29:21+01:00",
-      "destination": "forum",
-      "message_id": 14159
-    },
-    {
-      "chat_id": "@carreterascortadas_andalucia",
       "created_at": "2026-12-23T21:54:48+01:00",
       "delete_after": "2026-12-25T20:54:48+01:00",
       "destination": "channel",
@@ -15547,6 +15476,20 @@
       "delete_after": "2026-12-26T15:02:42+01:00",
       "destination": "forum",
       "message_id": 14184
+    },
+    {
+      "chat_id": "@carreterascortadas_andalucia",
+      "created_at": "2026-12-24T21:39:12+01:00",
+      "delete_after": "2026-12-26T20:39:12+01:00",
+      "destination": "channel",
+      "message_id": 1242
+    },
+    {
+      "chat_id": "-1001337700771",
+      "created_at": "2026-12-24T21:39:12+01:00",
+      "delete_after": "2026-12-26T20:39:12+01:00",
+      "destination": "forum",
+      "message_id": 14186
     }
   ],
   "telegram_incidents": {
@@ -16083,86 +16026,6 @@
       },
       "started_at": "2026-12-01T21:14:17+01:00"
     },
-    "src-897af6c617a84c3bb8a6": {
-      "alerts": [],
-      "destinations": {
-        "channel": {
-          "chat_id": "@carreterascortadas_andalucia",
-          "content_hash": "1432fd7b701a02853e93fc9fb00b19a0d668eae647f1a3b500945eb0c722f942",
-          "message_thread_id": null,
-          "primary_id": 1236,
-          "primary_sent_at": "2026-12-24T08:28:18+01:00"
-        },
-        "forum": {
-          "chat_id": "-1001337700771",
-          "content_hash": "1432fd7b701a02853e93fc9fb00b19a0d668eae647f1a3b500945eb0c722f942",
-          "message_thread_id": 1450,
-          "primary_id": 14173,
-          "primary_sent_at": "2026-12-24T08:28:18+01:00"
-        }
-      },
-      "history": [
-        {
-          "at": "2026-12-24T07:03:34+01:00",
-          "description": "Corte comunicado por Regulación especial",
-          "event": "closed"
-        }
-      ],
-      "initial_closure": {
-        "alternative": "",
-        "cause_code": "roadOrCarriagewayOrLaneManagement",
-        "detail_code": "",
-        "direction": "both",
-        "km_end": "39",
-        "km_start": "36",
-        "localities": [
-          "Monachil"
-        ],
-        "province": "Granada",
-        "published_at": "2026-12-24T07:03:34+01:00",
-        "reason": "Regulación especial",
-        "record_ids": [
-          "31277670"
-        ],
-        "road": "A-395",
-        "singularity": "",
-        "situation_ids": [
-          "26791213"
-        ],
-        "source_ids": [
-          "26791213:31277670"
-        ],
-        "source_updated_at": "2026-12-24T07:03:34+01:00"
-      },
-      "key": "src-897af6c617a84c3bb8a6",
-      "latest_closure": {
-        "alternative": "",
-        "cause_code": "roadOrCarriagewayOrLaneManagement",
-        "detail_code": "",
-        "direction": "both",
-        "km_end": "39",
-        "km_start": "36",
-        "localities": [
-          "Monachil"
-        ],
-        "province": "Granada",
-        "published_at": "2026-12-24T07:03:34+01:00",
-        "reason": "Regulación especial",
-        "record_ids": [
-          "31277670"
-        ],
-        "road": "A-395",
-        "singularity": "",
-        "situation_ids": [
-          "26791213"
-        ],
-        "source_ids": [
-          "26791213:31277670"
-        ],
-        "source_updated_at": "2026-12-24T07:03:34+01:00"
-      },
-      "started_at": "2026-12-24T07:03:34+01:00"
-    },
     "src-8f743356980591a9d1ac": {
       "alerts": [],
       "destinations": {
@@ -16253,6 +16116,7 @@
       "started_at": "2026-11-11T15:15:22+01:00"
     },
     "src-96c7d985b415e21160dc": {
+      "alerts": [],
       "destinations": {
         "channel": {
           "chat_id": "@carreterascortadas_andalucia",
@@ -17148,6 +17012,6 @@
       "started_at": "2026-11-04T08:20:34+01:00"
     }
   },
-  "updated_at": "2026-12-24T16:02:42+01:00",
+  "updated_at": "2026-12-24T21:39:12+01:00",
   "version": 1
 }
