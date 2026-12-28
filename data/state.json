@@ -6,20 +6,19 @@
       "detail_code": "roadworks",
       "direction": "both",
       "first_seen_at": "2026-12-09T08:59:06+01:00",
-      "km_end": "18",
+      "km_end": "19",
       "km_start": "8",
-      "last_changed_at": "2026-12-09T08:59:06+01:00",
-      "last_seen_at": "2026-12-28T06:04:50+01:00",
+      "last_changed_at": "2026-12-28T15:18:21+01:00",
+      "last_seen_at": "2026-12-28T15:18:21+01:00",
       "localities": [
         "La Puebla de los Infantes",
         "Lora del Río"
       ],
       "province": "Sevilla",
-      "published_at": "2026-12-09T07:11:54+01:00",
+      "published_at": "2026-12-28T10:34:01+01:00",
       "reason": "Obras",
       "record_ids": [
-        "30662035",
-        "30662036"
+        "31389402"
       ],
       "road": "SE-6102",
       "singularity": "",
@@ -27,10 +26,9 @@
         "26205958"
       ],
       "source_ids": [
-        "26205958:30662035",
-        "26205958:30662036"
+        "26205958:31389402"
       ],
-      "source_updated_at": "2026-12-09T07:12:07+01:00"
+      "source_updated_at": "2026-12-28T10:34:01+01:00"
     },
     "src-25e821621d172cbef442": {
       "alternative": "",
@@ -41,7 +39,7 @@
       "km_end": "18",
       "km_start": "9",
       "last_changed_at": "2026-09-28T08:04:05+02:00",
-      "last_seen_at": "2026-12-28T06:04:50+01:00",
+      "last_seen_at": "2026-12-28T15:18:21+01:00",
       "localities": [
         "Arcos de la Frontera",
         "Espera"
@@ -71,7 +69,7 @@
       "km_end": "15.7",
       "km_start": "7.8",
       "last_changed_at": "2026-12-04T18:15:20+01:00",
-      "last_seen_at": "2026-12-28T06:04:50+01:00",
+      "last_seen_at": "2026-12-28T15:18:21+01:00",
       "localities": [
         "Cantillana",
         "Villanueva del Río y Minas"
@@ -103,7 +101,7 @@
       "km_end": "31",
       "km_start": "25",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-28T06:04:50+01:00",
+      "last_seen_at": "2026-12-28T15:18:21+01:00",
       "localities": [
         "Medina Sidonia"
       ],
@@ -132,7 +130,7 @@
       "km_end": "0.6",
       "km_start": "0",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-28T06:04:50+01:00",
+      "last_seen_at": "2026-12-28T15:18:21+01:00",
       "localities": [
         "Almedinilla"
       ],
@@ -161,7 +159,7 @@
       "km_end": "12.1",
       "km_start": "0",
       "last_changed_at": "2026-09-15T09:01:07+02:00",
-      "last_seen_at": "2026-12-28T06:04:50+01:00",
+      "last_seen_at": "2026-12-28T15:18:21+01:00",
       "localities": [
         "Écija"
       ],
@@ -192,7 +190,7 @@
       "km_end": "30",
       "km_start": "27",
       "last_changed_at": "2026-10-26T12:24:15+01:00",
-      "last_seen_at": "2026-12-28T06:04:50+01:00",
+      "last_seen_at": "2026-12-28T15:18:21+01:00",
       "localities": [
         "Arroyomolinos de León"
       ],
@@ -223,7 +221,7 @@
       "km_end": "2.16",
       "km_start": "0",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-28T06:04:50+01:00",
+      "last_seen_at": "2026-12-28T15:18:21+01:00",
       "localities": [
         "Sevilla"
       ],
@@ -252,7 +250,7 @@
       "km_end": "0.5",
       "km_start": "0",
       "last_changed_at": "2026-10-30T16:03:49+01:00",
-      "last_seen_at": "2026-12-28T06:04:50+01:00",
+      "last_seen_at": "2026-12-28T15:18:21+01:00",
       "localities": [
         "San Roque"
       ],
@@ -283,7 +281,7 @@
       "km_end": "12.3",
       "km_start": "12",
       "last_changed_at": "2026-12-03T14:27:03+01:00",
-      "last_seen_at": "2026-12-28T06:04:50+01:00",
+      "last_seen_at": "2026-12-28T15:18:21+01:00",
       "localities": [
         "La Granjuela"
       ],
@@ -314,7 +312,7 @@
       "km_end": "11",
       "km_start": "2",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-28T06:04:50+01:00",
+      "last_seen_at": "2026-12-28T15:18:21+01:00",
       "localities": [
         "Carmona"
       ],
@@ -343,7 +341,7 @@
       "km_end": "17",
       "km_start": "13",
       "last_changed_at": "2026-12-21T20:30:11+01:00",
-      "last_seen_at": "2026-12-28T06:04:50+01:00",
+      "last_seen_at": "2026-12-28T15:18:21+01:00",
       "localities": [
         "El Gastor",
         "Grazalema"
@@ -375,7 +373,7 @@
       "km_end": "18",
       "km_start": "9.2",
       "last_changed_at": "2026-09-28T08:04:05+02:00",
-      "last_seen_at": "2026-12-28T06:04:50+01:00",
+      "last_seen_at": "2026-12-28T15:18:21+01:00",
       "localities": [
         "Arcos de la Frontera",
         "Espera"
@@ -405,7 +403,7 @@
       "km_end": "33",
       "km_start": "30",
       "last_changed_at": "2026-11-25T14:31:44+01:00",
-      "last_seen_at": "2026-12-28T06:04:50+01:00",
+      "last_seen_at": "2026-12-28T15:18:21+01:00",
       "localities": [
         "Algodonales"
       ],
@@ -436,7 +434,7 @@
       "km_end": "5",
       "km_start": "0",
       "last_changed_at": "2026-12-24T16:02:42+01:00",
-      "last_seen_at": "2026-12-28T06:04:50+01:00",
+      "last_seen_at": "2026-12-28T15:18:21+01:00",
       "localities": [
         "Antequera"
       ],
@@ -465,7 +463,7 @@
       "km_end": "64",
       "km_start": "61.8",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-28T06:04:50+01:00",
+      "last_seen_at": "2026-12-28T15:18:21+01:00",
       "localities": [
         "Villacarrillo"
       ],
@@ -494,7 +492,7 @@
       "km_end": "17",
       "km_start": "10",
       "last_changed_at": "2026-12-16T12:13:17+01:00",
-      "last_seen_at": "2026-12-28T06:04:50+01:00",
+      "last_seen_at": "2026-12-28T15:18:21+01:00",
       "localities": [
         "Grazalema",
         "Zahara"
@@ -526,7 +524,7 @@
       "km_end": "7.35",
       "km_start": "0",
       "last_changed_at": "2026-12-04T18:15:20+01:00",
-      "last_seen_at": "2026-12-28T06:04:50+01:00",
+      "last_seen_at": "2026-12-28T15:18:21+01:00",
       "localities": [
         "Güéjar Sierra",
         "Monachil"
@@ -556,7 +554,7 @@
       "km_end": "3",
       "km_start": "0",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2026-12-28T06:04:50+01:00",
+      "last_seen_at": "2026-12-28T15:18:21+01:00",
       "localities": [
         "Lucainena de las Torres",
         "Turrillas"
@@ -588,7 +586,7 @@
       "km_end": "16.1",
       "km_start": "14.7",
       "last_changed_at": "2026-10-28T15:23:48+01:00",
-      "last_seen_at": "2026-12-28T06:04:50+01:00",
+      "last_seen_at": "2026-12-28T15:18:21+01:00",
       "localities": [
         "Priego de Córdoba"
       ],
@@ -619,7 +617,7 @@
       "km_end": "392",
       "km_start": "390",
       "last_changed_at": "2026-12-25T21:33:38+01:00",
-      "last_seen_at": "2026-12-28T06:04:50+01:00",
+      "last_seen_at": "2026-12-28T15:18:21+01:00",
       "localities": [
         "Pechina",
         "Viator"
@@ -649,7 +647,7 @@
       "km_end": "15.2",
       "km_start": "8.2",
       "last_changed_at": "2026-12-23T16:34:05+01:00",
-      "last_seen_at": "2026-12-28T06:04:50+01:00",
+      "last_seen_at": "2026-12-28T15:18:21+01:00",
       "localities": [
         "Jerez de la Frontera"
       ],
@@ -678,7 +676,7 @@
       "km_end": "9.8",
       "km_start": "8.3",
       "last_changed_at": "2026-12-18T16:22:01+01:00",
-      "last_seen_at": "2026-12-28T06:04:50+01:00",
+      "last_seen_at": "2026-12-28T15:18:21+01:00",
       "localities": [
         "Marchena"
       ],
@@ -709,7 +707,7 @@
       "km_end": "3.38",
       "km_start": "3.28",
       "last_changed_at": "2026-12-21T20:30:11+01:00",
-      "last_seen_at": "2026-12-28T06:04:50+01:00",
+      "last_seen_at": "2026-12-28T15:18:21+01:00",
       "localities": [
         "Manzanilla"
       ],
@@ -740,7 +738,7 @@
       "km_end": "28.4",
       "km_start": "27.7",
       "last_changed_at": "2026-11-04T10:56:31+01:00",
-      "last_seen_at": "2026-12-28T06:04:50+01:00",
+      "last_seen_at": "2026-12-28T15:18:21+01:00",
       "localities": [
         "La Rambla"
       ],
@@ -765,7 +763,7 @@
   },
   "initialized": true,
   "initialized_at": "2026-08-27T00:52:31+02:00",
-  "revision": 4831,
+  "revision": 4832,
   "telegram_archive": [
     {
       "final_summary": "<b>🟢 CORTE FINALIZADO</b>\n\n📍 Sevilla\n<i>Camas / Sevilla</i>\n\n<b>SE-30</b>, Obras\n<i>20,000–22,400</i>\n<i>Creciente</i>\n\n<b>Historial de la incidencia</b>\n• 26/10/2026 · 22:02 h — Corte comunicado por Obras\n• 27/10/2026 · 07:22 h — Carretera reabierta\n\n<i>Duración total: 9 horas y 19 minutos</i>",
@@ -15325,18 +15323,29 @@
   ],
   "telegram_incidents": {
     "src-1c29d20985d490ef3189": {
-      "alerts": [],
+      "alerts": [
+        {
+          "created_at": "2026-12-28T15:18:21+01:00",
+          "delete_after": "2026-12-30T14:18:21+01:00",
+          "id": "9765998fac1953f834ff3e73",
+          "message": "<b>🟠 CORTE ACTUALIZADO</b>\n\n📍 Sevilla\n<i>La Puebla de los Infantes / Lora del Río</i>\n\n<b>SE-6102</b>, Obras\n<i>8,000–19,000</i>\n<i>Doble sentido</i>\n\n<i>Actualizado: 28/12/2026 · 10:34 h</i>",
+          "sent": {
+            "channel": 1248,
+            "forum": 14192
+          }
+        }
+      ],
       "destinations": {
         "channel": {
           "chat_id": "@carreterascortadas_andalucia",
-          "content_hash": "16cfea7fd239d6c1b5f45afff9514b3db8ccaf76660f6ed47077c14d925c0a46",
+          "content_hash": "8bb12eea83f0930ba476960932bbb1e6e3857ddf31914eeb0b015a2e78e5ded5",
           "message_thread_id": null,
           "primary_id": 1132,
           "primary_sent_at": "2026-12-10T00:20:19+01:00"
         },
         "forum": {
           "chat_id": "-1001337700771",
-          "content_hash": "16cfea7fd239d6c1b5f45afff9514b3db8ccaf76660f6ed47077c14d925c0a46",
+          "content_hash": "8bb12eea83f0930ba476960932bbb1e6e3857ddf31914eeb0b015a2e78e5ded5",
           "message_thread_id": 1359,
           "primary_id": 13902,
           "primary_sent_at": "2026-12-09T08:59:06+01:00"
@@ -15347,6 +15356,11 @@
           "at": "2026-12-09T07:11:54+01:00",
           "description": "Corte comunicado por Obras",
           "event": "closed"
+        },
+        {
+          "at": "2026-12-28T10:34:01+01:00",
+          "description": "PK final: 18 → 19",
+          "event": "updated"
         }
       ],
       "initial_closure": {
@@ -15384,18 +15398,17 @@
         "cause_code": "roadMaintenance",
         "detail_code": "roadworks",
         "direction": "both",
-        "km_end": "18",
+        "km_end": "19",
         "km_start": "8",
         "localities": [
           "La Puebla de los Infantes",
           "Lora del Río"
         ],
         "province": "Sevilla",
-        "published_at": "2026-12-09T07:11:54+01:00",
+        "published_at": "2026-12-28T10:34:01+01:00",
         "reason": "Obras",
         "record_ids": [
-          "30662035",
-          "30662036"
+          "31389402"
         ],
         "road": "SE-6102",
         "singularity": "",
@@ -15403,10 +15416,9 @@
           "26205958"
         ],
         "source_ids": [
-          "26205958:30662035",
-          "26205958:30662036"
+          "26205958:31389402"
         ],
-        "source_updated_at": "2026-12-09T07:12:07+01:00"
+        "source_updated_at": "2026-12-28T10:34:01+01:00"
       },
       "started_at": "2026-12-09T07:11:54+01:00"
     },
@@ -16903,6 +16915,6 @@
       "started_at": "2026-11-04T08:20:34+01:00"
     }
   },
-  "updated_at": "2026-12-28T06:04:50+01:00",
+  "updated_at": "2026-12-28T15:18:21+01:00",
   "version": 1
 }
