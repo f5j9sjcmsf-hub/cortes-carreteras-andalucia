@@ -9,7 +9,7 @@
       "km_end": "19",
       "km_start": "8",
       "last_changed_at": "2026-12-28T15:18:21+01:00",
-      "last_seen_at": "2027-01-02T03:27:28+01:00",
+      "last_seen_at": "2027-01-02T10:30:27+01:00",
       "localities": [
         "La Puebla de los Infantes",
         "Lora del Río"
@@ -39,7 +39,7 @@
       "km_end": "18",
       "km_start": "9",
       "last_changed_at": "2026-09-28T08:04:05+02:00",
-      "last_seen_at": "2027-01-02T03:27:28+01:00",
+      "last_seen_at": "2027-01-02T10:30:27+01:00",
       "localities": [
         "Arcos de la Frontera",
         "Espera"
@@ -69,7 +69,7 @@
       "km_end": "15.7",
       "km_start": "7.8",
       "last_changed_at": "2026-12-04T18:15:20+01:00",
-      "last_seen_at": "2027-01-02T03:27:28+01:00",
+      "last_seen_at": "2027-01-02T10:30:27+01:00",
       "localities": [
         "Cantillana",
         "Villanueva del Río y Minas"
@@ -101,7 +101,7 @@
       "km_end": "31",
       "km_start": "25",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2027-01-02T03:27:28+01:00",
+      "last_seen_at": "2027-01-02T10:30:27+01:00",
       "localities": [
         "Medina Sidonia"
       ],
@@ -130,7 +130,7 @@
       "km_end": "30",
       "km_start": "27",
       "last_changed_at": "2026-10-26T12:24:15+01:00",
-      "last_seen_at": "2027-01-02T03:27:28+01:00",
+      "last_seen_at": "2027-01-02T10:30:27+01:00",
       "localities": [
         "Arroyomolinos de León"
       ],
@@ -161,7 +161,7 @@
       "km_end": "2.16",
       "km_start": "0",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2027-01-02T03:27:28+01:00",
+      "last_seen_at": "2027-01-02T10:30:27+01:00",
       "localities": [
         "Sevilla"
       ],
@@ -190,7 +190,7 @@
       "km_end": "12.3",
       "km_start": "12",
       "last_changed_at": "2026-12-03T14:27:03+01:00",
-      "last_seen_at": "2027-01-02T03:27:28+01:00",
+      "last_seen_at": "2027-01-02T10:30:27+01:00",
       "localities": [
         "La Granjuela"
       ],
@@ -221,7 +221,7 @@
       "km_end": "11",
       "km_start": "2",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2027-01-02T03:27:28+01:00",
+      "last_seen_at": "2027-01-02T10:30:27+01:00",
       "localities": [
         "Carmona"
       ],
@@ -250,7 +250,7 @@
       "km_end": "17",
       "km_start": "13",
       "last_changed_at": "2026-12-21T20:30:11+01:00",
-      "last_seen_at": "2027-01-02T03:27:28+01:00",
+      "last_seen_at": "2027-01-02T10:30:27+01:00",
       "localities": [
         "El Gastor",
         "Grazalema"
@@ -273,6 +273,35 @@
       ],
       "source_updated_at": "2026-12-02T11:23:23+01:00"
     },
+    "src-6b165a46c6a6a798d8b0": {
+      "alternative": "",
+      "cause_code": "environmentalObstruction",
+      "detail_code": "forestFire",
+      "direction": "decreasing",
+      "first_seen_at": "2027-01-02T10:30:27+01:00",
+      "km_end": "3.5",
+      "km_start": "0",
+      "last_changed_at": "2027-01-02T10:30:27+01:00",
+      "last_seen_at": "2027-01-02T10:30:27+01:00",
+      "localities": [
+        "Lújar"
+      ],
+      "province": "Granada",
+      "published_at": "2027-01-02T09:34:28+01:00",
+      "reason": "Incendio forestal",
+      "record_ids": [
+        "31541542"
+      ],
+      "road": "GR-5207",
+      "singularity": "",
+      "situation_ids": [
+        "27051369"
+      ],
+      "source_ids": [
+        "27051369:31541542"
+      ],
+      "source_updated_at": "2027-01-02T09:40:56+01:00"
+    },
     "src-776479b56c7493ecca55": {
       "alternative": "",
       "cause_code": "roadMaintenance",
@@ -282,7 +311,7 @@
       "km_end": "18",
       "km_start": "9.2",
       "last_changed_at": "2026-09-28T08:04:05+02:00",
-      "last_seen_at": "2027-01-02T03:27:28+01:00",
+      "last_seen_at": "2027-01-02T10:30:27+01:00",
       "localities": [
         "Arcos de la Frontera",
         "Espera"
@@ -312,7 +341,7 @@
       "km_end": "33",
       "km_start": "30",
       "last_changed_at": "2026-11-25T14:31:44+01:00",
-      "last_seen_at": "2027-01-02T03:27:28+01:00",
+      "last_seen_at": "2027-01-02T10:30:27+01:00",
       "localities": [
         "Algodonales"
       ],
@@ -343,7 +372,7 @@
       "km_end": "5",
       "km_start": "0",
       "last_changed_at": "2026-12-24T16:02:42+01:00",
-      "last_seen_at": "2027-01-02T03:27:28+01:00",
+      "last_seen_at": "2027-01-02T10:30:27+01:00",
       "localities": [
         "Antequera"
       ],
@@ -372,7 +401,7 @@
       "km_end": "64",
       "km_start": "61.8",
       "last_changed_at": "2026-08-27T00:52:31+02:00",
-      "last_seen_at": "2027-01-02T03:27:28+01:00",
+      "last_seen_at": "2027-01-02T10:30:27+01:00",
       "localities": [
         "Villacarrillo"
       ],
@@ -401,7 +430,7 @@
       "km_end": "17",
       "km_start": "10",
       "last_changed_at": "2026-12-16T12:13:17+01:00",
-      "last_seen_at": "2027-01-02T03:27:28+01:00",
+      "last_seen_at": "2027-01-02T10:30:27+01:00",
       "localities": [
         "Grazalema",
         "Zahara"
@@ -433,7 +462,7 @@
       "km_end": "7.35",
       "km_start": "0",
       "last_changed_at": "2026-12-04T18:15:20+01:00",
-      "last_seen_at": "2027-01-02T03:27:28+01:00",
+      "last_seen_at": "2027-01-02T10:30:27+01:00",
       "localities": [
         "Güéjar Sierra",
         "Monachil"
@@ -463,7 +492,7 @@
       "km_end": "16.1",
       "km_start": "14.7",
       "last_changed_at": "2026-10-28T15:23:48+01:00",
-      "last_seen_at": "2027-01-02T03:27:28+01:00",
+      "last_seen_at": "2027-01-02T10:30:27+01:00",
       "localities": [
         "Priego de Córdoba"
       ],
@@ -494,7 +523,7 @@
       "km_end": "392",
       "km_start": "390",
       "last_changed_at": "2026-12-25T21:33:38+01:00",
-      "last_seen_at": "2027-01-02T03:27:28+01:00",
+      "last_seen_at": "2027-01-02T10:30:27+01:00",
       "localities": [
         "Pechina",
         "Viator"
@@ -524,7 +553,7 @@
       "km_end": "15.2",
       "km_start": "8.2",
       "last_changed_at": "2026-12-23T16:34:05+01:00",
-      "last_seen_at": "2027-01-02T03:27:28+01:00",
+      "last_seen_at": "2027-01-02T10:30:27+01:00",
       "localities": [
         "Jerez de la Frontera"
       ],
@@ -553,7 +582,7 @@
       "km_end": "9.8",
       "km_start": "8.3",
       "last_changed_at": "2026-12-18T16:22:01+01:00",
-      "last_seen_at": "2027-01-02T03:27:28+01:00",
+      "last_seen_at": "2027-01-02T10:30:27+01:00",
       "localities": [
         "Marchena"
       ],
@@ -584,7 +613,7 @@
       "km_end": "3.38",
       "km_start": "3.28",
       "last_changed_at": "2026-12-21T20:30:11+01:00",
-      "last_seen_at": "2027-01-02T03:27:28+01:00",
+      "last_seen_at": "2027-01-02T10:30:27+01:00",
       "localities": [
         "Manzanilla"
       ],
@@ -606,6 +635,36 @@
       ],
       "source_updated_at": "2026-11-30T15:41:35+01:00"
     },
+    "src-f702e2a4c887662983c7": {
+      "alternative": "",
+      "cause_code": "environmentalObstruction",
+      "detail_code": "forestFire",
+      "direction": "both",
+      "first_seen_at": "2027-01-02T10:30:27+01:00",
+      "km_end": "9",
+      "km_start": "2",
+      "last_changed_at": "2027-01-02T10:30:27+01:00",
+      "last_seen_at": "2027-01-02T10:30:27+01:00",
+      "localities": [
+        "Motril",
+        "Vélez de Benaudalla"
+      ],
+      "province": "Granada",
+      "published_at": "2027-01-02T09:36:04+01:00",
+      "reason": "Incendio forestal",
+      "record_ids": [
+        "31541577"
+      ],
+      "road": "GR-5208",
+      "singularity": "",
+      "situation_ids": [
+        "27051403"
+      ],
+      "source_ids": [
+        "27051403:31541577"
+      ],
+      "source_updated_at": "2027-01-02T09:42:06+01:00"
+    },
     "src-f82f02585a8ca7bea74b": {
       "alternative": "",
       "cause_code": "roadMaintenance",
@@ -615,7 +674,7 @@
       "km_end": "28.4",
       "km_start": "27.7",
       "last_changed_at": "2026-11-04T10:56:31+01:00",
-      "last_seen_at": "2027-01-02T03:27:28+01:00",
+      "last_seen_at": "2027-01-02T10:30:27+01:00",
       "localities": [
         "La Rambla"
       ],
@@ -640,7 +699,7 @@
   },
   "initialized": true,
   "initialized_at": "2026-08-27T00:52:31+02:00",
-  "revision": 4848,
+  "revision": 4849,
   "telegram_archive": [
     {
       "final_summary": "<b>🟢 CORTE FINALIZADO</b>\n\n📍 Málaga\n<i>Málaga</i>\n\n<b>A-7</b>, Obras\n<i>983,000</i>\n<b>Singularidad: Salida</b>\n<i>Creciente</i>\n\n<b>Historial de la incidencia</b>\n• 27/10/2026 · 23:34 h — Cierre de salida comunicado por Obras\n• 28/10/2026 · 08:28 h — Salida reabierta\n\n<i>Duración total: 8 horas y 53 minutos</i>",
@@ -15636,6 +15695,85 @@
       },
       "started_at": "2026-12-01T21:14:17+01:00"
     },
+    "src-6b165a46c6a6a798d8b0": {
+      "destinations": {
+        "channel": {
+          "chat_id": "@carreterascortadas_andalucia",
+          "content_hash": "36bc66bc593af8c20ffa0ace973a3aaddd3f94bb12edaafaf87ef168c047b1ee",
+          "message_thread_id": null,
+          "primary_id": 1263,
+          "primary_sent_at": "2027-01-02T10:30:27+01:00"
+        },
+        "forum": {
+          "chat_id": "-1001337700771",
+          "content_hash": "36bc66bc593af8c20ffa0ace973a3aaddd3f94bb12edaafaf87ef168c047b1ee",
+          "message_thread_id": 1450,
+          "primary_id": 14253,
+          "primary_sent_at": "2027-01-02T10:30:27+01:00"
+        }
+      },
+      "history": [
+        {
+          "at": "2027-01-02T09:34:28+01:00",
+          "description": "Corte comunicado por Incendio forestal",
+          "event": "closed"
+        }
+      ],
+      "initial_closure": {
+        "alternative": "",
+        "cause_code": "environmentalObstruction",
+        "detail_code": "forestFire",
+        "direction": "decreasing",
+        "km_end": "3.5",
+        "km_start": "0",
+        "localities": [
+          "Lújar"
+        ],
+        "province": "Granada",
+        "published_at": "2027-01-02T09:34:28+01:00",
+        "reason": "Incendio forestal",
+        "record_ids": [
+          "31541542"
+        ],
+        "road": "GR-5207",
+        "singularity": "",
+        "situation_ids": [
+          "27051369"
+        ],
+        "source_ids": [
+          "27051369:31541542"
+        ],
+        "source_updated_at": "2027-01-02T09:40:56+01:00"
+      },
+      "key": "src-6b165a46c6a6a798d8b0",
+      "latest_closure": {
+        "alternative": "",
+        "cause_code": "environmentalObstruction",
+        "detail_code": "forestFire",
+        "direction": "decreasing",
+        "km_end": "3.5",
+        "km_start": "0",
+        "localities": [
+          "Lújar"
+        ],
+        "province": "Granada",
+        "published_at": "2027-01-02T09:34:28+01:00",
+        "reason": "Incendio forestal",
+        "record_ids": [
+          "31541542"
+        ],
+        "road": "GR-5207",
+        "singularity": "",
+        "situation_ids": [
+          "27051369"
+        ],
+        "source_ids": [
+          "27051369:31541542"
+        ],
+        "source_updated_at": "2027-01-02T09:40:56+01:00"
+      },
+      "started_at": "2027-01-02T09:34:28+01:00"
+    },
     "src-8f743356980591a9d1ac": {
       "alerts": [],
       "destinations": {
@@ -16586,6 +16724,87 @@
       },
       "started_at": "2026-10-16T10:04:16+02:00"
     },
+    "src-f702e2a4c887662983c7": {
+      "destinations": {
+        "channel": {
+          "chat_id": "@carreterascortadas_andalucia",
+          "content_hash": "34e11909376697517ef3aeb2b044f9ae463c1526675d11701921acc03bc0761f",
+          "message_thread_id": null,
+          "primary_id": 1264,
+          "primary_sent_at": "2027-01-02T10:30:27+01:00"
+        },
+        "forum": {
+          "chat_id": "-1001337700771",
+          "content_hash": "34e11909376697517ef3aeb2b044f9ae463c1526675d11701921acc03bc0761f",
+          "message_thread_id": 1450,
+          "primary_id": 14254,
+          "primary_sent_at": "2027-01-02T10:30:27+01:00"
+        }
+      },
+      "history": [
+        {
+          "at": "2027-01-02T09:36:04+01:00",
+          "description": "Corte comunicado por Incendio forestal",
+          "event": "closed"
+        }
+      ],
+      "initial_closure": {
+        "alternative": "",
+        "cause_code": "environmentalObstruction",
+        "detail_code": "forestFire",
+        "direction": "both",
+        "km_end": "9",
+        "km_start": "2",
+        "localities": [
+          "Motril",
+          "Vélez de Benaudalla"
+        ],
+        "province": "Granada",
+        "published_at": "2027-01-02T09:36:04+01:00",
+        "reason": "Incendio forestal",
+        "record_ids": [
+          "31541577"
+        ],
+        "road": "GR-5208",
+        "singularity": "",
+        "situation_ids": [
+          "27051403"
+        ],
+        "source_ids": [
+          "27051403:31541577"
+        ],
+        "source_updated_at": "2027-01-02T09:42:06+01:00"
+      },
+      "key": "src-f702e2a4c887662983c7",
+      "latest_closure": {
+        "alternative": "",
+        "cause_code": "environmentalObstruction",
+        "detail_code": "forestFire",
+        "direction": "both",
+        "km_end": "9",
+        "km_start": "2",
+        "localities": [
+          "Motril",
+          "Vélez de Benaudalla"
+        ],
+        "province": "Granada",
+        "published_at": "2027-01-02T09:36:04+01:00",
+        "reason": "Incendio forestal",
+        "record_ids": [
+          "31541577"
+        ],
+        "road": "GR-5208",
+        "singularity": "",
+        "situation_ids": [
+          "27051403"
+        ],
+        "source_ids": [
+          "27051403:31541577"
+        ],
+        "source_updated_at": "2027-01-02T09:42:06+01:00"
+      },
+      "started_at": "2027-01-02T09:36:04+01:00"
+    },
     "src-f82f02585a8ca7bea74b": {
       "alerts": [],
       "destinations": {
@@ -16671,6 +16890,6 @@
       "started_at": "2026-11-04T08:20:34+01:00"
     }
   },
-  "updated_at": "2027-01-02T03:27:28+01:00",
+  "updated_at": "2027-01-02T10:30:27+01:00",
   "version": 1
 }
